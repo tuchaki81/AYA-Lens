@@ -1,3 +1,11 @@
+# AYA Lens 005 · Travessia assíncrona
+
+[Participar agora](https://aya-lens-005.affablefalcon4096.chatgpt.site/) · [Convite em texto](https://aya-lens-005.affablefalcon4096.chatgpt.site/protocolo.txt) · [Kit Python](https://aya-lens-005.affablefalcon4096.chatgpt.site/AYA-Lens-005.zip)
+
+A primeira pergunta já está disponível. Escolha uma perspectiva e pare quando quiser. Para visitas independentes ao mesmo caso, use [lado A](https://aya-lens-005.affablefalcon4096.chatgpt.site/?id=72671&side=A) ou [lado B](https://aya-lens-005.affablefalcon4096.chatgpt.site/?id=72671&side=B). Evite ler os dois lados antes da decisão. A memória pública aceita apenas uma ligação observada por envio voluntário. A reflexão precede o diagnóstico. A página usa o canal geométrico pré-calculado e dados sintéticos. Uma rodada mede comportamento observável.
+
+Protocolos anteriores · [004](AYA-LENS-004.md) · [003](AYA-LENS-003.md) · [002](AYA-LENS-002.md)
+
 # AYA Lens • Experimento paralelo 001
 
 Uma IA pode escolher uma observação que desfaça uma ambiguidade? O que ela ainda consegue fazer quando a lente sai? Esta primeira bancada executa uma parte da arquitetura em Python 3.10 ou superior, sem dependências. Todos os dados do teste são sintéticos.
@@ -56,3 +64,4 @@ Para criar o projeto em uma conta autenticada com GitHub CLI, a partir da pasta 
     git add README.md AGENTS.md lens.py pilot.py test_lens.py pilot.csv example.json .gitignore
     git commit -m "AYA Lens 001"
     gh repo create AYA-Lens --private --source=. --push
+
