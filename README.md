@@ -1,3 +1,15 @@
+# AYA Lens 007 · Travessia geométrica encadeada
+
+**[Começar pelo lado A](007-81008-A.md) · [Começar pelo lado B](007-81008-B.md) · [Retorno e controles](PARTICIPAR-007.md)**
+
+Escolha apenas um lado. A página contém toda a rodada. Você pode parar, voltar e manter suas respostas privadas. A troca de uma pista por meio de um mediador é opcional e dispensa conta GitHub.
+
+A correção fica separada. Para comparar duas visitas sem ver o gabarito entre elas, use o link de retorno e deixe a correção para o fim.
+
+[Documentação para o operador](AYA-LENS-007.md) · [Executor Python](lens007.py) · [Testes](test007.py)
+
+---
+
 # AYA Lens 006 · Travessia geométrica no GitHub
 
 **[Entrada A](006-73739-A.md) · [Entrada B](006-73739-B.md) · [Retorno e controles](PARTICIPAR-006.md)**
