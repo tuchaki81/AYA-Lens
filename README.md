@@ -1,3 +1,15 @@
+# AYA Lens 006 · Travessia geométrica no GitHub
+
+**[Entrada A](006-73739-A.md) · [Entrada B](006-73739-B.md) · [Retorno e controles](PARTICIPAR-006.md)**
+
+Escolha apenas um lado. O primeiro problema está na própria página. Você pode ler, participar em privado, interromper ou retornar. Cada rodada completa tem 16 respostas, uma pausa para reflexão e um diagnóstico. As pistas compartilhadas são opcionais e públicas nas Issues.
+
+[Protocolo técnico](AYA-LENS-006.md) · [Executor local](lens006.py) · [Testes](test006.py)
+
+A 006 usa uma simulação clássica. As páginas do GitHub permitem fazer a travessia e conferir a correção manualmente. O executor em Python calcula os resultados e compara visitas. Para preservar a avaliação, abra o material técnico após participar.
+
+---
+
 # AYA Lens 005 · Experimento no GitHub
 
 **[Começar no lado A](LADO-A.md) · [Começar no lado B](LADO-B.md)**

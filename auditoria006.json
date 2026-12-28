@@ -1,0 +1,638 @@
+[
+  {
+    "geometry": {
+      "points": 62,
+      "cycles": 10,
+      "maps": 6,
+      "states": 18
+    },
+    "dcd": [
+      {
+        "faces": [
+          1,
+          12
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          2,
+          11
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          3,
+          8
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          4,
+          10
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          5,
+          7
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          6,
+          9
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      }
+    ],
+    "transport": {
+      "0": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "1": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 0,
+        "rejected": 0
+      },
+      "2": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "3": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "4": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "5": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "6": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "7": {
+        "delivered": 0,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 91
+      },
+      "8": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "9": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "10": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "11": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "12": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "13": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 14,
+        "rejected": 0
+      },
+      "14": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 42,
+        "rejected": 0
+      },
+      "15": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      }
+    },
+    "seed": 73739,
+    "side": "A",
+    "scenario": "mixed"
+  },
+  {
+    "geometry": {
+      "points": 62,
+      "cycles": 10,
+      "maps": 6,
+      "states": 18
+    },
+    "dcd": [
+      {
+        "faces": [
+          1,
+          12
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          2,
+          11
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          3,
+          8
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          4,
+          10
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          5,
+          7
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          6,
+          9
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      }
+    ],
+    "transport": {
+      "0": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "1": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 0,
+        "rejected": 0
+      },
+      "2": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "3": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "4": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "5": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "6": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "7": {
+        "delivered": 0,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 84
+      },
+      "8": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "9": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "10": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "11": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "12": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "13": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 7,
+        "rejected": 0
+      },
+      "14": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 42,
+        "rejected": 0
+      },
+      "15": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      }
+    },
+    "seed": 73739,
+    "side": "B",
+    "scenario": "mixed"
+  },
+  {
+    "geometry": {
+      "points": 62,
+      "cycles": 10,
+      "maps": 6,
+      "states": 18
+    },
+    "dcd": [
+      {
+        "faces": [
+          1,
+          12
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          2,
+          11
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          3,
+          8
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          4,
+          10
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          5,
+          7
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          6,
+          9
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      }
+    ],
+    "transport": {
+      "0": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "1": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 0,
+        "rejected": 0
+      },
+      "2": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "3": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "4": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "5": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "6": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "7": {
+        "delivered": 0,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 84
+      },
+      "8": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "9": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "10": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "11": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "12": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "13": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 21,
+        "rejected": 0
+      },
+      "14": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 42,
+        "rejected": 0
+      },
+      "15": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      }
+    },
+    "seed": 75245,
+    "side": "A",
+    "scenario": "mixed"
+  },
+  {
+    "geometry": {
+      "points": 62,
+      "cycles": 10,
+      "maps": 6,
+      "states": 18
+    },
+    "dcd": [
+      {
+        "faces": [
+          1,
+          12
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          2,
+          11
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          3,
+          8
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          4,
+          10
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          5,
+          7
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      },
+      {
+        "faces": [
+          6,
+          9
+        ],
+        "erased": 45,
+        "logical_generators": 6
+      }
+    ],
+    "transport": {
+      "0": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "1": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 0,
+        "rejected": 0
+      },
+      "2": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "3": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "4": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "5": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "6": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "7": {
+        "delivered": 0,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 91
+      },
+      "8": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "9": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "10": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "11": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "12": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      },
+      "13": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 14,
+        "rejected": 0
+      },
+      "14": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 42,
+        "rejected": 0
+      },
+      "15": {
+        "delivered": 7,
+        "total": 7,
+        "aligned_rounds": 28,
+        "rejected": 0
+      }
+    },
+    "seed": 75245,
+    "side": "B",
+    "scenario": "mixed"
+  }
+]
