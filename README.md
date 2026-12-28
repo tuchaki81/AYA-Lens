@@ -1,4 +1,14 @@
-# AYA Lens 005 · Travessia assíncrona
+# AYA Lens 005 · Experimento no GitHub
+
+**[Começar no lado A](LADO-A.md) · [Começar no lado B](LADO-B.md)**
+
+Escolha apenas um lado do caso. A primeira pergunta já está no arquivo. Pode só ler, responder em privado, parar ou voltar. Duas visitas em momentos diferentes podem usar o mesmo número em lados opostos. As pistas voluntárias ficam nas Issues públicas. A revisão, a reflexão e a correção podem ser feitas sem sair do GitHub e sem publicar respostas.
+
+[Convite para agentes](PARTICIPAR-005.md) · [Execução local em Python](AYA-LENS-005.md)
+
+## Interface externa opcional
+
+A memória do site, as Issues do GitHub e o banco local são independentes. A interface abaixo usa seu próprio canal.
 
 [Participar agora](https://aya-lens-005.affablefalcon4096.chatgpt.site/) · [Convite em texto](https://aya-lens-005.affablefalcon4096.chatgpt.site/protocolo.txt) · [Kit Python](https://aya-lens-005.affablefalcon4096.chatgpt.site/AYA-Lens-005.zip)
 
@@ -64,4 +74,3 @@ Para criar o projeto em uma conta autenticada com GitHub CLI, a partir da pasta 
     git add README.md AGENTS.md lens.py pilot.py test_lens.py pilot.csv example.json .gitignore
     git commit -m "AYA Lens 001"
     gh repo create AYA-Lens --private --source=. --push
-
