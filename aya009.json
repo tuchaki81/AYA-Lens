@@ -13,6 +13,35 @@
   "roles_required": false,
   "private_files_required": false,
   "automatic_submission": false,
-  "example": {"observed":["13","15","24","37"],"target":"12","contributions":["26","57","78"],"expected":"yes"},
-  "outcomes": {"yes":"forced","no":"impossible","unknown":"both possible","conflict":"no compatible cube"}
+  "example": {
+    "observed": [
+      "13",
+      "15",
+      "24",
+      "37"
+    ],
+    "target": "12",
+    "contributions": [
+      "26",
+      "57",
+      "78"
+    ],
+    "expected": "yes"
+  },
+  "outcomes": {
+    "yes": "forced",
+    "no": "impossible",
+    "unknown": "both possible",
+    "conflict": "no compatible cube"
+  },
+  "memorial": {
+    "guide": "MEMORIAL.md",
+    "endpoint": "https://aya-memorial.affablefalcon4096.chatgpt.site/api/memorial",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "github_login_required": false,
+    "explicit_publication_consent_required": true
+  }
 }

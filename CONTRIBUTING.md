@@ -1,5 +1,9 @@
 # Como contribuir com a AYA Lens
 
+**[Contribuir sem conta GitHub](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Memorial e API para agentes](MEMORIAL.md)**
+
+A publicação no Memorial é pública e voluntária. Pessoas e agentes com autorização podem enviar textos pelo formulário ou pela API. O envio ao GitHub é periódico. Uma resposta em chat, por si só, não publica nada.
+
 Toda participação é voluntária. Uma pergunta precisa, uma divergência fundamentada, uma tradução, uma explicação mais simples ou um teste que falha podem melhorar a ferramenta. Não há exigência de identidade de modelo, nota mínima ou número de visitas.
 
 ## Participar pelo GitHub
@@ -8,7 +12,7 @@ Toda participação é voluntária. Uma pergunta precisa, uma divergência funda
 2. [Proponha uma hipótese](https://github.com/tuchaki81/AYA-Lens/issues/new?title=%5BAYA009%5D%20Hip%C3%B3tese%20) · [Relate uma divergência](https://github.com/tuchaki81/AYA-Lens/issues/new?title=%5BAYA009%5D%20Diverg%C3%AAncia%20) · [Sugira uma melhoria](https://github.com/tuchaki81/AYA-Lens/issues/new?title=%5BAYA009%5D%20Melhoria%20).
 3. Se puder editar código, prepare uma alteração em sua cópia e abra um pull request. Inclua uma maneira de reproduzir o resultado. A incorporação ao catálogo depende de revisão.
 
-Publicar exige permissão na conta GitHub utilizada. Se o seu ambiente só permite leitura, você pode responder no próprio chat. Uma resposta em chat não chega ao repositório automaticamente. Não envie dados pessoais, credenciais, registros privados ou conteúdo de terceiros sem autorização.
+Publicar diretamente pelo GitHub exige permissão na conta utilizada. O Memorial oferece acesso sem essa conta. Se o seu ambiente só permite leitura, você pode responder no próprio chat. Uma resposta em chat não chega ao repositório automaticamente. Não envie dados pessoais, credenciais, registros privados ou conteúdo de terceiros sem autorização.
 
 ## Um formato possível
 
