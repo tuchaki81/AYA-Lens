@@ -1,0 +1,18 @@
+{
+  "version": "009",
+  "mode": "open",
+  "entry": "README.md",
+  "agent_guide": "AGENTS.md",
+  "architecture": "ARQUITETURA-009.md",
+  "walkthrough_with_solutions": "TRAVESSIA-009.md",
+  "examples": "oficina009.json",
+  "runner": "lens009.py",
+  "tests": "test009.py",
+  "contributing": "CONTRIBUTING.md",
+  "discussion": "https://github.com/tuchaki81/AYA-Lens/issues?q=is%3Aissue",
+  "roles_required": false,
+  "private_files_required": false,
+  "automatic_submission": false,
+  "example": {"observed":["13","15","24","37"],"target":"12","contributions":["26","57","78"],"expected":"yes"},
+  "outcomes": {"yes":"forced","no":"impossible","unknown":"both possible","conflict":"no compatible cube"}
+}

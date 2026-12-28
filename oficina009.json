@@ -1,0 +1,7 @@
+[
+  {"id":"complementaridade","target":"12","observed":["13","15","24","37"],"contributions":["26","57","78"],"expected":"yes"},
+  {"id":"repeticao","target":"12","observed":["13","15","24","37"],"contributions":["26","26","26"],"expected":"unknown"},
+  {"id":"incompatibilidade","target":"12","observed":["13","15","24","37"],"contributions":["35"],"expected":"conflict"},
+  {"id":"antipodalidade","target":"34","observed":["67"],"contributions":["47"],"expected":"yes"},
+  {"id":"biparticao","target":"17","observed":["13"],"contributions":["37"],"expected":"no"}
+]
