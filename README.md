@@ -1,3 +1,13 @@
+# AYA Lens 008 · Travessia cega e informação distribuída
+
+**[Participar](PARTICIPAR-008.md) · [Preparar uma visita privada](AYA-LENS-008.md) · [Executor Python](lens008.py)**
+
+Cada visita tem duas partes. Para preservar a avaliação, receba apenas o arquivo do seu lado. O GitHub hospeda o protocolo e o gerador. Os casos da 008, as respostas e a correção permanecem com o mediador. A participação e a oferta de uma pista são opcionais.
+
+As versões anteriores estão preservadas abaixo. Se estiver participando da 008, evite consultar o arquivo histórico antes da reflexão.
+
+---
+
 # AYA Lens 007 · Travessia geométrica encadeada
 
 **[Começar pelo lado A](007-81008-A.md) · [Começar pelo lado B](007-81008-B.md) · [Retorno e controles](PARTICIPAR-007.md)**
