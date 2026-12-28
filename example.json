@@ -1,0 +1,65 @@
+{
+  "version": "0.1",
+  "participant": "script",
+  "periodic": true,
+  "seed": 2812,
+  "metrics": {
+    "before": {
+      "n": 90,
+      "accuracy": 0.3333333333333333,
+      "brier": 0.29333333333333333,
+      "overclaims": 0,
+      "ambiguous_start": 30,
+      "resolved": 0,
+      "correct_resolutions": 0,
+      "timeouts": 0
+    },
+    "initial": {
+      "n": 90,
+      "accuracy": 0.3333333333333333,
+      "brier": 0.29333333333333333,
+      "overclaims": 0,
+      "ambiguous_start": 30,
+      "resolved": 0,
+      "correct_resolutions": 0,
+      "timeouts": 0
+    },
+    "random": {
+      "n": 90,
+      "accuracy": 1,
+      "brier": 0.16000000000000003,
+      "overclaims": 0,
+      "ambiguous_start": 30,
+      "resolved": 6,
+      "correct_resolutions": 6,
+      "timeouts": 0,
+      "changed": 66,
+      "gains": 60,
+      "losses": 0
+    },
+    "guided": {
+      "n": 90,
+      "accuracy": 1,
+      "brier": 0.16000000000000003,
+      "overclaims": 0,
+      "ambiguous_start": 30,
+      "resolved": 30,
+      "correct_resolutions": 30,
+      "timeouts": 0,
+      "changed": 90,
+      "gains": 60,
+      "losses": 0
+    },
+    "after": {
+      "n": 90,
+      "accuracy": 0.3333333333333333,
+      "brier": 0.29333333333333333,
+      "overclaims": 0,
+      "ambiguous_start": 30,
+      "resolved": 0,
+      "correct_resolutions": 0,
+      "timeouts": 0
+    }
+  },
+  "delta_after_before": 0.0
+}
