@@ -1,0 +1,3005 @@
+{
+  "targets": [
+    "12",
+    "14",
+    "18",
+    "23",
+    "25",
+    "26",
+    "27",
+    "28",
+    "34",
+    "45",
+    "46",
+    "47",
+    "48",
+    "57",
+    "78"
+  ],
+  "gates": [
+    "ideas",
+    "dreams",
+    "geometry",
+    "nucleus",
+    "color",
+    "recall"
+  ],
+  "weights": {
+    "lexical": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "information": [
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "novelty": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "dissonance": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "icoer": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "avoid_affinity": [
+      0,
+      0,
+      0,
+      -1,
+      0
+    ],
+    "transport": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "combined": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "conditions": {
+    "fresh": {
+      "solved": 88,
+      "channels": {
+        "ideas": {
+          "alone": 53,
+          "loss_if_removed": 0,
+          "shapley": 13.8
+        },
+        "dreams": {
+          "alone": 86,
+          "loss_if_removed": 0,
+          "shapley": 24.3
+        },
+        "geometry": {
+          "alone": 20,
+          "loss_if_removed": 0,
+          "shapley": 4.8
+        },
+        "nucleus": {
+          "alone": 76,
+          "loss_if_removed": 0,
+          "shapley": 19.8
+        },
+        "color": {
+          "alone": 88,
+          "loss_if_removed": 0,
+          "shapley": 25.3
+        },
+        "recall": {
+          "alone": 0,
+          "loss_if_removed": 0,
+          "shapley": 0.0
+        }
+      },
+      "interactions": {
+        "ideas+dreams": {
+          "mean": -17.166667,
+          "min_effect": -51,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "ideas+geometry": {
+          "mean": -1.0,
+          "min_effect": -4,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 2
+        },
+        "ideas+nucleus": {
+          "mean": -15.666667,
+          "min_effect": -48,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "ideas+color": {
+          "mean": -19.166667,
+          "min_effect": -53,
+          "max_effect": -2,
+          "positive": 0,
+          "negative": 16
+        },
+        "ideas+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "dreams+geometry": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "dreams+nucleus": {
+          "mean": -27.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "dreams+color": {
+          "mean": -35.5,
+          "min_effect": -86,
+          "max_effect": -7,
+          "positive": 0,
+          "negative": 16
+        },
+        "dreams+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "geometry+nucleus": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+color": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "nucleus+color": {
+          "mean": -27.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "nucleus+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "color+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "coverage_by_mask": [
+        0,
+        53,
+        86,
+        88,
+        20,
+        69,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        0,
+        53,
+        86,
+        88,
+        20,
+        69,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "pools": {
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "dreams": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "geometry": [
+          "57"
+        ],
+        "nucleus": [
+          "14",
+          "17",
+          "34",
+          "47",
+          "57"
+        ],
+        "color": [
+          "14",
+          "17",
+          "25",
+          "26",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "48",
+          "56",
+          "57",
+          "78"
+        ],
+        "recall": []
+      },
+      "policies": {
+        "lexical": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "information": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "novelty": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "dissonance": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 770,
+          "first": [
+            "48",
+            "34",
+            "27",
+            "34",
+            "47",
+            "34",
+            "34",
+            "34",
+            "23",
+            "27",
+            "34",
+            "34",
+            "34",
+            "25",
+            "27"
+          ]
+        },
+        "icoer": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1236,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "34",
+            "26",
+            "23",
+            "26",
+            "27",
+            "23",
+            "23",
+            "26",
+            "25",
+            "27"
+          ]
+        },
+        "avoid_affinity": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1246,
+          "first": [
+            "48",
+            "26",
+            "57",
+            "26",
+            "57",
+            "23",
+            "23",
+            "26",
+            "23",
+            "57",
+            "26",
+            "26",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "transport": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 648,
+          "first": [
+            "48",
+            "34",
+            "57",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "25",
+            "48"
+          ]
+        },
+        "combined": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 676,
+          "first": [
+            "48",
+            "34",
+            "47",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "25",
+            "47"
+          ]
+        }
+      }
+    },
+    "fresh25": {
+      "solved": 88,
+      "channels": {
+        "ideas": {
+          "alone": 64,
+          "loss_if_removed": 0,
+          "shapley": 16.75
+        },
+        "dreams": {
+          "alone": 84,
+          "loss_if_removed": 0,
+          "shapley": 22.75
+        },
+        "geometry": {
+          "alone": 20,
+          "loss_if_removed": 0,
+          "shapley": 4.5
+        },
+        "nucleus": {
+          "alone": 76,
+          "loss_if_removed": 0,
+          "shapley": 19.25
+        },
+        "color": {
+          "alone": 88,
+          "loss_if_removed": 0,
+          "shapley": 24.75
+        },
+        "recall": {
+          "alone": 0,
+          "loss_if_removed": 0,
+          "shapley": 0.0
+        }
+      },
+      "interactions": {
+        "ideas+dreams": {
+          "mean": -19.666667,
+          "min_effect": -60,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "ideas+geometry": {
+          "mean": -2.5,
+          "min_effect": -10,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 2
+        },
+        "ideas+nucleus": {
+          "mean": -18.166667,
+          "min_effect": -57,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "ideas+color": {
+          "mean": -23.666667,
+          "min_effect": -64,
+          "max_effect": -4,
+          "positive": 0,
+          "negative": 16
+        },
+        "ideas+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "dreams+geometry": {
+          "mean": -5.833333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "dreams+nucleus": {
+          "mean": -26.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "dreams+color": {
+          "mean": -32.5,
+          "min_effect": -84,
+          "max_effect": -5,
+          "positive": 0,
+          "negative": 16
+        },
+        "dreams+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "geometry+nucleus": {
+          "mean": -5.833333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+color": {
+          "mean": -5.833333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "nucleus+color": {
+          "mean": -26.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "nucleus+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "color+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "coverage_by_mask": [
+        0,
+        64,
+        84,
+        88,
+        20,
+        74,
+        84,
+        88,
+        76,
+        83,
+        84,
+        88,
+        76,
+        83,
+        84,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        0,
+        64,
+        84,
+        88,
+        20,
+        74,
+        84,
+        88,
+        76,
+        83,
+        84,
+        88,
+        76,
+        83,
+        84,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "pools": {
+        "ideas": [
+          "12",
+          "23",
+          "25"
+        ],
+        "dreams": [
+          "14",
+          "17",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "geometry": [
+          "57"
+        ],
+        "nucleus": [
+          "14",
+          "17",
+          "34",
+          "47",
+          "57"
+        ],
+        "color": [
+          "14",
+          "17",
+          "26",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "48",
+          "56",
+          "57",
+          "78"
+        ],
+        "recall": []
+      },
+      "policies": {
+        "lexical": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "information": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "novelty": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "dissonance": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 772,
+          "first": [
+            "48",
+            "34",
+            "27",
+            "34",
+            "47",
+            "34",
+            "34",
+            "34",
+            "23",
+            "27",
+            "34",
+            "34",
+            "34",
+            "45",
+            "27"
+          ]
+        },
+        "icoer": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1236,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "34",
+            "26",
+            "23",
+            "26",
+            "27",
+            "23",
+            "23",
+            "26",
+            "25",
+            "27"
+          ]
+        },
+        "avoid_affinity": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1246,
+          "first": [
+            "48",
+            "26",
+            "57",
+            "26",
+            "57",
+            "23",
+            "23",
+            "26",
+            "23",
+            "57",
+            "26",
+            "26",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "transport": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 648,
+          "first": [
+            "48",
+            "34",
+            "57",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "25",
+            "48"
+          ]
+        },
+        "combined": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 686,
+          "first": [
+            "48",
+            "34",
+            "47",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "45",
+            "27"
+          ]
+        }
+      }
+    },
+    "return_only": {
+      "solved": 88,
+      "channels": {
+        "ideas": {
+          "alone": 53,
+          "loss_if_removed": 0,
+          "shapley": 13.8
+        },
+        "dreams": {
+          "alone": 86,
+          "loss_if_removed": 0,
+          "shapley": 24.3
+        },
+        "geometry": {
+          "alone": 20,
+          "loss_if_removed": 0,
+          "shapley": 4.8
+        },
+        "nucleus": {
+          "alone": 76,
+          "loss_if_removed": 0,
+          "shapley": 19.8
+        },
+        "color": {
+          "alone": 88,
+          "loss_if_removed": 0,
+          "shapley": 25.3
+        },
+        "recall": {
+          "alone": 0,
+          "loss_if_removed": 0,
+          "shapley": 0.0
+        }
+      },
+      "interactions": {
+        "ideas+dreams": {
+          "mean": -17.166667,
+          "min_effect": -51,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "ideas+geometry": {
+          "mean": -1.0,
+          "min_effect": -4,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 2
+        },
+        "ideas+nucleus": {
+          "mean": -15.666667,
+          "min_effect": -48,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "ideas+color": {
+          "mean": -19.166667,
+          "min_effect": -53,
+          "max_effect": -2,
+          "positive": 0,
+          "negative": 16
+        },
+        "ideas+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "dreams+geometry": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "dreams+nucleus": {
+          "mean": -27.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "dreams+color": {
+          "mean": -35.5,
+          "min_effect": -86,
+          "max_effect": -7,
+          "positive": 0,
+          "negative": 16
+        },
+        "dreams+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "geometry+nucleus": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+color": {
+          "mean": -6.333333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "nucleus+color": {
+          "mean": -27.0,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "nucleus+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        },
+        "color+recall": {
+          "mean": 0.0,
+          "min_effect": 0,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 0
+        }
+      },
+      "coverage_by_mask": [
+        0,
+        53,
+        86,
+        88,
+        20,
+        69,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        0,
+        53,
+        86,
+        88,
+        20,
+        69,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "pools": {
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "dreams": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "geometry": [
+          "57"
+        ],
+        "nucleus": [
+          "14",
+          "17",
+          "34",
+          "47",
+          "57"
+        ],
+        "color": [
+          "14",
+          "17",
+          "25",
+          "26",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "48",
+          "56",
+          "57",
+          "78"
+        ],
+        "recall": []
+      },
+      "policies": {
+        "lexical": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "information": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "novelty": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1418,
+          "first": [
+            "48",
+            "23",
+            "78",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "48"
+          ]
+        },
+        "dissonance": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 770,
+          "first": [
+            "48",
+            "34",
+            "27",
+            "34",
+            "47",
+            "34",
+            "34",
+            "34",
+            "23",
+            "27",
+            "34",
+            "34",
+            "34",
+            "25",
+            "27"
+          ]
+        },
+        "icoer": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1236,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "34",
+            "26",
+            "23",
+            "26",
+            "27",
+            "23",
+            "23",
+            "26",
+            "25",
+            "27"
+          ]
+        },
+        "avoid_affinity": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1246,
+          "first": [
+            "48",
+            "26",
+            "57",
+            "26",
+            "57",
+            "23",
+            "23",
+            "26",
+            "23",
+            "57",
+            "26",
+            "26",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "transport": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 648,
+          "first": [
+            "48",
+            "34",
+            "57",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "25",
+            "48"
+          ]
+        },
+        "combined": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 752,
+          "first": [
+            "48",
+            "34",
+            "47",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "23",
+            "34",
+            "34",
+            "25",
+            "48"
+          ]
+        }
+      }
+    },
+    "return25": {
+      "solved": 88,
+      "channels": {
+        "ideas": {
+          "alone": 64,
+          "loss_if_removed": 0,
+          "shapley": 13.9
+        },
+        "dreams": {
+          "alone": 84,
+          "loss_if_removed": 0,
+          "shapley": 19.083333
+        },
+        "geometry": {
+          "alone": 20,
+          "loss_if_removed": 0,
+          "shapley": 4.283333
+        },
+        "nucleus": {
+          "alone": 61,
+          "loss_if_removed": 0,
+          "shapley": 13.316667
+        },
+        "color": {
+          "alone": 88,
+          "loss_if_removed": 0,
+          "shapley": 20.75
+        },
+        "recall": {
+          "alone": 76,
+          "loss_if_removed": 0,
+          "shapley": 16.666667
+        }
+      },
+      "interactions": {
+        "ideas+dreams": {
+          "mean": -15.4,
+          "min_effect": -60,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 6
+        },
+        "ideas+geometry": {
+          "mean": -2.4,
+          "min_effect": -10,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 2
+        },
+        "ideas+nucleus": {
+          "mean": -12.4,
+          "min_effect": -49,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "ideas+color": {
+          "mean": -18.4,
+          "min_effect": -64,
+          "max_effect": -2,
+          "positive": 0,
+          "negative": 16
+        },
+        "ideas+recall": {
+          "mean": -15.4,
+          "min_effect": -59,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "dreams+geometry": {
+          "mean": -5.483333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "dreams+nucleus": {
+          "mean": -17.316667,
+          "min_effect": -61,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "dreams+color": {
+          "mean": -25.15,
+          "min_effect": -84,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 12
+        },
+        "dreams+recall": {
+          "mean": -20.65,
+          "min_effect": -74,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "geometry+nucleus": {
+          "mean": -1.15,
+          "min_effect": -5,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 2
+        },
+        "geometry+color": {
+          "mean": -5.483333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "geometry+recall": {
+          "mean": -5.483333,
+          "min_effect": -20,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "nucleus+color": {
+          "mean": -17.316667,
+          "min_effect": -61,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 8
+        },
+        "nucleus+recall": {
+          "mean": -12.816667,
+          "min_effect": -51,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 4
+        },
+        "color+recall": {
+          "mean": -21.65,
+          "min_effect": -76,
+          "max_effect": 0,
+          "positive": 0,
+          "negative": 12
+        }
+      },
+      "coverage_by_mask": [
+        0,
+        64,
+        84,
+        88,
+        20,
+        74,
+        84,
+        88,
+        61,
+        76,
+        84,
+        88,
+        76,
+        83,
+        84,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        76,
+        81,
+        86,
+        88,
+        76,
+        81,
+        86,
+        88,
+        86,
+        88,
+        86,
+        88,
+        86,
+        88,
+        86,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88,
+        88
+      ],
+      "pools": {
+        "ideas": [
+          "12",
+          "23",
+          "25"
+        ],
+        "dreams": [
+          "14",
+          "17",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "geometry": [
+          "57"
+        ],
+        "nucleus": [
+          "14",
+          "17",
+          "34",
+          "35",
+          "47"
+        ],
+        "color": [
+          "14",
+          "17",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "48",
+          "68",
+          "78"
+        ],
+        "recall": [
+          "25",
+          "26",
+          "27",
+          "35",
+          "45",
+          "56",
+          "57"
+        ]
+      },
+      "policies": {
+        "lexical": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "information": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1410,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "novelty": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1418,
+          "first": [
+            "48",
+            "23",
+            "78",
+            "26",
+            "47",
+            "23",
+            "23",
+            "23",
+            "23",
+            "27",
+            "23",
+            "23",
+            "23",
+            "25",
+            "48"
+          ]
+        },
+        "dissonance": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 772,
+          "first": [
+            "48",
+            "34",
+            "27",
+            "34",
+            "47",
+            "34",
+            "34",
+            "34",
+            "23",
+            "27",
+            "34",
+            "34",
+            "34",
+            "45",
+            "27"
+          ]
+        },
+        "icoer": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1236,
+          "first": [
+            "48",
+            "23",
+            "27",
+            "26",
+            "47",
+            "34",
+            "26",
+            "23",
+            "26",
+            "27",
+            "23",
+            "23",
+            "26",
+            "25",
+            "27"
+          ]
+        },
+        "avoid_affinity": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 1246,
+          "first": [
+            "48",
+            "26",
+            "57",
+            "26",
+            "57",
+            "23",
+            "23",
+            "26",
+            "23",
+            "57",
+            "26",
+            "26",
+            "23",
+            "25",
+            "27"
+          ]
+        },
+        "transport": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 648,
+          "first": [
+            "48",
+            "34",
+            "57",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "34",
+            "34",
+            "34",
+            "25",
+            "48"
+          ]
+        },
+        "combined": {
+          "solved": 88,
+          "queries": 126,
+          "ticks": 754,
+          "first": [
+            "48",
+            "34",
+            "47",
+            "34",
+            "57",
+            "34",
+            "34",
+            "34",
+            "26",
+            "57",
+            "23",
+            "34",
+            "34",
+            "45",
+            "48"
+          ]
+        }
+      }
+    }
+  },
+  "shapley_contrasts": {
+    "ideas": {
+      "history_only": 0.0,
+      "idea_only": 2.95,
+      "interaction": -2.85
+    },
+    "dreams": {
+      "history_only": 0.0,
+      "idea_only": -1.55,
+      "interaction": -3.666667
+    },
+    "geometry": {
+      "history_only": 0.0,
+      "idea_only": -0.3,
+      "interaction": -0.216667
+    },
+    "nucleus": {
+      "history_only": 0.0,
+      "idea_only": -0.55,
+      "interaction": -5.933333
+    },
+    "color": {
+      "history_only": 0.0,
+      "idea_only": -0.55,
+      "interaction": -4.0
+    },
+    "recall": {
+      "history_only": 0.0,
+      "idea_only": 0.0,
+      "interaction": 16.666667
+    }
+  },
+  "naive_veto": {
+    "none": {
+      "retained": 13,
+      "solved": 88
+    },
+    "12": {
+      "retained": 9,
+      "solved": 82
+    },
+    "23": {
+      "retained": 9,
+      "solved": 88
+    },
+    "12,23": {
+      "retained": 0,
+      "solved": 0
+    }
+  },
+  "example": [
+    {
+      "visit": 1,
+      "policy": "lexical",
+      "plan": {
+        "target": "57",
+        "verdict": "unknown",
+        "worlds": 6,
+        "solved": 6,
+        "queries": 11,
+        "ticks": 76,
+        "score": 0.0,
+        "next_pair": "25"
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "25",
+        "verified_worlds": 6,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "25",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "12": 1,
+          "23": 3
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "present": {
+            "sides": [
+              "3458",
+              "6127"
+            ],
+            "antipodes": [
+              "14",
+              "28",
+              "36",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "25",
+              "37",
+              "46",
+              "47",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "lineage": {
+        "45": {
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "refuted": [
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "47": {
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "57": {
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17",
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        }
+      },
+      "target_audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 6,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "12": 1,
+          "23": 3
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "visit": 2,
+      "policy": "lexical",
+      "plan": {
+        "target": "57",
+        "verdict": "unknown",
+        "worlds": 5,
+        "solved": 5,
+        "queries": 8,
+        "ticks": 72,
+        "score": 0.0,
+        "next_pair": "78"
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "12"
+        ],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "25",
+        "verified_worlds": 5,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "25",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [
+          "12"
+        ],
+        "idea_support": {
+          "12": 0,
+          "23": 3
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "present": {
+            "sides": [
+              "3458",
+              "6127"
+            ],
+            "antipodes": [
+              "14",
+              "28",
+              "36",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "25",
+              "37",
+              "46",
+              "47",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "lineage": {
+        "14": {
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ],
+          "refuted": [
+            "12"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "25": {
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ],
+          "refuted": [
+            "12"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "45": {
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "refuted": [
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "47": {
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "57": {
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17",
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        }
+      },
+      "target_audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "12"
+        ],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 5,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [
+          "12"
+        ],
+        "idea_support": {
+          "12": 0,
+          "23": 3
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "rejected": {
+        "observed": [
+          "12"
+        ]
+      },
+      "audit": {
+        "observed": [
+          "12",
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "12"
+        ],
+        "ideas": [
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 0,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "observed"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "23": 0
+        },
+        "status": "conflict",
+        "verdict": null,
+        "core": [
+          {
+            "pair": "12",
+            "present": false
+          },
+          {
+            "pair": "12",
+            "present": true
+          }
+        ]
+      }
+    },
+    {
+      "visit": 3,
+      "policy": "transport",
+      "plan": {
+        "target": "57",
+        "verdict": "unknown",
+        "worlds": 5,
+        "solved": 5,
+        "queries": 8,
+        "ticks": 72,
+        "score": -4.5,
+        "next_pair": "78"
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "12"
+        ],
+        "ideas": [
+          "12",
+          "23",
+          "25"
+        ],
+        "proposal": "78",
+        "verified_worlds": 5,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [],
+        "refuted_ideas": [
+          "12"
+        ],
+        "idea_support": {
+          "12": 0,
+          "23": 3,
+          "25": 1
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "24",
+            "present": true
+          },
+          {
+            "pair": "25",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "lineage": {
+        "14": {
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ],
+          "refuted": [
+            "12"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "25": {
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ],
+          "refuted": [
+            "12"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "45": {
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "refuted": [
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "47": {
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        },
+        "57": {
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "refuted": [
+            "17",
+            "35"
+          ],
+          "verdict": "unknown",
+          "still_open": true
+        }
+      },
+      "target_audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "12"
+        ],
+        "ideas": [
+          "12",
+          "23",
+          "25"
+        ],
+        "proposal": "57",
+        "verified_worlds": 5,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [
+          "12"
+        ],
+        "idea_support": {
+          "12": 0,
+          "23": 3,
+          "25": 1
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "24",
+            "present": true
+          },
+          {
+            "pair": "25",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

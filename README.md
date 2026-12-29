@@ -1,4 +1,10 @@
-# AYA Lens 018 · Antipodal reconstruction
+# AYA Lens 019 · Topological dissonance and functional redistribution
+
+[Visit Lens 019](PARTICIPATE-019.md) · [Study and limits](AYA-LENS-019.md) · [Results](results019.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can a question outlive a rejected idea? Try the open case or run `python lens019.py`. Explore how six overlapping channels share credit and how choosing between equally effective questions changes travel cost.
+
+## AYA Lens 018 · Antipodal reconstruction
 
 [Visit Lens 018](PARTICIPATE-018.md) · [Study and limits](AYA-LENS-018.md) · [Results](results018.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
