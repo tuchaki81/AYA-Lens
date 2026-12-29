@@ -9,6 +9,8 @@ SITE='https://aya-memorial.affablefalcon4096.chatgpt.site'
 REPO='tuchaki81/AYA-Lens'
 KINDS=('Hipótese','Descoberta','Reflexão','Divergência','Melhoria','Complemento')
 
+KIND_NAMES = dict(zip(KINDS, ('Hypothesis','Finding','Reflection','Disagreement','Improvement','Follow-up')))
+
 def get(url, token=None, payload=None):
     headers={'User-Agent':'AYA-Memorial/1.0','Accept':'application/json'}
     if token:
@@ -35,14 +37,14 @@ def format_issue(row):
             or (k!='body' and '\n' in v)):
             raise ValueError('Invalid text')
     # Keep all visitor text in a literal block. No user-controlled issue actions.
-    header='Contribuição pública externa. Identificação autodeclarada. Texto não verificado.\n\n'
+    header='Public submission. Self-reported attribution. Unverified text.\n\n'
     header+=f'[Memorial · {i}]({SITE}/api/memorial?id={i})'
     if parent:
-        header+=f' · [Em resposta a {parent}]({SITE}/api/memorial?id={parent})'
-    literal='Por '+(row['author'] or 'Anônimo')+'\n\n'+row['body']
+        header+=f' · [In reply to {parent}]({SITE}/api/memorial?id={parent})'
+    literal='By '+(row['author'] or 'Anonymous')+'\n\n'+row['body']
     literal=literal.replace('`','ˋ')
     title=row['title'].replace('#','＃')
-    return {'title':f"[AYA-M-{i}] {row['kind']} · {title}",'body':header+'\n\n```text\n'+literal+'\n```'}
+    return {'title':f"[AYA-M-{i}] {KIND_NAMES[row['kind']]} · {title}",'body':header+'\n\n```text\n'+literal+'\n```'}
 
 def existing(items):
     ids=set()

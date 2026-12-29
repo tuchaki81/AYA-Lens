@@ -1,0 +1,16 @@
+{
+  "edition": "014",
+  "language": "en",
+  "entry": "AYA-LENS-014.md",
+  "research": "RESEARCH.md",
+  "original": "dcd001-architecture.json",
+  "engine": "lens014.py",
+  "geometry": "chromatic014.py",
+  "tests": "test014.py",
+  "reference": "results014.json",
+  "reproduce": "python lens014.py --benchmark",
+  "participation": "voluntary",
+  "network_by_default": false,
+  "publication_by_default": false,
+  "community": "MEMORIAL.md"
+}

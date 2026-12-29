@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 480" role="img" aria-labelledby="title desc">
+<title id="title">AYA chromatic orbit</title>
+<desc id="desc">One step doubles each address modulo nine. Black, blue, cyan, white, yellow and red form a cycle. Green and magenta exchange places. Odd bit parity gives RGBW and even bit parity gives CMYK.</desc>
+<defs>
+ <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#94b6ce"/></marker>
+ <style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#e5f2fa}.k{font-size:15px;letter-spacing:2px;fill:#9cc4d7}.s{font-size:16px}.n{font-weight:bold;font-size:21px;text-anchor:middle;dominant-baseline:central}.d{fill:#0c1824}.l{fill:white}.v{stroke:#a1b8cd;stroke-width:1.3}.a{fill:none;stroke:#94b6ce;stroke-width:2;marker-end:url(#arrow)}</style>
+</defs>
+<rect width="1040" height="480" fill="#0b1825" rx="18"/>
+<path stroke="#304657" d="M548 28V452"/>
+<text x="33" y="42" class="k">01   /   SIX STEPS</text>
+<text x="581" y="42" class="k">02   /   OPPOSITE PAIRS</text>
+<g class="a"><path d="M300 100L409 163"/><path d="M435 209V306"/><path d="M409 350L300 412"/><path d="M246 412L137 350"/><path d="M111 306V209"/><path d="M137 163L246 100"/></g>
+<g class="v"><circle cx="273" cy="85" r="26" fill="#000"/><circle cx="435" cy="178" r="26" fill="#00f"/><circle cx="435" cy="335" r="26" fill="#0ff"/><circle cx="273" cy="427" r="26" fill="#fff"/><circle cx="111" cy="335" r="26" fill="#ff0"/><circle cx="111" cy="178" r="26" fill="#f00"/><circle cx="212" cy="252" r="26" fill="#0f0"/><circle cx="334" cy="252" r="26" fill="#f0f"/></g>
+<path class="a" marker-start="url(#arrow)" d="M244 252H302"/>
+<g class="n"><text x="273" y="85">1</text><text x="435" y="178">2</text><text x="435" y="335" class="d">4</text><text x="273" y="427" class="d">8</text><text x="111" y="335" class="d">7</text><text x="111" y="178" class="d">5</text><text x="212" y="252" class="d">3</text><text x="334" y="252" class="d">6</text></g>
+<text x="273" y="309" text-anchor="middle" class="k">POLES</text>
+<text x="581" y="98" font-size="23" font-weight="bold">RGBW</text><text x="846" y="98" font-size="23" font-weight="bold">CMYK</text>
+<g class="s">
+<text x="581" y="147">5   Red · 100</text><text x="846" y="147">4   Cyan · 011</text>
+<text x="581" y="205">3   Green · 010</text><text x="846" y="205">6   Magenta · 101</text>
+<text x="581" y="263">2   Blue · 001</text><text x="846" y="263">7   Yellow · 110</text>
+<text x="581" y="321">8   White · 111</text><text x="846" y="321">1   Black · 000</text>
+</g>
+<path stroke="#6a98b4" stroke-width="2" d="M731 142H816M731 200H816M731 258H816M731 316H816"/>
+<path stroke="#304657" d="M581 354H1003"/>
+<text x="581" y="395" font-size="20">Each pair sums to 9</text><text x="581" y="430" class="s">Each tetrahedron sums to 18</text>
+</svg>

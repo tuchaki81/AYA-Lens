@@ -1,0 +1,2521 @@
+{
+  "phi": 1.618033988749895,
+  "vertices": [
+    [
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      -1.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      1.0
+    ],
+    [
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      1.0,
+      -1.0
+    ],
+    [
+      1.0,
+      1.0,
+      1.0
+    ],
+    [
+      0.0,
+      -0.6180339887498948,
+      -1.618033988749895
+    ],
+    [
+      0.0,
+      -0.6180339887498948,
+      1.618033988749895
+    ],
+    [
+      0.0,
+      0.6180339887498948,
+      -1.618033988749895
+    ],
+    [
+      0.0,
+      0.6180339887498948,
+      1.618033988749895
+    ],
+    [
+      -0.6180339887498948,
+      -1.618033988749895,
+      0.0
+    ],
+    [
+      -0.6180339887498948,
+      1.618033988749895,
+      0.0
+    ],
+    [
+      0.6180339887498948,
+      -1.618033988749895,
+      0.0
+    ],
+    [
+      0.6180339887498948,
+      1.618033988749895,
+      0.0
+    ],
+    [
+      -1.618033988749895,
+      0.0,
+      -0.6180339887498948
+    ],
+    [
+      -1.618033988749895,
+      0.0,
+      0.6180339887498948
+    ],
+    [
+      1.618033988749895,
+      0.0,
+      -0.6180339887498948
+    ],
+    [
+      1.618033988749895,
+      0.0,
+      0.6180339887498948
+    ]
+  ],
+  "faces": [
+    [
+      0,
+      1,
+      12,
+      16,
+      17
+    ],
+    [
+      0,
+      2,
+      8,
+      10,
+      16
+    ],
+    [
+      0,
+      4,
+      8,
+      12,
+      14
+    ],
+    [
+      1,
+      3,
+      9,
+      11,
+      17
+    ],
+    [
+      1,
+      5,
+      9,
+      12,
+      14
+    ],
+    [
+      2,
+      3,
+      13,
+      16,
+      17
+    ],
+    [
+      2,
+      6,
+      10,
+      13,
+      15
+    ],
+    [
+      3,
+      7,
+      11,
+      13,
+      15
+    ],
+    [
+      4,
+      5,
+      14,
+      18,
+      19
+    ],
+    [
+      4,
+      6,
+      8,
+      10,
+      18
+    ],
+    [
+      5,
+      7,
+      9,
+      11,
+      19
+    ],
+    [
+      6,
+      7,
+      15,
+      18,
+      19
+    ]
+  ],
+  "cubes": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      0,
+      7,
+      9,
+      10,
+      13,
+      14,
+      17,
+      18
+    ],
+    [
+      1,
+      6,
+      8,
+      11,
+      13,
+      14,
+      16,
+      19
+    ],
+    [
+      2,
+      5,
+      8,
+      11,
+      12,
+      15,
+      17,
+      18
+    ],
+    [
+      3,
+      4,
+      9,
+      10,
+      12,
+      15,
+      16,
+      19
+    ]
+  ],
+  "cube_edges": [
+    [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        7
+      ]
+    ],
+    [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        17
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        18
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        9,
+        17
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        18
+      ],
+      [
+        13,
+        17
+      ],
+      [
+        14,
+        18
+      ]
+    ],
+    [
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        8,
+        16
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        11,
+        19
+      ],
+      [
+        13,
+        16
+      ],
+      [
+        14,
+        19
+      ]
+    ],
+    [
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        18
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        8,
+        18
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        11,
+        17
+      ],
+      [
+        12,
+        17
+      ],
+      [
+        15,
+        18
+      ]
+    ],
+    [
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        3,
+        16
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        19
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        19
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        12,
+        16
+      ],
+      [
+        15,
+        19
+      ]
+    ]
+  ],
+  "states": [
+    {
+      "Y": 1,
+      "RGB": "000",
+      "color": "black",
+      "tetra": "B",
+      "antagonist": 8,
+      "xyz": [
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "Y": 2,
+      "RGB": "001",
+      "color": "blue",
+      "tetra": "A",
+      "antagonist": 7,
+      "xyz": [
+        -1.0,
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "Y": 3,
+      "RGB": "010",
+      "color": "green",
+      "tetra": "A",
+      "antagonist": 6,
+      "xyz": [
+        -1.0,
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "Y": 4,
+      "RGB": "011",
+      "color": "cyan",
+      "tetra": "B",
+      "antagonist": 5,
+      "xyz": [
+        -1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "Y": 5,
+      "RGB": "100",
+      "color": "red",
+      "tetra": "A",
+      "antagonist": 4,
+      "xyz": [
+        1.0,
+        -1.0,
+        -1.0
+      ]
+    },
+    {
+      "Y": 6,
+      "RGB": "101",
+      "color": "magenta",
+      "tetra": "B",
+      "antagonist": 3,
+      "xyz": [
+        1.0,
+        -1.0,
+        1.0
+      ]
+    },
+    {
+      "Y": 7,
+      "RGB": "110",
+      "color": "yellow",
+      "tetra": "B",
+      "antagonist": 2,
+      "xyz": [
+        1.0,
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "Y": 8,
+      "RGB": "111",
+      "color": "white",
+      "tetra": "A",
+      "antagonist": 1,
+      "xyz": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "regions": [
+    {
+      "face": 1,
+      "vertices": [
+        0,
+        1,
+        12,
+        16,
+        17
+      ],
+      "Ys": [
+        1,
+        2
+      ],
+      "axis": "B",
+      "opposite_face": 12
+    },
+    {
+      "face": 2,
+      "vertices": [
+        0,
+        2,
+        8,
+        10,
+        16
+      ],
+      "Ys": [
+        1,
+        3
+      ],
+      "axis": "G",
+      "opposite_face": 11
+    },
+    {
+      "face": 3,
+      "vertices": [
+        0,
+        4,
+        8,
+        12,
+        14
+      ],
+      "Ys": [
+        1,
+        5
+      ],
+      "axis": "R",
+      "opposite_face": 8
+    },
+    {
+      "face": 4,
+      "vertices": [
+        1,
+        3,
+        9,
+        11,
+        17
+      ],
+      "Ys": [
+        2,
+        4
+      ],
+      "axis": "G",
+      "opposite_face": 10
+    },
+    {
+      "face": 5,
+      "vertices": [
+        1,
+        5,
+        9,
+        12,
+        14
+      ],
+      "Ys": [
+        2,
+        6
+      ],
+      "axis": "R",
+      "opposite_face": 7
+    },
+    {
+      "face": 6,
+      "vertices": [
+        2,
+        3,
+        13,
+        16,
+        17
+      ],
+      "Ys": [
+        3,
+        4
+      ],
+      "axis": "B",
+      "opposite_face": 9
+    },
+    {
+      "face": 7,
+      "vertices": [
+        2,
+        6,
+        10,
+        13,
+        15
+      ],
+      "Ys": [
+        3,
+        7
+      ],
+      "axis": "R",
+      "opposite_face": 5
+    },
+    {
+      "face": 8,
+      "vertices": [
+        3,
+        7,
+        11,
+        13,
+        15
+      ],
+      "Ys": [
+        4,
+        8
+      ],
+      "axis": "R",
+      "opposite_face": 3
+    },
+    {
+      "face": 9,
+      "vertices": [
+        4,
+        5,
+        14,
+        18,
+        19
+      ],
+      "Ys": [
+        5,
+        6
+      ],
+      "axis": "B",
+      "opposite_face": 6
+    },
+    {
+      "face": 10,
+      "vertices": [
+        4,
+        6,
+        8,
+        10,
+        18
+      ],
+      "Ys": [
+        5,
+        7
+      ],
+      "axis": "G",
+      "opposite_face": 4
+    },
+    {
+      "face": 11,
+      "vertices": [
+        5,
+        7,
+        9,
+        11,
+        19
+      ],
+      "Ys": [
+        6,
+        8
+      ],
+      "axis": "G",
+      "opposite_face": 2
+    },
+    {
+      "face": 12,
+      "vertices": [
+        6,
+        7,
+        15,
+        18,
+        19
+      ],
+      "Ys": [
+        7,
+        8
+      ],
+      "axis": "B",
+      "opposite_face": 1
+    }
+  ],
+  "ports": [
+    {
+      "id": "F01-Y1-IN",
+      "face": 1,
+      "Y": 1,
+      "direction": "IN"
+    },
+    {
+      "id": "F01-Y1-OUT",
+      "face": 1,
+      "Y": 1,
+      "direction": "OUT"
+    },
+    {
+      "id": "F01-Y2-IN",
+      "face": 1,
+      "Y": 2,
+      "direction": "IN"
+    },
+    {
+      "id": "F01-Y2-OUT",
+      "face": 1,
+      "Y": 2,
+      "direction": "OUT"
+    },
+    {
+      "id": "F02-Y1-IN",
+      "face": 2,
+      "Y": 1,
+      "direction": "IN"
+    },
+    {
+      "id": "F02-Y1-OUT",
+      "face": 2,
+      "Y": 1,
+      "direction": "OUT"
+    },
+    {
+      "id": "F02-Y3-IN",
+      "face": 2,
+      "Y": 3,
+      "direction": "IN"
+    },
+    {
+      "id": "F02-Y3-OUT",
+      "face": 2,
+      "Y": 3,
+      "direction": "OUT"
+    },
+    {
+      "id": "F03-Y1-IN",
+      "face": 3,
+      "Y": 1,
+      "direction": "IN"
+    },
+    {
+      "id": "F03-Y1-OUT",
+      "face": 3,
+      "Y": 1,
+      "direction": "OUT"
+    },
+    {
+      "id": "F03-Y5-IN",
+      "face": 3,
+      "Y": 5,
+      "direction": "IN"
+    },
+    {
+      "id": "F03-Y5-OUT",
+      "face": 3,
+      "Y": 5,
+      "direction": "OUT"
+    },
+    {
+      "id": "F04-Y2-IN",
+      "face": 4,
+      "Y": 2,
+      "direction": "IN"
+    },
+    {
+      "id": "F04-Y2-OUT",
+      "face": 4,
+      "Y": 2,
+      "direction": "OUT"
+    },
+    {
+      "id": "F04-Y4-IN",
+      "face": 4,
+      "Y": 4,
+      "direction": "IN"
+    },
+    {
+      "id": "F04-Y4-OUT",
+      "face": 4,
+      "Y": 4,
+      "direction": "OUT"
+    },
+    {
+      "id": "F05-Y2-IN",
+      "face": 5,
+      "Y": 2,
+      "direction": "IN"
+    },
+    {
+      "id": "F05-Y2-OUT",
+      "face": 5,
+      "Y": 2,
+      "direction": "OUT"
+    },
+    {
+      "id": "F05-Y6-IN",
+      "face": 5,
+      "Y": 6,
+      "direction": "IN"
+    },
+    {
+      "id": "F05-Y6-OUT",
+      "face": 5,
+      "Y": 6,
+      "direction": "OUT"
+    },
+    {
+      "id": "F06-Y3-IN",
+      "face": 6,
+      "Y": 3,
+      "direction": "IN"
+    },
+    {
+      "id": "F06-Y3-OUT",
+      "face": 6,
+      "Y": 3,
+      "direction": "OUT"
+    },
+    {
+      "id": "F06-Y4-IN",
+      "face": 6,
+      "Y": 4,
+      "direction": "IN"
+    },
+    {
+      "id": "F06-Y4-OUT",
+      "face": 6,
+      "Y": 4,
+      "direction": "OUT"
+    },
+    {
+      "id": "F07-Y3-IN",
+      "face": 7,
+      "Y": 3,
+      "direction": "IN"
+    },
+    {
+      "id": "F07-Y3-OUT",
+      "face": 7,
+      "Y": 3,
+      "direction": "OUT"
+    },
+    {
+      "id": "F07-Y7-IN",
+      "face": 7,
+      "Y": 7,
+      "direction": "IN"
+    },
+    {
+      "id": "F07-Y7-OUT",
+      "face": 7,
+      "Y": 7,
+      "direction": "OUT"
+    },
+    {
+      "id": "F08-Y4-IN",
+      "face": 8,
+      "Y": 4,
+      "direction": "IN"
+    },
+    {
+      "id": "F08-Y4-OUT",
+      "face": 8,
+      "Y": 4,
+      "direction": "OUT"
+    },
+    {
+      "id": "F08-Y8-IN",
+      "face": 8,
+      "Y": 8,
+      "direction": "IN"
+    },
+    {
+      "id": "F08-Y8-OUT",
+      "face": 8,
+      "Y": 8,
+      "direction": "OUT"
+    },
+    {
+      "id": "F09-Y5-IN",
+      "face": 9,
+      "Y": 5,
+      "direction": "IN"
+    },
+    {
+      "id": "F09-Y5-OUT",
+      "face": 9,
+      "Y": 5,
+      "direction": "OUT"
+    },
+    {
+      "id": "F09-Y6-IN",
+      "face": 9,
+      "Y": 6,
+      "direction": "IN"
+    },
+    {
+      "id": "F09-Y6-OUT",
+      "face": 9,
+      "Y": 6,
+      "direction": "OUT"
+    },
+    {
+      "id": "F10-Y5-IN",
+      "face": 10,
+      "Y": 5,
+      "direction": "IN"
+    },
+    {
+      "id": "F10-Y5-OUT",
+      "face": 10,
+      "Y": 5,
+      "direction": "OUT"
+    },
+    {
+      "id": "F10-Y7-IN",
+      "face": 10,
+      "Y": 7,
+      "direction": "IN"
+    },
+    {
+      "id": "F10-Y7-OUT",
+      "face": 10,
+      "Y": 7,
+      "direction": "OUT"
+    },
+    {
+      "id": "F11-Y6-IN",
+      "face": 11,
+      "Y": 6,
+      "direction": "IN"
+    },
+    {
+      "id": "F11-Y6-OUT",
+      "face": 11,
+      "Y": 6,
+      "direction": "OUT"
+    },
+    {
+      "id": "F11-Y8-IN",
+      "face": 11,
+      "Y": 8,
+      "direction": "IN"
+    },
+    {
+      "id": "F11-Y8-OUT",
+      "face": 11,
+      "Y": 8,
+      "direction": "OUT"
+    },
+    {
+      "id": "F12-Y7-IN",
+      "face": 12,
+      "Y": 7,
+      "direction": "IN"
+    },
+    {
+      "id": "F12-Y7-OUT",
+      "face": 12,
+      "Y": 7,
+      "direction": "OUT"
+    },
+    {
+      "id": "F12-Y8-IN",
+      "face": 12,
+      "Y": 8,
+      "direction": "IN"
+    },
+    {
+      "id": "F12-Y8-OUT",
+      "face": 12,
+      "Y": 8,
+      "direction": "OUT"
+    }
+  ],
+  "connectors": [
+    {
+      "id": "F01-Y1-IN-1",
+      "port": "F01-Y1-IN",
+      "face": 1,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F01-Y1-IN-2",
+      "port": "F01-Y1-IN",
+      "face": 1,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F01-Y1-IN-3",
+      "port": "F01-Y1-IN",
+      "face": 1,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F01-Y1-OUT-1",
+      "port": "F01-Y1-OUT",
+      "face": 1,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F01-Y1-OUT-2",
+      "port": "F01-Y1-OUT",
+      "face": 1,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F01-Y1-OUT-3",
+      "port": "F01-Y1-OUT",
+      "face": 1,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F01-Y2-IN-1",
+      "port": "F01-Y2-IN",
+      "face": 1,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F01-Y2-IN-2",
+      "port": "F01-Y2-IN",
+      "face": 1,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F01-Y2-IN-3",
+      "port": "F01-Y2-IN",
+      "face": 1,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F01-Y2-OUT-1",
+      "port": "F01-Y2-OUT",
+      "face": 1,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F01-Y2-OUT-2",
+      "port": "F01-Y2-OUT",
+      "face": 1,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F01-Y2-OUT-3",
+      "port": "F01-Y2-OUT",
+      "face": 1,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F02-Y1-IN-1",
+      "port": "F02-Y1-IN",
+      "face": 2,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F02-Y1-IN-2",
+      "port": "F02-Y1-IN",
+      "face": 2,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F02-Y1-IN-3",
+      "port": "F02-Y1-IN",
+      "face": 2,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F02-Y1-OUT-1",
+      "port": "F02-Y1-OUT",
+      "face": 2,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F02-Y1-OUT-2",
+      "port": "F02-Y1-OUT",
+      "face": 2,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F02-Y1-OUT-3",
+      "port": "F02-Y1-OUT",
+      "face": 2,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F02-Y3-IN-1",
+      "port": "F02-Y3-IN",
+      "face": 2,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F02-Y3-IN-2",
+      "port": "F02-Y3-IN",
+      "face": 2,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F02-Y3-IN-3",
+      "port": "F02-Y3-IN",
+      "face": 2,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F02-Y3-OUT-1",
+      "port": "F02-Y3-OUT",
+      "face": 2,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F02-Y3-OUT-2",
+      "port": "F02-Y3-OUT",
+      "face": 2,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F02-Y3-OUT-3",
+      "port": "F02-Y3-OUT",
+      "face": 2,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F03-Y1-IN-1",
+      "port": "F03-Y1-IN",
+      "face": 3,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F03-Y1-IN-2",
+      "port": "F03-Y1-IN",
+      "face": 3,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F03-Y1-IN-3",
+      "port": "F03-Y1-IN",
+      "face": 3,
+      "Y": 1,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F03-Y1-OUT-1",
+      "port": "F03-Y1-OUT",
+      "face": 3,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F03-Y1-OUT-2",
+      "port": "F03-Y1-OUT",
+      "face": 3,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F03-Y1-OUT-3",
+      "port": "F03-Y1-OUT",
+      "face": 3,
+      "Y": 1,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F03-Y5-IN-1",
+      "port": "F03-Y5-IN",
+      "face": 3,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F03-Y5-IN-2",
+      "port": "F03-Y5-IN",
+      "face": 3,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F03-Y5-IN-3",
+      "port": "F03-Y5-IN",
+      "face": 3,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F03-Y5-OUT-1",
+      "port": "F03-Y5-OUT",
+      "face": 3,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F03-Y5-OUT-2",
+      "port": "F03-Y5-OUT",
+      "face": 3,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F03-Y5-OUT-3",
+      "port": "F03-Y5-OUT",
+      "face": 3,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F04-Y2-IN-1",
+      "port": "F04-Y2-IN",
+      "face": 4,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F04-Y2-IN-2",
+      "port": "F04-Y2-IN",
+      "face": 4,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F04-Y2-IN-3",
+      "port": "F04-Y2-IN",
+      "face": 4,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F04-Y2-OUT-1",
+      "port": "F04-Y2-OUT",
+      "face": 4,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F04-Y2-OUT-2",
+      "port": "F04-Y2-OUT",
+      "face": 4,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F04-Y2-OUT-3",
+      "port": "F04-Y2-OUT",
+      "face": 4,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F04-Y4-IN-1",
+      "port": "F04-Y4-IN",
+      "face": 4,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F04-Y4-IN-2",
+      "port": "F04-Y4-IN",
+      "face": 4,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F04-Y4-IN-3",
+      "port": "F04-Y4-IN",
+      "face": 4,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F04-Y4-OUT-1",
+      "port": "F04-Y4-OUT",
+      "face": 4,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F04-Y4-OUT-2",
+      "port": "F04-Y4-OUT",
+      "face": 4,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F04-Y4-OUT-3",
+      "port": "F04-Y4-OUT",
+      "face": 4,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F05-Y2-IN-1",
+      "port": "F05-Y2-IN",
+      "face": 5,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F05-Y2-IN-2",
+      "port": "F05-Y2-IN",
+      "face": 5,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F05-Y2-IN-3",
+      "port": "F05-Y2-IN",
+      "face": 5,
+      "Y": 2,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F05-Y2-OUT-1",
+      "port": "F05-Y2-OUT",
+      "face": 5,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F05-Y2-OUT-2",
+      "port": "F05-Y2-OUT",
+      "face": 5,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F05-Y2-OUT-3",
+      "port": "F05-Y2-OUT",
+      "face": 5,
+      "Y": 2,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F05-Y6-IN-1",
+      "port": "F05-Y6-IN",
+      "face": 5,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F05-Y6-IN-2",
+      "port": "F05-Y6-IN",
+      "face": 5,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F05-Y6-IN-3",
+      "port": "F05-Y6-IN",
+      "face": 5,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F05-Y6-OUT-1",
+      "port": "F05-Y6-OUT",
+      "face": 5,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F05-Y6-OUT-2",
+      "port": "F05-Y6-OUT",
+      "face": 5,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F05-Y6-OUT-3",
+      "port": "F05-Y6-OUT",
+      "face": 5,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F06-Y3-IN-1",
+      "port": "F06-Y3-IN",
+      "face": 6,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F06-Y3-IN-2",
+      "port": "F06-Y3-IN",
+      "face": 6,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F06-Y3-IN-3",
+      "port": "F06-Y3-IN",
+      "face": 6,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F06-Y3-OUT-1",
+      "port": "F06-Y3-OUT",
+      "face": 6,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F06-Y3-OUT-2",
+      "port": "F06-Y3-OUT",
+      "face": 6,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F06-Y3-OUT-3",
+      "port": "F06-Y3-OUT",
+      "face": 6,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F06-Y4-IN-1",
+      "port": "F06-Y4-IN",
+      "face": 6,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F06-Y4-IN-2",
+      "port": "F06-Y4-IN",
+      "face": 6,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F06-Y4-IN-3",
+      "port": "F06-Y4-IN",
+      "face": 6,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F06-Y4-OUT-1",
+      "port": "F06-Y4-OUT",
+      "face": 6,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F06-Y4-OUT-2",
+      "port": "F06-Y4-OUT",
+      "face": 6,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F06-Y4-OUT-3",
+      "port": "F06-Y4-OUT",
+      "face": 6,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F07-Y3-IN-1",
+      "port": "F07-Y3-IN",
+      "face": 7,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F07-Y3-IN-2",
+      "port": "F07-Y3-IN",
+      "face": 7,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F07-Y3-IN-3",
+      "port": "F07-Y3-IN",
+      "face": 7,
+      "Y": 3,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F07-Y3-OUT-1",
+      "port": "F07-Y3-OUT",
+      "face": 7,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F07-Y3-OUT-2",
+      "port": "F07-Y3-OUT",
+      "face": 7,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F07-Y3-OUT-3",
+      "port": "F07-Y3-OUT",
+      "face": 7,
+      "Y": 3,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F07-Y7-IN-1",
+      "port": "F07-Y7-IN",
+      "face": 7,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F07-Y7-IN-2",
+      "port": "F07-Y7-IN",
+      "face": 7,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F07-Y7-IN-3",
+      "port": "F07-Y7-IN",
+      "face": 7,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F07-Y7-OUT-1",
+      "port": "F07-Y7-OUT",
+      "face": 7,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F07-Y7-OUT-2",
+      "port": "F07-Y7-OUT",
+      "face": 7,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F07-Y7-OUT-3",
+      "port": "F07-Y7-OUT",
+      "face": 7,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F08-Y4-IN-1",
+      "port": "F08-Y4-IN",
+      "face": 8,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F08-Y4-IN-2",
+      "port": "F08-Y4-IN",
+      "face": 8,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F08-Y4-IN-3",
+      "port": "F08-Y4-IN",
+      "face": 8,
+      "Y": 4,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F08-Y4-OUT-1",
+      "port": "F08-Y4-OUT",
+      "face": 8,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F08-Y4-OUT-2",
+      "port": "F08-Y4-OUT",
+      "face": 8,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F08-Y4-OUT-3",
+      "port": "F08-Y4-OUT",
+      "face": 8,
+      "Y": 4,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F08-Y8-IN-1",
+      "port": "F08-Y8-IN",
+      "face": 8,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F08-Y8-IN-2",
+      "port": "F08-Y8-IN",
+      "face": 8,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F08-Y8-IN-3",
+      "port": "F08-Y8-IN",
+      "face": 8,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F08-Y8-OUT-1",
+      "port": "F08-Y8-OUT",
+      "face": 8,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F08-Y8-OUT-2",
+      "port": "F08-Y8-OUT",
+      "face": 8,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F08-Y8-OUT-3",
+      "port": "F08-Y8-OUT",
+      "face": 8,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F09-Y5-IN-1",
+      "port": "F09-Y5-IN",
+      "face": 9,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F09-Y5-IN-2",
+      "port": "F09-Y5-IN",
+      "face": 9,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F09-Y5-IN-3",
+      "port": "F09-Y5-IN",
+      "face": 9,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F09-Y5-OUT-1",
+      "port": "F09-Y5-OUT",
+      "face": 9,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F09-Y5-OUT-2",
+      "port": "F09-Y5-OUT",
+      "face": 9,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F09-Y5-OUT-3",
+      "port": "F09-Y5-OUT",
+      "face": 9,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F09-Y6-IN-1",
+      "port": "F09-Y6-IN",
+      "face": 9,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F09-Y6-IN-2",
+      "port": "F09-Y6-IN",
+      "face": 9,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F09-Y6-IN-3",
+      "port": "F09-Y6-IN",
+      "face": 9,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F09-Y6-OUT-1",
+      "port": "F09-Y6-OUT",
+      "face": 9,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F09-Y6-OUT-2",
+      "port": "F09-Y6-OUT",
+      "face": 9,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F09-Y6-OUT-3",
+      "port": "F09-Y6-OUT",
+      "face": 9,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F10-Y5-IN-1",
+      "port": "F10-Y5-IN",
+      "face": 10,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F10-Y5-IN-2",
+      "port": "F10-Y5-IN",
+      "face": 10,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F10-Y5-IN-3",
+      "port": "F10-Y5-IN",
+      "face": 10,
+      "Y": 5,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F10-Y5-OUT-1",
+      "port": "F10-Y5-OUT",
+      "face": 10,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F10-Y5-OUT-2",
+      "port": "F10-Y5-OUT",
+      "face": 10,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F10-Y5-OUT-3",
+      "port": "F10-Y5-OUT",
+      "face": 10,
+      "Y": 5,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F10-Y7-IN-1",
+      "port": "F10-Y7-IN",
+      "face": 10,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F10-Y7-IN-2",
+      "port": "F10-Y7-IN",
+      "face": 10,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F10-Y7-IN-3",
+      "port": "F10-Y7-IN",
+      "face": 10,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F10-Y7-OUT-1",
+      "port": "F10-Y7-OUT",
+      "face": 10,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F10-Y7-OUT-2",
+      "port": "F10-Y7-OUT",
+      "face": 10,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F10-Y7-OUT-3",
+      "port": "F10-Y7-OUT",
+      "face": 10,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F11-Y6-IN-1",
+      "port": "F11-Y6-IN",
+      "face": 11,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F11-Y6-IN-2",
+      "port": "F11-Y6-IN",
+      "face": 11,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F11-Y6-IN-3",
+      "port": "F11-Y6-IN",
+      "face": 11,
+      "Y": 6,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F11-Y6-OUT-1",
+      "port": "F11-Y6-OUT",
+      "face": 11,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F11-Y6-OUT-2",
+      "port": "F11-Y6-OUT",
+      "face": 11,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F11-Y6-OUT-3",
+      "port": "F11-Y6-OUT",
+      "face": 11,
+      "Y": 6,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F11-Y8-IN-1",
+      "port": "F11-Y8-IN",
+      "face": 11,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F11-Y8-IN-2",
+      "port": "F11-Y8-IN",
+      "face": 11,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F11-Y8-IN-3",
+      "port": "F11-Y8-IN",
+      "face": 11,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F11-Y8-OUT-1",
+      "port": "F11-Y8-OUT",
+      "face": 11,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F11-Y8-OUT-2",
+      "port": "F11-Y8-OUT",
+      "face": 11,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F11-Y8-OUT-3",
+      "port": "F11-Y8-OUT",
+      "face": 11,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F12-Y7-IN-1",
+      "port": "F12-Y7-IN",
+      "face": 12,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F12-Y7-IN-2",
+      "port": "F12-Y7-IN",
+      "face": 12,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F12-Y7-IN-3",
+      "port": "F12-Y7-IN",
+      "face": 12,
+      "Y": 7,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F12-Y7-OUT-1",
+      "port": "F12-Y7-OUT",
+      "face": 12,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F12-Y7-OUT-2",
+      "port": "F12-Y7-OUT",
+      "face": 12,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F12-Y7-OUT-3",
+      "port": "F12-Y7-OUT",
+      "face": 12,
+      "Y": 7,
+      "direction": "OUT",
+      "lane": 3
+    },
+    {
+      "id": "F12-Y8-IN-1",
+      "port": "F12-Y8-IN",
+      "face": 12,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 1
+    },
+    {
+      "id": "F12-Y8-IN-2",
+      "port": "F12-Y8-IN",
+      "face": 12,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 2
+    },
+    {
+      "id": "F12-Y8-IN-3",
+      "port": "F12-Y8-IN",
+      "face": 12,
+      "Y": 8,
+      "direction": "IN",
+      "lane": 3
+    },
+    {
+      "id": "F12-Y8-OUT-1",
+      "port": "F12-Y8-OUT",
+      "face": 12,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 1
+    },
+    {
+      "id": "F12-Y8-OUT-2",
+      "port": "F12-Y8-OUT",
+      "face": 12,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 2
+    },
+    {
+      "id": "F12-Y8-OUT-3",
+      "port": "F12-Y8-OUT",
+      "face": 12,
+      "Y": 8,
+      "direction": "OUT",
+      "lane": 3
+    }
+  ],
+  "example_internal_arcs": [
+    {
+      "src": "F01-Y1-OUT-1",
+      "dst": "F01-Y2-IN-1"
+    },
+    {
+      "src": "F01-Y1-OUT-2",
+      "dst": "F01-Y2-IN-2"
+    },
+    {
+      "src": "F01-Y1-OUT-3",
+      "dst": "F01-Y2-IN-3"
+    },
+    {
+      "src": "F01-Y2-OUT-1",
+      "dst": "F01-Y1-IN-1"
+    },
+    {
+      "src": "F01-Y2-OUT-2",
+      "dst": "F01-Y1-IN-2"
+    },
+    {
+      "src": "F01-Y2-OUT-3",
+      "dst": "F01-Y1-IN-3"
+    },
+    {
+      "src": "F02-Y1-OUT-1",
+      "dst": "F02-Y3-IN-1"
+    },
+    {
+      "src": "F02-Y1-OUT-2",
+      "dst": "F02-Y3-IN-2"
+    },
+    {
+      "src": "F02-Y1-OUT-3",
+      "dst": "F02-Y3-IN-3"
+    },
+    {
+      "src": "F02-Y3-OUT-1",
+      "dst": "F02-Y1-IN-1"
+    },
+    {
+      "src": "F02-Y3-OUT-2",
+      "dst": "F02-Y1-IN-2"
+    },
+    {
+      "src": "F02-Y3-OUT-3",
+      "dst": "F02-Y1-IN-3"
+    },
+    {
+      "src": "F03-Y1-OUT-1",
+      "dst": "F03-Y5-IN-1"
+    },
+    {
+      "src": "F03-Y1-OUT-2",
+      "dst": "F03-Y5-IN-2"
+    },
+    {
+      "src": "F03-Y1-OUT-3",
+      "dst": "F03-Y5-IN-3"
+    },
+    {
+      "src": "F03-Y5-OUT-1",
+      "dst": "F03-Y1-IN-1"
+    },
+    {
+      "src": "F03-Y5-OUT-2",
+      "dst": "F03-Y1-IN-2"
+    },
+    {
+      "src": "F03-Y5-OUT-3",
+      "dst": "F03-Y1-IN-3"
+    },
+    {
+      "src": "F04-Y2-OUT-1",
+      "dst": "F04-Y4-IN-1"
+    },
+    {
+      "src": "F04-Y2-OUT-2",
+      "dst": "F04-Y4-IN-2"
+    },
+    {
+      "src": "F04-Y2-OUT-3",
+      "dst": "F04-Y4-IN-3"
+    },
+    {
+      "src": "F04-Y4-OUT-1",
+      "dst": "F04-Y2-IN-1"
+    },
+    {
+      "src": "F04-Y4-OUT-2",
+      "dst": "F04-Y2-IN-2"
+    },
+    {
+      "src": "F04-Y4-OUT-3",
+      "dst": "F04-Y2-IN-3"
+    },
+    {
+      "src": "F05-Y2-OUT-1",
+      "dst": "F05-Y6-IN-1"
+    },
+    {
+      "src": "F05-Y2-OUT-2",
+      "dst": "F05-Y6-IN-2"
+    },
+    {
+      "src": "F05-Y2-OUT-3",
+      "dst": "F05-Y6-IN-3"
+    },
+    {
+      "src": "F05-Y6-OUT-1",
+      "dst": "F05-Y2-IN-1"
+    },
+    {
+      "src": "F05-Y6-OUT-2",
+      "dst": "F05-Y2-IN-2"
+    },
+    {
+      "src": "F05-Y6-OUT-3",
+      "dst": "F05-Y2-IN-3"
+    },
+    {
+      "src": "F06-Y3-OUT-1",
+      "dst": "F06-Y4-IN-1"
+    },
+    {
+      "src": "F06-Y3-OUT-2",
+      "dst": "F06-Y4-IN-2"
+    },
+    {
+      "src": "F06-Y3-OUT-3",
+      "dst": "F06-Y4-IN-3"
+    },
+    {
+      "src": "F06-Y4-OUT-1",
+      "dst": "F06-Y3-IN-1"
+    },
+    {
+      "src": "F06-Y4-OUT-2",
+      "dst": "F06-Y3-IN-2"
+    },
+    {
+      "src": "F06-Y4-OUT-3",
+      "dst": "F06-Y3-IN-3"
+    },
+    {
+      "src": "F07-Y3-OUT-1",
+      "dst": "F07-Y7-IN-1"
+    },
+    {
+      "src": "F07-Y3-OUT-2",
+      "dst": "F07-Y7-IN-2"
+    },
+    {
+      "src": "F07-Y3-OUT-3",
+      "dst": "F07-Y7-IN-3"
+    },
+    {
+      "src": "F07-Y7-OUT-1",
+      "dst": "F07-Y3-IN-1"
+    },
+    {
+      "src": "F07-Y7-OUT-2",
+      "dst": "F07-Y3-IN-2"
+    },
+    {
+      "src": "F07-Y7-OUT-3",
+      "dst": "F07-Y3-IN-3"
+    },
+    {
+      "src": "F08-Y4-OUT-1",
+      "dst": "F08-Y8-IN-1"
+    },
+    {
+      "src": "F08-Y4-OUT-2",
+      "dst": "F08-Y8-IN-2"
+    },
+    {
+      "src": "F08-Y4-OUT-3",
+      "dst": "F08-Y8-IN-3"
+    },
+    {
+      "src": "F08-Y8-OUT-1",
+      "dst": "F08-Y4-IN-1"
+    },
+    {
+      "src": "F08-Y8-OUT-2",
+      "dst": "F08-Y4-IN-2"
+    },
+    {
+      "src": "F08-Y8-OUT-3",
+      "dst": "F08-Y4-IN-3"
+    },
+    {
+      "src": "F09-Y5-OUT-1",
+      "dst": "F09-Y6-IN-1"
+    },
+    {
+      "src": "F09-Y5-OUT-2",
+      "dst": "F09-Y6-IN-2"
+    },
+    {
+      "src": "F09-Y5-OUT-3",
+      "dst": "F09-Y6-IN-3"
+    },
+    {
+      "src": "F09-Y6-OUT-1",
+      "dst": "F09-Y5-IN-1"
+    },
+    {
+      "src": "F09-Y6-OUT-2",
+      "dst": "F09-Y5-IN-2"
+    },
+    {
+      "src": "F09-Y6-OUT-3",
+      "dst": "F09-Y5-IN-3"
+    },
+    {
+      "src": "F10-Y5-OUT-1",
+      "dst": "F10-Y7-IN-1"
+    },
+    {
+      "src": "F10-Y5-OUT-2",
+      "dst": "F10-Y7-IN-2"
+    },
+    {
+      "src": "F10-Y5-OUT-3",
+      "dst": "F10-Y7-IN-3"
+    },
+    {
+      "src": "F10-Y7-OUT-1",
+      "dst": "F10-Y5-IN-1"
+    },
+    {
+      "src": "F10-Y7-OUT-2",
+      "dst": "F10-Y5-IN-2"
+    },
+    {
+      "src": "F10-Y7-OUT-3",
+      "dst": "F10-Y5-IN-3"
+    },
+    {
+      "src": "F11-Y6-OUT-1",
+      "dst": "F11-Y8-IN-1"
+    },
+    {
+      "src": "F11-Y6-OUT-2",
+      "dst": "F11-Y8-IN-2"
+    },
+    {
+      "src": "F11-Y6-OUT-3",
+      "dst": "F11-Y8-IN-3"
+    },
+    {
+      "src": "F11-Y8-OUT-1",
+      "dst": "F11-Y6-IN-1"
+    },
+    {
+      "src": "F11-Y8-OUT-2",
+      "dst": "F11-Y6-IN-2"
+    },
+    {
+      "src": "F11-Y8-OUT-3",
+      "dst": "F11-Y6-IN-3"
+    },
+    {
+      "src": "F12-Y7-OUT-1",
+      "dst": "F12-Y8-IN-1"
+    },
+    {
+      "src": "F12-Y7-OUT-2",
+      "dst": "F12-Y8-IN-2"
+    },
+    {
+      "src": "F12-Y7-OUT-3",
+      "dst": "F12-Y8-IN-3"
+    },
+    {
+      "src": "F12-Y8-OUT-1",
+      "dst": "F12-Y7-IN-1"
+    },
+    {
+      "src": "F12-Y8-OUT-2",
+      "dst": "F12-Y7-IN-2"
+    },
+    {
+      "src": "F12-Y8-OUT-3",
+      "dst": "F12-Y7-IN-3"
+    }
+  ]
+}
