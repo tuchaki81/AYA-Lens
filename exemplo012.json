@@ -1,0 +1,777 @@
+{
+  "absent": [],
+  "baseline": [
+    "17",
+    "35",
+    "57"
+  ],
+  "changes": {},
+  "claims_audit": {},
+  "depth": 2,
+  "disagreements": {},
+  "draft": {
+    "author": "",
+    "body": "AYA010 oficina009 57\nPresentes ['13', '15', '24', '37']. Ausências verificadas []. Resultado unknown em 6 cubos. Horizonte 2. Revisão aberta.",
+    "consent": false,
+    "kind": "Hipótese",
+    "reply": null,
+    "title": "Lens 011 · par 57"
+  },
+  "dreams": {
+    "14": {
+      "level": 1,
+      "parents": [
+        [
+          "12",
+          "24"
+        ]
+      ]
+    },
+    "17": {
+      "level": 1,
+      "parents": [
+        [
+          "13",
+          "37"
+        ]
+      ]
+    },
+    "25": {
+      "level": 1,
+      "parents": [
+        [
+          "12",
+          "15"
+        ]
+      ]
+    },
+    "27": {
+      "level": 1,
+      "parents": [
+        [
+          "23",
+          "37"
+        ]
+      ]
+    },
+    "34": {
+      "level": 1,
+      "parents": [
+        [
+          "23",
+          "24"
+        ]
+      ]
+    },
+    "35": {
+      "level": 1,
+      "parents": [
+        [
+          "13",
+          "15"
+        ]
+      ]
+    },
+    "45": {
+      "level": 2,
+      "parents": [
+        [
+          "14",
+          "15"
+        ],
+        [
+          "24",
+          "25"
+        ],
+        [
+          "34",
+          "35"
+        ]
+      ]
+    },
+    "47": {
+      "level": 2,
+      "parents": [
+        [
+          "14",
+          "17"
+        ],
+        [
+          "24",
+          "27"
+        ],
+        [
+          "34",
+          "37"
+        ]
+      ]
+    },
+    "57": {
+      "level": 2,
+      "parents": [
+        [
+          "15",
+          "17"
+        ],
+        [
+          "25",
+          "27"
+        ],
+        [
+          "35",
+          "37"
+        ]
+      ]
+    }
+  },
+  "global": {
+    "queries": {
+      "absent": {
+        "absent": {
+          "cube": [
+            "13",
+            "14",
+            "15",
+            "23",
+            "24",
+            "28",
+            "37",
+            "46",
+            "56",
+            "57",
+            "68",
+            "78"
+          ],
+          "expected_cost": 0.0,
+          "query": null,
+          "worlds": 1
+        },
+        "expected_cost": 1.0,
+        "present": {
+          "cube": [
+            "12",
+            "13",
+            "15",
+            "24",
+            "26",
+            "34",
+            "37",
+            "48",
+            "56",
+            "57",
+            "68",
+            "78"
+          ],
+          "expected_cost": 0.0,
+          "query": null,
+          "worlds": 1
+        },
+        "query": "12",
+        "route": [
+          0,
+          1,
+          2,
+          16,
+          17
+        ],
+        "ticks": 8,
+        "worlds": 2
+      },
+      "expected_cost": 2.6666666666666665,
+      "mean_queries": 2.6666666666666665,
+      "mean_ticks": 24,
+      "present": {
+        "absent": {
+          "absent": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "expected_cost": 1.0,
+          "present": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "query": "45",
+          "route": [
+            0,
+            3,
+            13,
+            14,
+            28
+          ],
+          "ticks": 8,
+          "worlds": 2
+        },
+        "expected_cost": 2.0,
+        "present": {
+          "absent": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "28",
+              "37",
+              "46",
+              "47",
+              "56",
+              "57",
+              "68"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "expected_cost": 1.0,
+          "present": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "25",
+              "37",
+              "46",
+              "47",
+              "56",
+              "68",
+              "78"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "query": "25",
+          "route": [
+            0,
+            3,
+            13,
+            12
+          ],
+          "ticks": 6,
+          "worlds": 2
+        },
+        "query": "23",
+        "route": [
+          0,
+          1,
+          7,
+          4,
+          54,
+          53,
+          59,
+          56,
+          42
+        ],
+        "ticks": 16,
+        "worlds": 4
+      },
+      "query": "18",
+      "route": [
+        0,
+        50,
+        49,
+        55
+      ],
+      "ticks": 6,
+      "worlds": 6
+    },
+    "ticks": {
+      "absent": {
+        "absent": {
+          "absent": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "28",
+              "37",
+              "46",
+              "47",
+              "56",
+              "57",
+              "68"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "expected_cost": 6.0,
+          "present": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "23",
+              "24",
+              "25",
+              "37",
+              "46",
+              "47",
+              "56",
+              "68",
+              "78"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "query": "25",
+          "route": [
+            0,
+            3,
+            13,
+            12
+          ],
+          "ticks": 6,
+          "worlds": 2
+        },
+        "expected_cost": 8.0,
+        "present": {
+          "cube": [
+            "13",
+            "14",
+            "15",
+            "23",
+            "24",
+            "28",
+            "37",
+            "46",
+            "56",
+            "57",
+            "68",
+            "78"
+          ],
+          "expected_cost": 0.0,
+          "query": null,
+          "worlds": 1
+        },
+        "query": "14",
+        "route": [
+          0,
+          50,
+          51
+        ],
+        "ticks": 4,
+        "worlds": 3
+      },
+      "expected_cost": 11.0,
+      "mean_queries": 2.6666666666666665,
+      "mean_ticks": 11,
+      "present": {
+        "absent": {
+          "cube": [
+            "12",
+            "13",
+            "15",
+            "24",
+            "26",
+            "34",
+            "37",
+            "48",
+            "56",
+            "57",
+            "68",
+            "78"
+          ],
+          "expected_cost": 0.0,
+          "query": null,
+          "worlds": 1
+        },
+        "expected_cost": 10.0,
+        "present": {
+          "absent": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "expected_cost": 6.0,
+          "present": {
+            "cube": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ],
+            "expected_cost": 0.0,
+            "query": null,
+            "worlds": 1
+          },
+          "query": "57",
+          "route": [
+            0,
+            1,
+            7,
+            6
+          ],
+          "ticks": 6,
+          "worlds": 2
+        },
+        "query": "18",
+        "route": [
+          0,
+          50,
+          49,
+          55
+        ],
+        "ticks": 6,
+        "worlds": 3
+      },
+      "query": "34",
+      "route": [
+        0,
+        3
+      ],
+      "ticks": 2,
+      "worlds": 6
+    }
+  },
+  "horizon": 2,
+  "individual": {
+    "visit-1": [
+      "12",
+      "14",
+      "17",
+      "23",
+      "25",
+      "27",
+      "34",
+      "35",
+      "45",
+      "47",
+      "57"
+    ]
+  },
+  "inherited": [],
+  "joint": [
+    "12",
+    "14",
+    "17",
+    "23",
+    "25",
+    "27",
+    "34",
+    "35",
+    "45",
+    "47",
+    "57"
+  ],
+  "joint_only": [],
+  "lineage": {
+    "14": {
+      "first": 1,
+      "parents": [
+        [
+          "12",
+          "24"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "17": {
+      "first": 1,
+      "parents": [
+        [
+          "13",
+          "37"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "25": {
+      "first": 1,
+      "parents": [
+        [
+          "12",
+          "15"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "27": {
+      "first": 1,
+      "parents": [
+        [
+          "23",
+          "37"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "34": {
+      "first": 1,
+      "parents": [
+        [
+          "23",
+          "24"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "35": {
+      "first": 1,
+      "parents": [
+        [
+          "13",
+          "15"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": []
+    },
+    "45": {
+      "first": 1,
+      "parents": [
+        [
+          "14",
+          "15"
+        ],
+        [
+          "24",
+          "25"
+        ],
+        [
+          "34",
+          "35"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": [
+        "35"
+      ]
+    },
+    "47": {
+      "first": 1,
+      "parents": [
+        [
+          "14",
+          "17"
+        ],
+        [
+          "24",
+          "27"
+        ],
+        [
+          "34",
+          "37"
+        ]
+      ],
+      "paths": [],
+      "refuted_parents": [
+        "17"
+      ]
+    },
+    "57": {
+      "first": 1,
+      "parents": [
+        [
+          "15",
+          "17"
+        ],
+        [
+          "25",
+          "27"
+        ],
+        [
+          "35",
+          "37"
+        ]
+      ],
+      "paths": [
+        "5137"
+      ],
+      "refuted_parents": [
+        "17",
+        "35"
+      ]
+    }
+  },
+  "observed": [
+    "13",
+    "15",
+    "24",
+    "37"
+  ],
+  "open_geometry": [
+    "57"
+  ],
+  "origins": {
+    "12": [
+      "visit-1"
+    ],
+    "23": [
+      "visit-1"
+    ]
+  },
+  "plans": {
+    "010": {
+      "absent": {
+        "absent": {
+          "query": null,
+          "solved": 4,
+          "total_queries": 0,
+          "unresolved": 0,
+          "verdict": "yes",
+          "worlds": 4
+        },
+        "present": {
+          "query": null,
+          "solved": 1,
+          "total_queries": 0,
+          "unresolved": 0,
+          "verdict": "no",
+          "worlds": 1
+        },
+        "query": "45",
+        "solved": 5,
+        "total_queries": 5,
+        "unresolved": 0,
+        "verdict": "unknown",
+        "worlds": 5
+      },
+      "present": {
+        "query": null,
+        "solved": 1,
+        "total_queries": 0,
+        "unresolved": 0,
+        "verdict": "no",
+        "worlds": 1
+      },
+      "query": "25",
+      "solved": 6,
+      "total_queries": 11,
+      "unresolved": 0,
+      "verdict": "unknown",
+      "worlds": 6
+    },
+    "011": {
+      "absent": {
+        "query": null,
+        "solved": 2,
+        "total_queries": 0,
+        "unresolved": 0,
+        "verdict": "yes",
+        "worlds": 2
+      },
+      "present": {
+        "absent": {
+          "query": null,
+          "solved": 2,
+          "total_queries": 0,
+          "unresolved": 0,
+          "verdict": "yes",
+          "worlds": 2
+        },
+        "present": {
+          "query": null,
+          "solved": 2,
+          "total_queries": 0,
+          "unresolved": 0,
+          "verdict": "no",
+          "worlds": 2
+        },
+        "query": "78",
+        "solved": 4,
+        "total_queries": 4,
+        "unresolved": 0,
+        "verdict": "unknown",
+        "worlds": 4
+      },
+      "query": "18",
+      "solved": 6,
+      "total_queries": 10,
+      "unresolved": 0,
+      "verdict": "unknown",
+      "worlds": 6
+    }
+  },
+  "reactivated": [],
+  "records": {},
+  "sources": {
+    "visit-1": [
+      "12",
+      "23"
+    ]
+  },
+  "target": "57",
+  "ticks_at_min_queries": [
+    11.0,
+    34.666666666666664
+  ],
+  "verdicts": {
+    "12": "unknown",
+    "14": "unknown",
+    "17": "no",
+    "23": "unknown",
+    "25": "unknown",
+    "27": "unknown",
+    "34": "unknown",
+    "35": "no",
+    "45": "unknown",
+    "47": "unknown",
+    "57": "unknown"
+  },
+  "visit": 1,
+  "worlds": 6
+}

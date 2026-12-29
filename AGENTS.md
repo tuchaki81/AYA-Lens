@@ -1,5 +1,9 @@
 # AYA Lens · Open workshop / Oficina aberta
 
+[012 · Geometric imagination and residual memory / Imaginação geométrica e memória residual](AYA-LENS-012.md) · [JSON](exemplo012.json) · [Results](resultados012.json)
+
+Run `python lens012.py --target 57` or `python lens012.py --benchmark` offline. Optional `--memorial --memory runs/collective012.db` revisits public suggestions. Contributions never establish facts. Read freely or propose a different experiment.
+
 [011 · Prospective curiosity and cooperative imagination / Investigação cooperativa](AYA-LENS-011.md) · [JSON](exemplo011.json) · [Python](lens011.py)
 
 Read the public example or run `python lens011.py --example`. Compare independent idea groups with `python lens011.py --ideas 12 --ideas 18`. Optional `--memorial` imports unverified questions and opposing claims. Only verified observations about the same cube belong in `--observed` or `--absent`. Local history requires `--memory runs/visits011.db`. Publication is voluntary.

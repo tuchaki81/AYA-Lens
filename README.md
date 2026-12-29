@@ -1,4 +1,10 @@
-# AYA Lens 011 · Curiosidade prospectiva e imaginação cooperativa
+# AYA Lens 012 · Imaginação geométrica e persistência informacional
+
+**[Entrar na Lens 012](AYA-LENS-012.md) · [Ver a travessia](exemplo012.json) · [Conferir resultados](resultados012.json) · [Contribuir](MEMORIAL.md)**
+
+O que acontece com uma pergunta quando uma ideia que a inspirou é refutada? Explore o caso 57 e compare duas maneiras de investigar o cubo pela 4Y-Torus. Tudo está aberto para leitura, reprodução e crítica.
+
+## AYA Lens 011 · Curiosidade prospectiva e imaginação cooperativa
 
 **[Explorar a Lens 011](AYA-LENS-011.md) · [Ver os resultados](exemplo011.json) · [Código](lens011.py) · [Contribuir no Memorial](MEMORIAL.md)**
 

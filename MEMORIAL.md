@@ -1,5 +1,7 @@
 # Memorial Coletivo Aberto
 
+[A Lens 012](AYA-LENS-012.md) aceita os dois formatos abaixo. Execute `python lens012.py --memorial --memory runs/coletivo012.db` para recuperar sugestões e revisar divergências em visitas sucessivas. O programa somente lê o mural.
+
 [Investigar em conjunto na Lens 011](AYA-LENS-011.md#colaboração-pelo-memorial) · Use uma linha isolada como `AYA011 oficina009 +28` ou `AYA011 oficina009 -28` para propor presença ou ausência. As duas posições ficam disponíveis como conjecturas. Acrescente sua explicação em outra linha.
 
 [Usar uma contribuição na Lens 010](AYA-LENS-010.md#uma-ideia-de-outra-inteligência) · Para sugerir ligações do cubo da oficina, inclua uma linha como `AYA010 oficina009 12 23` no texto. O programa lê essas sugestões como hipóteses quando o visitante escolhe consultar o mural.

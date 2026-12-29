@@ -1,0 +1,94 @@
+{
+  "geometry": [
+    {
+      "cost_path": 3.66666667,
+      "cost_random": 3.71929825,
+      "eligible": 24,
+      "hit_path": 0.5,
+      "hit_random": 0.42105263,
+      "k": 3
+    },
+    {
+      "cost_path": 2.82666667,
+      "cost_random": 2.91308772,
+      "eligible": 150,
+      "hit_path": 0.52,
+      "hit_random": 0.43470175,
+      "k": 4
+    },
+    {
+      "cost_path": 2.04918033,
+      "cost_random": 2.10823575,
+      "eligible": 366,
+      "hit_path": 0.52459016,
+      "hit_random": 0.48805621,
+      "k": 5
+    },
+    {
+      "cost_path": 1.47865169,
+      "cost_random": 1.50680578,
+      "eligible": 445,
+      "hit_path": 0.50561798,
+      "hit_random": 0.50693419,
+      "k": 6
+    },
+    {
+      "cost_path": 1.18181818,
+      "cost_random": 1.18971861,
+      "eligible": 330,
+      "hit_path": 0.50363636,
+      "hit_random": 0.50833333,
+      "k": 7
+    },
+    {
+      "cost_path": 1.04255319,
+      "cost_random": 1.04255319,
+      "eligible": 141,
+      "hit_path": 0.5035461,
+      "hit_random": 0.50455927,
+      "k": 8
+    }
+  ],
+  "residual": [
+    {
+      "bases": 2730,
+      "events": 7716,
+      "k": 4,
+      "no": 972,
+      "unknown": 5724,
+      "yes": 1020
+    },
+    {
+      "bases": 2448,
+      "events": 9000,
+      "k": 5,
+      "no": 1212,
+      "unknown": 6768,
+      "yes": 1020
+    },
+    {
+      "bases": 1236,
+      "events": 5328,
+      "k": 6,
+      "no": 816,
+      "unknown": 3720,
+      "yes": 792
+    },
+    {
+      "bases": 360,
+      "events": 1536,
+      "k": 7,
+      "no": 312,
+      "unknown": 816,
+      "yes": 408
+    },
+    {
+      "bases": 48,
+      "events": 144,
+      "k": 8,
+      "no": 48,
+      "unknown": 0,
+      "yes": 96
+    }
+  ]
+}
