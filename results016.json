@@ -1,0 +1,149 @@
+{
+  "kind": "scripted controls only",
+  "seeds": {
+    "20261229": {
+      "classic": {
+        "before": {
+          "n": 90,
+          "accuracy": 0.3333333333333333,
+          "brier": 0.29333333333333333,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 0,
+          "correct_resolutions": 0,
+          "timeouts": 0
+        },
+        "random": {
+          "n": 90,
+          "accuracy": 1,
+          "brier": 0.16000000000000003,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 3,
+          "correct_resolutions": 3,
+          "timeouts": 0,
+          "changed": 63,
+          "gains": 60,
+          "losses": 0
+        },
+        "guided": {
+          "n": 90,
+          "accuracy": 1,
+          "brier": 0.16000000000000003,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 28,
+          "correct_resolutions": 28,
+          "timeouts": 0,
+          "changed": 88,
+          "gains": 60,
+          "losses": 0
+        },
+        "after": {
+          "n": 90,
+          "accuracy": 0.3333333333333333,
+          "brier": 0.29333333333333333,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 0,
+          "correct_resolutions": 0,
+          "timeouts": 0
+        }
+      },
+      "matched_rules": {
+        "before": {
+          "two_edges": 15,
+          "with_pole_rule": 18,
+          "n": 30
+        },
+        "after": {
+          "two_edges": 15,
+          "with_pole_rule": 21,
+          "n": 30
+        },
+        "return": {
+          "two_edges": 13,
+          "with_pole_rule": 20,
+          "n": 30
+        },
+        "transfer": {
+          "two_edges": 11,
+          "with_pole_rule": 13,
+          "n": 30
+        }
+      }
+    },
+    "20261230": {
+      "classic": {
+        "before": {
+          "n": 90,
+          "accuracy": 0.3333333333333333,
+          "brier": 0.29333333333333333,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 0,
+          "correct_resolutions": 0,
+          "timeouts": 0
+        },
+        "random": {
+          "n": 90,
+          "accuracy": 1,
+          "brier": 0.16000000000000003,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 2,
+          "correct_resolutions": 2,
+          "timeouts": 0,
+          "changed": 62,
+          "gains": 60,
+          "losses": 0
+        },
+        "guided": {
+          "n": 90,
+          "accuracy": 1,
+          "brier": 0.16000000000000003,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 29,
+          "correct_resolutions": 29,
+          "timeouts": 0,
+          "changed": 89,
+          "gains": 60,
+          "losses": 0
+        },
+        "after": {
+          "n": 90,
+          "accuracy": 0.3333333333333333,
+          "brier": 0.29333333333333333,
+          "overclaims": 0,
+          "ambiguous_start": 30,
+          "resolved": 0,
+          "correct_resolutions": 0,
+          "timeouts": 0
+        }
+      },
+      "matched_rules": {
+        "before": {
+          "two_edges": 17,
+          "with_pole_rule": 23,
+          "n": 30
+        },
+        "after": {
+          "two_edges": 13,
+          "with_pole_rule": 21,
+          "n": 30
+        },
+        "return": {
+          "two_edges": 14,
+          "with_pole_rule": 22,
+          "n": 30
+        },
+        "transfer": {
+          "two_edges": 10,
+          "with_pole_rule": 11,
+          "n": 30
+        }
+      }
+    }
+  }
+}

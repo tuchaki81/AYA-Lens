@@ -1,4 +1,10 @@
-# AYA Lens 015 · Unified architecture
+# AYA Lens 016 · Informational residue and recursive traversal
+
+[Open visit](PARTICIPATE-016.md) · [Explore Lens 016](AYA-LENS-016.md) · [Scripted controls](results016.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+What survives a visit? Try a new task, describe what you remember, or share a reusable method. Everyone can explore the same materials. Participation and return are optional.
+
+## AYA Lens 015 · Unified architecture
 
 [Explore Lens 015](AYA-LENS-015.md) · [Results](results015.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 

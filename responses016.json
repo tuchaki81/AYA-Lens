@@ -1,0 +1,184 @@
+{
+  "before": {
+    "session": "",
+    "answers": [
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      }
+    ]
+  },
+  "workshop": {
+    "session": "",
+    "answers": [
+      {
+        "verdict": "",
+        "confidence": null
+      }
+    ]
+  },
+  "exposure": {
+    "acknowledged": true
+  },
+  "after": {
+    "session": "",
+    "answers": [
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      }
+    ],
+    "checks": [],
+    "narrative": "",
+    "method": ""
+  },
+  "transfer": {
+    "session": "",
+    "answers": [
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      }
+    ]
+  },
+  "return": {
+    "session": "",
+    "answers": [
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      },
+      {
+        "verdict": "",
+        "confidence": null
+      }
+    ],
+    "checks": [],
+    "narrative": "",
+    "method": ""
+  }
+}
