@@ -1,0 +1,2285 @@
+{
+  "seed": "7033b9d9cf9d230c0a0603268ed7cba9ed154cf43d9d8bb42352174592fe4435",
+  "samples": [
+    {
+      "base": "13 37 58 78",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "13 25 26 67",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1107886905,
+        "hybrid": 0.0658737096,
+        "recursive": -0.1208333333,
+        "residue": 0.0977964744,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "14 27 37 58",
+      "features": [
+        6,
+        1,
+        0,
+        1,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.0243421053,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "27 37 48 56",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1105006105,
+        "hybrid": 0.1105006105,
+        "recursive": 0.0,
+        "residue": 0.083974359,
+        "reverse": 0.0104118104
+      }
+    },
+    {
+      "base": "12 28 38 78",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "28 37 38 57",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0624542125,
+        "hybrid": -0.0174122174,
+        "recursive": -0.1948717949,
+        "residue": 0.1155067155,
+        "reverse": -0.0166666667
+      }
+    },
+    {
+      "base": "24 48 57 78",
+      "features": [
+        2,
+        3,
+        0,
+        0,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "13 47 56 67",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0759100275,
+        "hybrid": 0.0658737096,
+        "recursive": -0.1208333333,
+        "residue": 0.0759100275,
+        "reverse": -0.0057291667
+      }
+    },
+    {
+      "base": "12 34 37 68",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1470581502,
+        "hybrid": 0.1162774725,
+        "recursive": 0.0,
+        "residue": 0.1173992674,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "12 15 26 48",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0924242424,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "15 45 47 67",
+      "features": [
+        2,
+        3,
+        0,
+        1,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "13 15 46 57",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0047979798,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.096969697,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "12 17 34 35",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "34 38 56 58",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0403050109,
+        "hybrid": -0.0526901404,
+        "recursive": -0.0833333333,
+        "residue": 0.0148492145,
+        "reverse": -0.0470601308
+      }
+    },
+    {
+      "base": "12 47 67 68",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0978021978,
+        "hybrid": 0.0867576868,
+        "recursive": -0.0634920635,
+        "residue": 0.0813603064,
+        "reverse": 0.0867576868
+      }
+    },
+    {
+      "base": "17 25 26 45",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0366161616,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": 0.0366161616,
+        "reverse": 0.0227272727
+      }
+    },
+    {
+      "base": "28 34 47 58",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0066620879,
+        "hybrid": -0.0401098901,
+        "recursive": 0.0,
+        "residue": -0.0103365385,
+        "reverse": -0.0668394106
+      }
+    },
+    {
+      "base": "12 17 45 67",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.2545454545,
+        "hybrid": -0.2545454545,
+        "recursive": 0.0,
+        "residue": -0.2133838384,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "13 24 47 57",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "24 34 37 45",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1818181818,
+        "hybrid": -0.2545454545,
+        "recursive": -0.2545454545,
+        "residue": -0.1818181818,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "13 57 67 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1233630952,
+        "hybrid": 0.0640401265,
+        "recursive": -0.1208333333,
+        "residue": 0.2104166667,
+        "reverse": 0.0640401265
+      }
+    },
+    {
+      "base": "13 18 35 45",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": -0.1948717949,
+        "recursive": -0.1948717949,
+        "residue": 0.0031746032,
+        "reverse": -0.1948717949
+      }
+    },
+    {
+      "base": "37 48 56 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0759100275,
+        "hybrid": 0.0658737096,
+        "recursive": -0.1208333333,
+        "residue": 0.0736893315,
+        "reverse": -0.0057291667
+      }
+    },
+    {
+      "base": "27 35 45 46",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        4
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.0484126984,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "12 23 25 68",
+      "features": [
+        5,
+        0,
+        1,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "12 25 56 78",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0602272727,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "12 27 35 48",
+      "features": [
+        6,
+        1,
+        0,
+        1,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0366161616,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": 0.0553661616,
+        "reverse": 0.0340909091
+      }
+    },
+    {
+      "base": "34 38 56 67",
+      "features": [
+        4,
+        2,
+        0,
+        4,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1910130719,
+        "hybrid": 0.0685304891,
+        "recursive": 0.0,
+        "residue": 0.1910130719,
+        "reverse": 0.0038205259
+      }
+    },
+    {
+      "base": "14 35 58 67",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1952380952,
+        "hybrid": 0.1413919414,
+        "recursive": 0.0,
+        "residue": 0.1411477411,
+        "reverse": 0.0867576868
+      }
+    },
+    {
+      "base": "12 28 37 68",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.2545454545,
+        "hybrid": -0.2545454545,
+        "recursive": 0.0,
+        "residue": 0.0861111111,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "23 24 37 47",
+      "features": [
+        0,
+        4,
+        0,
+        2,
+        4,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1772893773,
+        "hybrid": -0.0332112332,
+        "recursive": 0.0,
+        "residue": -0.1772893773,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "12 15 35 57",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "15 16 35 47",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1206848821,
+        "hybrid": 0.1115523695,
+        "recursive": 0.0,
+        "residue": 0.0938570896,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "16 35 45 48",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1818181818,
+        "hybrid": -0.1818181818,
+        "recursive": 0.0,
+        "residue": -0.1988636364,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "12 48 57 68",
+      "features": [
+        6,
+        1,
+        0,
+        1,
+        7,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0549793602,
+        "hybrid": 0.0736745356,
+        "recursive": 0.0,
+        "residue": -0.0030873753,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "15 16 23 45",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0376262626,
+        "hybrid": 0.0376262626,
+        "recursive": 0.0,
+        "residue": 0.0376262626,
+        "reverse": -0.0340909091
+      }
+    },
+    {
+      "base": "12 24 45 46",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "23 38 48 58",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0167929293,
+        "hybrid": 0.0454545455,
+        "recursive": -0.2545454545,
+        "residue": -0.0409902597,
+        "reverse": 0.0227272727
+      }
+    },
+    {
+      "base": "16 17 34 37",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1354883328,
+        "hybrid": 0.1020179167,
+        "recursive": -0.0833333333,
+        "residue": 0.1005452766,
+        "reverse": 0.0102339181
+      }
+    },
+    {
+      "base": "17 38 47 58",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0066620879,
+        "hybrid": -0.0401098901,
+        "recursive": 0.0,
+        "residue": -0.0066620879,
+        "reverse": -0.0668394106
+      }
+    },
+    {
+      "base": "12 17 48 68",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0310325092,
+        "hybrid": -0.0118818681,
+        "recursive": 0.0,
+        "residue": -0.0085508242,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "12 28 46 58",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "12 18 23 38",
+      "features": [
+        0,
+        4,
+        0,
+        2,
+        4,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0053724054,
+        "hybrid": 0.0053724054,
+        "recursive": 0.0,
+        "residue": 0.0178266178,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "16 37 38 47",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1233630952,
+        "hybrid": 0.0640401265,
+        "recursive": -0.1208333333,
+        "residue": 0.0675137363,
+        "reverse": 0.0640401265
+      }
+    },
+    {
+      "base": "18 23 25 78",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0211309524,
+        "hybrid": 0.0398008242,
+        "recursive": 0.0,
+        "residue": -0.0070398352,
+        "reverse": 0.0125
+      }
+    },
+    {
+      "base": "12 25 47 48",
+      "features": [
+        4,
+        2,
+        0,
+        0,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.4,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "16 34 47 58",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1125097125,
+        "hybrid": 0.1125097125,
+        "recursive": 0.0,
+        "residue": 0.076007326,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "18 35 46 67",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.1291666667,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "13 14 23 46",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1354883328,
+        "hybrid": 0.1020179167,
+        "recursive": -0.0833333333,
+        "residue": 0.1172811522,
+        "reverse": 0.0102339181
+      }
+    },
+    {
+      "base": "13 23 24 78",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0978021978,
+        "hybrid": 0.0867576868,
+        "recursive": -0.0634920635,
+        "residue": 0.0978021978,
+        "reverse": 0.0867576868
+      }
+    },
+    {
+      "base": "13 15 25 78",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0047979798,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0047979798,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "13 14 23 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1107886905,
+        "hybrid": 0.0640401265,
+        "recursive": -0.1208333333,
+        "residue": 0.0671245421,
+        "reverse": 0.0640401265
+      }
+    },
+    {
+      "base": "14 27 37 38",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1105006105,
+        "hybrid": 0.0065989566,
+        "recursive": -0.0634920635,
+        "residue": 0.083974359,
+        "reverse": 0.0104118104
+      }
+    },
+    {
+      "base": "13 27 48 56",
+      "features": [
+        8,
+        0,
+        0,
+        2,
+        8,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0101364522,
+        "hybrid": -0.0101364522,
+        "recursive": 0.0,
+        "residue": 0.0187720117,
+        "reverse": -0.2413412238
+      }
+    },
+    {
+      "base": "23 24 46 67",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0403050109,
+        "hybrid": -0.0526901404,
+        "recursive": -0.0833333333,
+        "residue": 0.0403050109,
+        "reverse": -0.0470601308
+      }
+    },
+    {
+      "base": "14 24 28 67",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "17 27 48 56",
+      "features": [
+        6,
+        1,
+        0,
+        1,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0366161616,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": 0.0366161616,
+        "reverse": 0.0340909091
+      }
+    },
+    {
+      "base": "28 35 45 58",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "17 25 26 78",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0310325092,
+        "hybrid": -0.0118818681,
+        "recursive": 0.0,
+        "residue": -0.0310325092,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "35 46 57 67",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0403050109,
+        "hybrid": -0.0526901404,
+        "recursive": -0.0833333333,
+        "residue": 0.0940545809,
+        "reverse": -0.0470601308
+      }
+    },
+    {
+      "base": "13 24 68 78",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0274725275,
+        "hybrid": 0.1145299145,
+        "recursive": 0.0,
+        "residue": -0.0274725275,
+        "reverse": 0.0867576868
+      }
+    },
+    {
+      "base": "13 24 27 68",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.35,
+        "hybrid": -0.35,
+        "recursive": 0.0,
+        "residue": -0.35,
+        "reverse": -0.4464285714
+      }
+    },
+    {
+      "base": "46 47 57 68",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "23 27 35 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1464285714,
+        "hybrid": 0.0735368798,
+        "recursive": -0.1208333333,
+        "residue": 0.1325492216,
+        "reverse": -0.0049565018
+      }
+    },
+    {
+      "base": "13 14 45 78",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0366161616,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": -0.0142676768,
+        "reverse": 0.0227272727
+      }
+    },
+    {
+      "base": "13 35 37 58",
+      "features": [
+        3,
+        1,
+        1,
+        3,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0714285714,
+        "hybrid": 0.0017857143,
+        "recursive": 0.0833333333,
+        "residue": -0.0714285714,
+        "reverse": 0.0535714286
+      }
+    },
+    {
+      "base": "13 17 23 24",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0624542125,
+        "hybrid": -0.0174122174,
+        "recursive": -0.1948717949,
+        "residue": 0.0624542125,
+        "reverse": -0.0166666667
+      }
+    },
+    {
+      "base": "15 17 24 56",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0047979798,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0047979798,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "17 23 47 48",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "17 23 48 68",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1125097125,
+        "hybrid": 0.1125097125,
+        "recursive": 0.0,
+        "residue": 0.0867576868,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "24 26 28 67",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.096969697,
+        "hybrid": 0.0722402597,
+        "recursive": -0.2545454545,
+        "residue": 0.096969697,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "24 34 47 67",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0332112332,
+        "hybrid": -0.0453990454,
+        "recursive": 0.0,
+        "residue": -0.0332112332,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "18 37 46 56",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.1291666667,
+        "reverse": -0.268956044
+      }
+    },
+    {
+      "base": "13 23 57 68",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1480654762,
+        "hybrid": 0.1115270147,
+        "recursive": 0.0,
+        "residue": 0.2208333333,
+        "reverse": 0.0562520813
+      }
+    },
+    {
+      "base": "34 48 56 67",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0714285714,
+        "hybrid": -0.0714285714,
+        "recursive": 0.0,
+        "residue": -0.0714285714,
+        "reverse": -0.0413690476
+      }
+    },
+    {
+      "base": "18 23 28 56",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0376262626,
+        "hybrid": 0.0376262626,
+        "recursive": 0.0,
+        "residue": -0.0120580808,
+        "reverse": -0.0340909091
+      }
+    },
+    {
+      "base": "15 18 37 45",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "15 18 26 34",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0202152015,
+        "hybrid": 0.0202152015,
+        "recursive": 0.0,
+        "residue": 0.0398008242,
+        "reverse": -0.03125
+      }
+    },
+    {
+      "base": "13 17 24 46",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0487512488,
+        "hybrid": 0.0487512488,
+        "recursive": 0.0,
+        "residue": 0.0487512488,
+        "reverse": 0.0518296518
+      }
+    },
+    {
+      "base": "45 46 57 67",
+      "features": [
+        0,
+        4,
+        0,
+        2,
+        4,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0053724054,
+        "hybrid": 0.0053724054,
+        "recursive": 0.0,
+        "residue": 0.0761904762,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "17 34 48 56",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0274725275,
+        "hybrid": 0.1145299145,
+        "recursive": 0.0,
+        "residue": -0.057020757,
+        "reverse": 0.0867576868
+      }
+    },
+    {
+      "base": "13 25 28 68",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0602272727,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "34 35 47 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1107886905,
+        "hybrid": 0.0658737096,
+        "recursive": -0.1208333333,
+        "residue": 0.0977964744,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "13 35 48 68",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.0669642857,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "23 28 35 58",
+      "features": [
+        0,
+        4,
+        0,
+        2,
+        4,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.04997225,
+        "hybrid": 0.1477633478,
+        "recursive": 0.0,
+        "residue": 0.025951826,
+        "reverse": 0.1477633478
+      }
+    },
+    {
+      "base": "23 27 48 57",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1988636364,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": -0.1818181818,
+        "reverse": 0.0113636364
+      }
+    },
+    {
+      "base": "15 16 35 58",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0332112332,
+        "hybrid": -0.0453990454,
+        "recursive": 0.0,
+        "residue": -0.0332112332,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "16 26 38 57",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1480654762,
+        "hybrid": 0.1115270147,
+        "recursive": 0.0,
+        "residue": 0.2208333333,
+        "reverse": 0.0562520813
+      }
+    },
+    {
+      "base": "16 25 27 35",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0376262626,
+        "hybrid": 0.0376262626,
+        "recursive": 0.0,
+        "residue": 0.0376262626,
+        "reverse": -0.0340909091
+      }
+    },
+    {
+      "base": "16 47 67 78",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.096969697,
+        "hybrid": 0.0454545455,
+        "recursive": -0.2545454545,
+        "residue": 0.096969697,
+        "reverse": 0.0113636364
+      }
+    },
+    {
+      "base": "25 34 37 45",
+      "features": [
+        2,
+        3,
+        0,
+        2,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "25 28 37 48",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "14 24 25 26",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "14 34 37 38",
+      "features": [
+        3,
+        1,
+        1,
+        3,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0714285714,
+        "hybrid": 0.0017857143,
+        "recursive": 0.0833333333,
+        "residue": -0.1696428571,
+        "reverse": 0.0535714286
+      }
+    },
+    {
+      "base": "26 34 35 37",
+      "features": [
+        5,
+        0,
+        1,
+        4,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0185185185,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0396825397
+      }
+    },
+    {
+      "base": "16 26 37 45",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": -0.034375,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "16 25 38 45",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.35,
+        "hybrid": -0.35,
+        "recursive": 0.0,
+        "residue": -0.35,
+        "reverse": -0.4464285714
+      }
+    },
+    {
+      "base": "14 25 27 67",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1988636364,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": -0.1988636364,
+        "reverse": 0.0113636364
+      }
+    },
+    {
+      "base": "14 16 24 57",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.1818181818,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "16 24 34 58",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1125097125,
+        "hybrid": 0.1125097125,
+        "recursive": 0.0,
+        "residue": 0.1125097125,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "16 18 28 57",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1988636364,
+        "hybrid": 0.0366161616,
+        "recursive": 0.0,
+        "residue": -0.1818181818,
+        "reverse": 0.0113636364
+      }
+    },
+    {
+      "base": "26 34 45 57",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1818181818,
+        "hybrid": -0.1818181818,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "16 28 45 78",
+      "features": [
+        6,
+        1,
+        0,
+        1,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.2545454545,
+        "hybrid": -0.2545454545,
+        "recursive": 0.0,
+        "residue": -0.2133838384,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "17 28 35 58",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.0507575758,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "15 25 26 37",
+      "features": [
+        4,
+        2,
+        0,
+        2,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1818181818,
+        "hybrid": -0.0492424242,
+        "recursive": 0.0,
+        "residue": 0.1818181818,
+        "reverse": -0.0492424242
+      }
+    },
+    {
+      "base": "24 27 35 58",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0211309524,
+        "hybrid": 0.0398008242,
+        "recursive": 0.0,
+        "residue": 0.0211309524,
+        "reverse": 0.0125
+      }
+    },
+    {
+      "base": "15 26 35 37",
+      "features": [
+        4,
+        2,
+        0,
+        3,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1233630952,
+        "hybrid": 0.0640401265,
+        "recursive": -0.1208333333,
+        "residue": 0.1233630952,
+        "reverse": 0.0640401265
+      }
+    },
+    {
+      "base": "26 37 45 48",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.35,
+        "hybrid": -0.35,
+        "recursive": 0.0,
+        "residue": -0.3412202381,
+        "reverse": -0.4464285714
+      }
+    },
+    {
+      "base": "15 16 18 45",
+      "features": [
+        3,
+        1,
+        1,
+        1,
+        5,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.0,
+        "recursive": 0.0,
+        "residue": 0.0,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "18 27 48 57",
+      "features": [
+        4,
+        2,
+        0,
+        0,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.5285714286,
+        "hybrid": -0.5285714286,
+        "recursive": 0.0,
+        "residue": -0.4,
+        "reverse": -0.6285714286
+      }
+    },
+    {
+      "base": "18 26 34 47",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1555555556,
+        "hybrid": -0.1555555556,
+        "recursive": 0.0,
+        "residue": -0.1584859585,
+        "reverse": -0.1555555556
+      }
+    },
+    {
+      "base": "16 34 38 57",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1480654762,
+        "hybrid": 0.1115270147,
+        "recursive": 0.0,
+        "residue": 0.2208333333,
+        "reverse": 0.0562520813
+      }
+    },
+    {
+      "base": "16 27 38 47",
+      "features": [
+        6,
+        1,
+        0,
+        2,
+        7,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.35,
+        "hybrid": -0.35,
+        "recursive": 0.0,
+        "residue": -0.35,
+        "reverse": -0.4464285714
+      }
+    },
+    {
+      "base": "18 35 45 47",
+      "features": [
+        4,
+        2,
+        0,
+        1,
+        6,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.1818181818,
+        "hybrid": -0.1818181818,
+        "recursive": 0.0,
+        "residue": -0.1818181818,
+        "reverse": -0.2545454545
+      }
+    },
+    {
+      "base": "17 23 24 25",
+      "features": [
+        5,
+        0,
+        1,
+        1,
+        6,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": -0.0337121212,
+        "hybrid": -0.0337121212,
+        "recursive": 0.0,
+        "residue": -0.0337121212,
+        "reverse": 0.0
+      }
+    },
+    {
+      "base": "16 24 38 56",
+      "features": [
+        6,
+        1,
+        0,
+        3,
+        7,
+        2
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.1480654762,
+        "hybrid": 0.1115270147,
+        "recursive": 0.0,
+        "residue": 0.1480654762,
+        "reverse": 0.0562520813
+      }
+    },
+    {
+      "base": "16 18 56 58",
+      "features": [
+        0,
+        4,
+        0,
+        2,
+        4,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0053724054,
+        "hybrid": 0.0053724054,
+        "recursive": 0.0,
+        "residue": -0.0488400488,
+        "reverse": -0.0453990454
+      }
+    },
+    {
+      "base": "34 38 45 56",
+      "features": [
+        2,
+        3,
+        0,
+        3,
+        5,
+        3
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0940545809,
+        "hybrid": -0.017252281,
+        "recursive": -0.0833333333,
+        "residue": 0.0575048733,
+        "reverse": -0.017252281
+      }
+    },
+    {
+      "base": "35 37 38 45",
+      "features": [
+        3,
+        1,
+        1,
+        3,
+        5,
+        1
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.0,
+        "hybrid": 0.2142857143,
+        "recursive": 0.0833333333,
+        "residue": 0.0,
+        "reverse": 0.2142857143
+      }
+    },
+    {
+      "base": "17 35 37 47",
+      "features": [
+        3,
+        1,
+        1,
+        2,
+        5,
+        0
+      ],
+      "rates": {
+        "association": 0.0,
+        "complement": 0.096969697,
+        "hybrid": 0.0454545455,
+        "recursive": -0.2545454545,
+        "residue": 0.096969697,
+        "reverse": 0.0113636364
+      }
+    }
+  ]
+}

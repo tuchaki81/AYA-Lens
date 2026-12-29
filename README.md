@@ -1,4 +1,10 @@
-# AYA Lens 022 · Generative residue and informational inheritance
+# AYA Lens 023 · Adaptive geometric activation and contextual intelligence
+
+[Visit Lens 023](PARTICIPATE-023.md) · [Study](AYA-LENS-023.md) · [Per-base table](bases023.csv) · [Results](results023.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can the observed geometry help select a question generator? Try the open exercise or run `python lens023.py --select 12 13 25 26 46 --target 57`. Compare fixed and adaptive choices on 120 additional bases.
+
+## AYA Lens 022 · Generative residue and informational inheritance
 
 [Visit Lens 022](PARTICIPATE-022.md) · [Study and controls](AYA-LENS-022.md) · [Portable seed](portable022.json) · [Results](results022.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 

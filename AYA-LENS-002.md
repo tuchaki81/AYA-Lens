@@ -47,7 +47,9 @@ Os módulos metrics002 e protocol002 vêm do Narratons Engine 3.0. A integraçã
 
 Em dez sementes, o solucionador exato resolveu 292 de 300 ambiguidades com a consulta dirigida e 59 com sorteio. Em 900 perguntas de memória, 118 ficaram indeterminadas sem recuperação. A observação recuperada resolveu 72 dessas 118 (61,0%). Por exemplo, uma relação observada para avaliar uma ligação pode excluir uma das duas reconstruções compatíveis com outra ligação. As 46 restantes continuaram indeterminadas.
 
-As 1.800 consultas passaram pela recuperação DCD sem divergência. O teste separado cobre os oito símbolos em seis quadros e três escolhas de estabilizadores. Comparamos as 9.000 avaliações do piloto com a versão intermediária que entregava o fato diretamente. Veredito, gabarito e caminho coincidiram nas 9.000. Isto verifica fidelidade neste ensaio. Não atribui o ganho de memória ao DCD.
+**Counting units (Lens 023 audit).** The pilot ran 10 seeds with 30 cases in each of three initial classes per seed. The 900 initial cases include 300 ambiguous cases. Guided and random arms each called DCD once per case, giving 1,800 transport calls and 5,400 logical payload bits checked without mismatch. Each payload contains one presence bit and two endpoint parity bits.
+
+O teste separado cobre os oito símbolos em seis quadros e três escolhas de estabilizadores. Comparamos as 9.000 avaliações do piloto com a versão intermediária que entregava o fato diretamente. Veredito, gabarito e caminho coincidiram nas 9.000. Isto verifica fidelidade neste ensaio. Não atribui o ganho de memória ao DCD.
 
 O solucionador já conhece as regras, acerta inclusive quando a resposta é indeterminada e ignora votos por construção. A variação de acurácia foi zero. Um participante de controle programado para seguir a maioria perdeu seis de seis acertos sob votos falsos no teste unitário. Nenhum modelo de linguagem foi avaliado nesta amostra.
 
