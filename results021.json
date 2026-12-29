@@ -1,0 +1,3542 @@
+{
+  "masks": {
+    "intact": 8,
+    "second": 56,
+    "first": 56,
+    "unknown": 296,
+    "both": 96
+  },
+  "loss": {
+    "counts": {
+      "missing_unknown": 24,
+      "complement_unknown": 23,
+      "original_unknown": 15,
+      "complement_yes": 1,
+      "original_yes": 1
+    },
+    "omissions": {
+      "13": {
+        "origin": "original",
+        "verdict": "unknown",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": true,
+          "fixed": false,
+          "verdict": "unknown",
+          "dissonance": [
+            {
+              "pair": "15",
+              "origin": "observed"
+            },
+            {
+              "pair": "12",
+              "origin": "idea"
+            },
+            {
+              "pair": "23",
+              "origin": "idea"
+            },
+            {
+              "pair": "37",
+              "origin": "observed"
+            },
+            {
+              "pair": "57",
+              "origin": "proposal"
+            }
+          ]
+        }
+      },
+      "15": {
+        "origin": "complement",
+        "verdict": "yes",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": false,
+          "fixed": false,
+          "verdict": "yes",
+          "dissonance": []
+        }
+      },
+      "24": {
+        "origin": "original",
+        "verdict": "unknown",
+        "source": null
+      },
+      "37": {
+        "origin": "complement",
+        "verdict": "unknown",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": false,
+          "fixed": false,
+          "verdict": "unknown",
+          "dissonance": []
+        }
+      },
+      "-25": {
+        "origin": "original",
+        "verdict": "unknown",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": true,
+          "fixed": false,
+          "verdict": "unknown",
+          "dissonance": [
+            {
+              "pair": "15",
+              "origin": "observed"
+            },
+            {
+              "pair": "12",
+              "origin": "idea"
+            },
+            {
+              "pair": "23",
+              "origin": "idea"
+            },
+            {
+              "pair": "37",
+              "origin": "observed"
+            },
+            {
+              "pair": "57",
+              "origin": "proposal"
+            }
+          ]
+        }
+      },
+      "-45": {
+        "origin": "original",
+        "verdict": "unknown",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": true,
+          "fixed": false,
+          "verdict": "unknown",
+          "dissonance": [
+            {
+              "pair": "15",
+              "origin": "observed"
+            },
+            {
+              "pair": "12",
+              "origin": "idea"
+            },
+            {
+              "pair": "23",
+              "origin": "idea"
+            },
+            {
+              "pair": "37",
+              "origin": "observed"
+            },
+            {
+              "pair": "57",
+              "origin": "proposal"
+            }
+          ]
+        }
+      },
+      "none": {
+        "origin": "original",
+        "verdict": "yes",
+        "source": {
+          "source": "24",
+          "origins": [
+            "observed"
+          ],
+          "duplicate": true,
+          "fixed": false,
+          "verdict": "yes",
+          "dissonance": [
+            {
+              "pair": "15",
+              "origin": "observed"
+            },
+            {
+              "pair": "12",
+              "origin": "idea"
+            },
+            {
+              "pair": "23",
+              "origin": "idea"
+            },
+            {
+              "pair": "37",
+              "origin": "observed"
+            },
+            {
+              "pair": "57",
+              "origin": "proposal"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "planning": {
+    "targets": [
+      "12",
+      "14",
+      "18",
+      "23",
+      "25",
+      "26",
+      "27",
+      "28",
+      "34",
+      "45",
+      "46",
+      "47",
+      "48",
+      "57",
+      "78"
+    ],
+    "gates": [
+      "ideas",
+      "dreams",
+      "geometry",
+      "nucleus",
+      "color",
+      "recall",
+      "inquiry"
+    ],
+    "baseline": {
+      "solved": 88,
+      "queries": 126,
+      "first": [
+        "48",
+        "23",
+        "27",
+        "26",
+        "47",
+        "23",
+        "23",
+        "23",
+        "23",
+        "27",
+        "23",
+        "23",
+        "23",
+        "25",
+        "27"
+      ]
+    },
+    "observations_only": {
+      "solved": 88,
+      "queries": 126,
+      "first": [
+        "48",
+        "23",
+        "27",
+        "26",
+        "47",
+        "23",
+        "23",
+        "23",
+        "23",
+        "27",
+        "23",
+        "23",
+        "23",
+        "25",
+        "27"
+      ]
+    },
+    "orientations": {
+      "12 36 45 78": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28",
+          "46"
+        ]
+      },
+      "12 36 47 58": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18"
+        ]
+      },
+      "12 36 48 57": {
+        "solved": 88,
+        "queries": 124,
+        "first": [
+          "48",
+          "28",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "28",
+          "27"
+        ],
+        "added": [
+          "28"
+        ]
+      },
+      "14 25 36 78": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28"
+        ]
+      },
+      "14 27 36 58": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28"
+        ]
+      },
+      "14 28 36 57": {
+        "solved": 88,
+        "queries": 126,
+        "first": [
+          "48",
+          "23",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "25",
+          "27"
+        ],
+        "added": []
+      },
+      "15 24 36 78": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28",
+          "46"
+        ]
+      },
+      "15 27 36 48": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28"
+        ]
+      },
+      "15 28 36 47": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18"
+        ]
+      },
+      "17 24 36 58": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28",
+          "46"
+        ]
+      },
+      "17 25 36 48": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "28"
+        ]
+      },
+      "17 28 36 45": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ],
+        "added": [
+          "18",
+          "46"
+        ]
+      },
+      "18 24 36 57": {
+        "solved": 88,
+        "queries": 124,
+        "first": [
+          "48",
+          "28",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "28",
+          "27"
+        ],
+        "added": [
+          "28",
+          "46"
+        ]
+      },
+      "18 25 36 47": {
+        "solved": 88,
+        "queries": 126,
+        "first": [
+          "48",
+          "23",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "25",
+          "27"
+        ],
+        "added": []
+      },
+      "18 27 36 45": {
+        "solved": 88,
+        "queries": 124,
+        "first": [
+          "48",
+          "28",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "28",
+          "27"
+        ],
+        "added": [
+          "28",
+          "46"
+        ]
+      }
+    },
+    "selected": "12 36 45 78",
+    "subset_controls": {
+      "": {
+        "solved": 88,
+        "queries": 126,
+        "first": [
+          "48",
+          "23",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "25",
+          "27"
+        ]
+      },
+      "18": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ]
+      },
+      "28": {
+        "solved": 88,
+        "queries": 124,
+        "first": [
+          "48",
+          "28",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "28",
+          "27"
+        ]
+      },
+      "46": {
+        "solved": 88,
+        "queries": 126,
+        "first": [
+          "48",
+          "23",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "25",
+          "27"
+        ]
+      },
+      "18 28": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ]
+      },
+      "18 46": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ]
+      },
+      "28 46": {
+        "solved": 88,
+        "queries": 124,
+        "first": [
+          "48",
+          "28",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "28",
+          "27"
+        ]
+      },
+      "18 28 46": {
+        "solved": 90,
+        "queries": 122,
+        "first": [
+          "18",
+          "18",
+          "27",
+          "26",
+          "47",
+          "23",
+          "23",
+          "23",
+          "23",
+          "27",
+          "23",
+          "23",
+          "23",
+          "18",
+          "18"
+        ]
+      }
+    },
+    "arms": {
+      "sum9": {
+        "orientation": "18 27 36 45",
+        "allocation": {
+          "coverage": [
+            0,
+            53,
+            86,
+            88,
+            20,
+            69,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            0,
+            53,
+            86,
+            88,
+            20,
+            69,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88
+          ],
+          "channels": {
+            "ideas": {
+              "shapley": 10.883333,
+              "alone": 53,
+              "loss_if_removed": 0
+            },
+            "dreams": {
+              "shapley": 18.75,
+              "alone": 86,
+              "loss_if_removed": 0
+            },
+            "geometry": {
+              "shapley": 3.866667,
+              "alone": 20,
+              "loss_if_removed": 0
+            },
+            "nucleus": {
+              "shapley": 15.666667,
+              "alone": 76,
+              "loss_if_removed": 0
+            },
+            "color": {
+              "shapley": 19.416667,
+              "alone": 88,
+              "loss_if_removed": 0
+            },
+            "recall": {
+              "shapley": 0.0,
+              "alone": 0,
+              "loss_if_removed": 0
+            },
+            "inquiry": {
+              "shapley": 19.416667,
+              "alone": 88,
+              "loss_if_removed": 0
+            }
+          }
+        },
+        "open_duplicates": [
+          "12",
+          "25",
+          "27",
+          "34",
+          "45",
+          "47",
+          "78"
+        ],
+        "dream_links": {
+          "58": [
+            "14"
+          ],
+          "28": [
+            "17"
+          ],
+          "47": [
+            "25"
+          ],
+          "27": [
+            "27"
+          ],
+          "56": [
+            "34"
+          ],
+          "46": [
+            "35"
+          ],
+          "45": [
+            "45"
+          ],
+          "25": [
+            "47"
+          ],
+          "24": [
+            "57"
+          ]
+        }
+      },
+      "adaptive": {
+        "orientation": "12 36 45 78",
+        "allocation": {
+          "coverage": [
+            0,
+            53,
+            86,
+            88,
+            20,
+            69,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            0,
+            53,
+            86,
+            88,
+            20,
+            69,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            76,
+            81,
+            86,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            88,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90,
+            90
+          ],
+          "channels": {
+            "ideas": {
+              "shapley": 10.883333,
+              "alone": 53,
+              "loss_if_removed": 0
+            },
+            "dreams": {
+              "shapley": 18.75,
+              "alone": 86,
+              "loss_if_removed": 0
+            },
+            "geometry": {
+              "shapley": 3.866667,
+              "alone": 20,
+              "loss_if_removed": 0
+            },
+            "nucleus": {
+              "shapley": 15.666667,
+              "alone": 76,
+              "loss_if_removed": 0
+            },
+            "color": {
+              "shapley": 19.416667,
+              "alone": 88,
+              "loss_if_removed": 0
+            },
+            "recall": {
+              "shapley": 0.0,
+              "alone": 0,
+              "loss_if_removed": 0
+            },
+            "inquiry": {
+              "shapley": 21.416667,
+              "alone": 90,
+              "loss_if_removed": 2
+            }
+          }
+        },
+        "open_duplicates": [
+          "12",
+          "14",
+          "25",
+          "34",
+          "45",
+          "48",
+          "57",
+          "78"
+        ],
+        "dream_links": {
+          "25": [
+            "14"
+          ],
+          "28": [
+            "17"
+          ],
+          "14": [
+            "25"
+          ],
+          "18": [
+            "27"
+          ],
+          "56": [
+            "34"
+          ],
+          "46": [
+            "35"
+          ],
+          "45": [
+            "45"
+          ],
+          "58": [
+            "47"
+          ],
+          "48": [
+            "57"
+          ]
+        }
+      }
+    }
+  },
+  "scales": [
+    {
+      "layer": 1,
+      "vertex": 1,
+      "path": [
+        131,
+        91,
+        68,
+        86,
+        66,
+        84,
+        62
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 2,
+      "path": [
+        130,
+        86,
+        66,
+        84,
+        62,
+        82,
+        63
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 3,
+      "path": [
+        129,
+        87,
+        63,
+        82,
+        62,
+        83,
+        64
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 4,
+      "path": [
+        128,
+        84,
+        62,
+        82,
+        63,
+        89,
+        65
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 5,
+      "path": [
+        127,
+        85,
+        64,
+        83,
+        62,
+        84,
+        66
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 6,
+      "path": [
+        126,
+        83,
+        62,
+        82,
+        63,
+        87,
+        67
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 7,
+      "path": [
+        125,
+        82,
+        62,
+        83,
+        64,
+        90,
+        68
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 1,
+      "vertex": 8,
+      "path": [
+        124,
+        82,
+        63,
+        87,
+        67,
+        92,
+        69
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 1,
+      "path": [
+        193,
+        153,
+        130,
+        148,
+        128,
+        146,
+        124
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 2,
+      "path": [
+        192,
+        148,
+        128,
+        146,
+        124,
+        144,
+        125
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 3,
+      "path": [
+        191,
+        149,
+        125,
+        144,
+        124,
+        145,
+        126
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 4,
+      "path": [
+        190,
+        146,
+        124,
+        144,
+        125,
+        151,
+        127
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 5,
+      "path": [
+        189,
+        147,
+        126,
+        145,
+        124,
+        146,
+        128
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 6,
+      "path": [
+        188,
+        145,
+        124,
+        144,
+        125,
+        149,
+        129
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 7,
+      "path": [
+        187,
+        144,
+        124,
+        145,
+        126,
+        152,
+        130
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 2,
+      "vertex": 8,
+      "path": [
+        186,
+        144,
+        125,
+        149,
+        129,
+        154,
+        131
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 1,
+      "path": [
+        255,
+        215,
+        192,
+        210,
+        190,
+        208,
+        186
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 2,
+      "path": [
+        254,
+        210,
+        190,
+        208,
+        186,
+        206,
+        187
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 3,
+      "path": [
+        253,
+        211,
+        187,
+        206,
+        186,
+        207,
+        188
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 4,
+      "path": [
+        252,
+        208,
+        186,
+        206,
+        187,
+        213,
+        189
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 5,
+      "path": [
+        251,
+        209,
+        188,
+        207,
+        186,
+        208,
+        190
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 6,
+      "path": [
+        250,
+        207,
+        186,
+        206,
+        187,
+        211,
+        191
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 7,
+      "path": [
+        249,
+        206,
+        186,
+        207,
+        188,
+        214,
+        192
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 3,
+      "vertex": 8,
+      "path": [
+        248,
+        206,
+        187,
+        211,
+        191,
+        216,
+        193
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 1,
+      "path": [
+        317,
+        277,
+        254,
+        272,
+        252,
+        270,
+        248
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 2,
+      "path": [
+        316,
+        272,
+        252,
+        270,
+        248,
+        268,
+        249
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 3,
+      "path": [
+        315,
+        273,
+        249,
+        268,
+        248,
+        269,
+        250
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 4,
+      "path": [
+        314,
+        270,
+        248,
+        268,
+        249,
+        275,
+        251
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 5,
+      "path": [
+        313,
+        271,
+        250,
+        269,
+        248,
+        270,
+        252
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 6,
+      "path": [
+        312,
+        269,
+        248,
+        268,
+        249,
+        273,
+        253
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 7,
+      "path": [
+        311,
+        268,
+        248,
+        269,
+        250,
+        276,
+        254
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 4,
+      "vertex": 8,
+      "path": [
+        310,
+        268,
+        249,
+        273,
+        253,
+        278,
+        255
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 1,
+      "path": [
+        379,
+        339,
+        316,
+        334,
+        314,
+        332,
+        310
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 2,
+      "path": [
+        378,
+        334,
+        314,
+        332,
+        310,
+        330,
+        311
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 3,
+      "path": [
+        377,
+        335,
+        311,
+        330,
+        310,
+        331,
+        312
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 4,
+      "path": [
+        376,
+        332,
+        310,
+        330,
+        311,
+        337,
+        313
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 5,
+      "path": [
+        375,
+        333,
+        312,
+        331,
+        310,
+        332,
+        314
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 6,
+      "path": [
+        374,
+        331,
+        310,
+        330,
+        311,
+        335,
+        315
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 7,
+      "path": [
+        373,
+        330,
+        310,
+        331,
+        312,
+        338,
+        316
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 5,
+      "vertex": 8,
+      "path": [
+        372,
+        330,
+        311,
+        335,
+        315,
+        340,
+        317
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 1,
+      "path": [
+        441,
+        401,
+        378,
+        396,
+        376,
+        394,
+        372
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 2,
+      "path": [
+        440,
+        396,
+        376,
+        394,
+        372,
+        392,
+        373
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 3,
+      "path": [
+        439,
+        397,
+        373,
+        392,
+        372,
+        393,
+        374
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 4,
+      "path": [
+        438,
+        394,
+        372,
+        392,
+        373,
+        399,
+        375
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 5,
+      "path": [
+        437,
+        395,
+        374,
+        393,
+        372,
+        394,
+        376
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 6,
+      "path": [
+        436,
+        393,
+        372,
+        392,
+        373,
+        397,
+        377
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 7,
+      "path": [
+        435,
+        392,
+        372,
+        393,
+        374,
+        400,
+        378
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 6,
+      "vertex": 8,
+      "path": [
+        434,
+        392,
+        373,
+        397,
+        377,
+        402,
+        379
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 1,
+      "path": [
+        503,
+        463,
+        440,
+        458,
+        438,
+        456,
+        434
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 2,
+      "path": [
+        502,
+        458,
+        438,
+        456,
+        434,
+        454,
+        435
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 3,
+      "path": [
+        501,
+        459,
+        435,
+        454,
+        434,
+        455,
+        436
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 4,
+      "path": [
+        500,
+        456,
+        434,
+        454,
+        435,
+        461,
+        437
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 5,
+      "path": [
+        499,
+        457,
+        436,
+        455,
+        434,
+        456,
+        438
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 6,
+      "path": [
+        498,
+        455,
+        434,
+        454,
+        435,
+        459,
+        439
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 7,
+      "path": [
+        497,
+        454,
+        434,
+        455,
+        436,
+        462,
+        440
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 7,
+      "vertex": 8,
+      "path": [
+        496,
+        454,
+        435,
+        459,
+        439,
+        464,
+        441
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 1,
+      "path": [
+        565,
+        525,
+        502,
+        520,
+        500,
+        518,
+        496
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 2,
+      "path": [
+        564,
+        520,
+        500,
+        518,
+        496,
+        516,
+        497
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 3,
+      "path": [
+        563,
+        521,
+        497,
+        516,
+        496,
+        517,
+        498
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 4,
+      "path": [
+        562,
+        518,
+        496,
+        516,
+        497,
+        523,
+        499
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 5,
+      "path": [
+        561,
+        519,
+        498,
+        517,
+        496,
+        518,
+        500
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 6,
+      "path": [
+        560,
+        517,
+        496,
+        516,
+        497,
+        521,
+        501
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 7,
+      "path": [
+        559,
+        516,
+        496,
+        517,
+        498,
+        524,
+        502
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 8,
+      "vertex": 8,
+      "path": [
+        558,
+        516,
+        497,
+        521,
+        501,
+        526,
+        503
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 1,
+      "path": [
+        627,
+        587,
+        564,
+        582,
+        562,
+        580,
+        558
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 2,
+      "path": [
+        626,
+        582,
+        562,
+        580,
+        558,
+        578,
+        559
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 3,
+      "path": [
+        625,
+        583,
+        559,
+        578,
+        558,
+        579,
+        560
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 4,
+      "path": [
+        624,
+        580,
+        558,
+        578,
+        559,
+        585,
+        561
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 5,
+      "path": [
+        623,
+        581,
+        560,
+        579,
+        558,
+        580,
+        562
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 6,
+      "path": [
+        622,
+        579,
+        558,
+        578,
+        559,
+        583,
+        563
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 7,
+      "path": [
+        621,
+        578,
+        558,
+        579,
+        560,
+        586,
+        564
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 9,
+      "vertex": 8,
+      "path": [
+        620,
+        578,
+        559,
+        583,
+        563,
+        588,
+        565
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 1,
+      "path": [
+        689,
+        649,
+        626,
+        644,
+        624,
+        642,
+        620
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 2,
+      "path": [
+        688,
+        644,
+        624,
+        642,
+        620,
+        640,
+        621
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 3,
+      "path": [
+        687,
+        645,
+        621,
+        640,
+        620,
+        641,
+        622
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 4,
+      "path": [
+        686,
+        642,
+        620,
+        640,
+        621,
+        647,
+        623
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 5,
+      "path": [
+        685,
+        643,
+        622,
+        641,
+        620,
+        642,
+        624
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 6,
+      "path": [
+        684,
+        641,
+        620,
+        640,
+        621,
+        645,
+        625
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 7,
+      "path": [
+        683,
+        640,
+        620,
+        641,
+        622,
+        648,
+        626
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 10,
+      "vertex": 8,
+      "path": [
+        682,
+        640,
+        621,
+        645,
+        625,
+        650,
+        627
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 1,
+      "path": [
+        751,
+        711,
+        688,
+        706,
+        686,
+        704,
+        682
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 2,
+      "path": [
+        750,
+        706,
+        686,
+        704,
+        682,
+        702,
+        683
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 3,
+      "path": [
+        749,
+        707,
+        683,
+        702,
+        682,
+        703,
+        684
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 4,
+      "path": [
+        748,
+        704,
+        682,
+        702,
+        683,
+        709,
+        685
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 5,
+      "path": [
+        747,
+        705,
+        684,
+        703,
+        682,
+        704,
+        686
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 6,
+      "path": [
+        746,
+        703,
+        682,
+        702,
+        683,
+        707,
+        687
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 7,
+      "path": [
+        745,
+        702,
+        682,
+        703,
+        684,
+        710,
+        688
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 11,
+      "vertex": 8,
+      "path": [
+        744,
+        702,
+        683,
+        707,
+        687,
+        712,
+        689
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 1,
+      "path": [
+        813,
+        773,
+        750,
+        768,
+        748,
+        766,
+        744
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 2,
+      "path": [
+        812,
+        768,
+        748,
+        766,
+        744,
+        764,
+        745
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 3,
+      "path": [
+        811,
+        769,
+        745,
+        764,
+        744,
+        765,
+        746
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 4,
+      "path": [
+        810,
+        766,
+        744,
+        764,
+        745,
+        771,
+        747
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 5,
+      "path": [
+        809,
+        767,
+        746,
+        765,
+        744,
+        766,
+        748
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 6,
+      "path": [
+        808,
+        765,
+        744,
+        764,
+        745,
+        769,
+        749
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 7,
+      "path": [
+        807,
+        764,
+        744,
+        765,
+        746,
+        772,
+        750
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 12,
+      "vertex": 8,
+      "path": [
+        806,
+        764,
+        745,
+        769,
+        749,
+        774,
+        751
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 1,
+      "path": [
+        875,
+        835,
+        812,
+        830,
+        810,
+        828,
+        806
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 2,
+      "path": [
+        874,
+        830,
+        810,
+        828,
+        806,
+        826,
+        807
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 3,
+      "path": [
+        873,
+        831,
+        807,
+        826,
+        806,
+        827,
+        808
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 4,
+      "path": [
+        872,
+        828,
+        806,
+        826,
+        807,
+        833,
+        809
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 5,
+      "path": [
+        871,
+        829,
+        808,
+        827,
+        806,
+        828,
+        810
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 6,
+      "path": [
+        870,
+        827,
+        806,
+        826,
+        807,
+        831,
+        811
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 7,
+      "path": [
+        869,
+        826,
+        806,
+        827,
+        808,
+        834,
+        812
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 13,
+      "vertex": 8,
+      "path": [
+        868,
+        826,
+        807,
+        831,
+        811,
+        836,
+        813
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 1,
+      "path": [
+        937,
+        897,
+        874,
+        892,
+        872,
+        890,
+        868
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 2,
+      "path": [
+        936,
+        892,
+        872,
+        890,
+        868,
+        888,
+        869
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 3,
+      "path": [
+        935,
+        893,
+        869,
+        888,
+        868,
+        889,
+        870
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 4,
+      "path": [
+        934,
+        890,
+        868,
+        888,
+        869,
+        895,
+        871
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 5,
+      "path": [
+        933,
+        891,
+        870,
+        889,
+        868,
+        890,
+        872
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 6,
+      "path": [
+        932,
+        889,
+        868,
+        888,
+        869,
+        893,
+        873
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 7,
+      "path": [
+        931,
+        888,
+        868,
+        889,
+        870,
+        896,
+        874
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 14,
+      "vertex": 8,
+      "path": [
+        930,
+        888,
+        869,
+        893,
+        873,
+        898,
+        875
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 1,
+      "path": [
+        999,
+        959,
+        936,
+        954,
+        934,
+        952,
+        930
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 2,
+      "path": [
+        998,
+        954,
+        934,
+        952,
+        930,
+        950,
+        931
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 3,
+      "path": [
+        997,
+        955,
+        931,
+        950,
+        930,
+        951,
+        932
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 4,
+      "path": [
+        996,
+        952,
+        930,
+        950,
+        931,
+        957,
+        933
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 5,
+      "path": [
+        995,
+        953,
+        932,
+        951,
+        930,
+        952,
+        934
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 6,
+      "path": [
+        994,
+        951,
+        930,
+        950,
+        931,
+        955,
+        935
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 7,
+      "path": [
+        993,
+        950,
+        930,
+        951,
+        932,
+        958,
+        936
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 15,
+      "vertex": 8,
+      "path": [
+        992,
+        950,
+        931,
+        955,
+        935,
+        960,
+        937
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 1,
+      "path": [
+        1061,
+        1021,
+        998,
+        1016,
+        996,
+        1014,
+        992
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 2,
+      "path": [
+        1060,
+        1016,
+        996,
+        1014,
+        992,
+        1012,
+        993
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 3,
+      "path": [
+        1059,
+        1017,
+        993,
+        1012,
+        992,
+        1013,
+        994
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 4,
+      "path": [
+        1058,
+        1014,
+        992,
+        1012,
+        993,
+        1019,
+        995
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 5,
+      "path": [
+        1057,
+        1015,
+        994,
+        1013,
+        992,
+        1014,
+        996
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 6,
+      "path": [
+        1056,
+        1013,
+        992,
+        1012,
+        993,
+        1017,
+        997
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 7,
+      "path": [
+        1055,
+        1012,
+        992,
+        1013,
+        994,
+        1020,
+        998
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 16,
+      "vertex": 8,
+      "path": [
+        1054,
+        1012,
+        993,
+        1017,
+        997,
+        1022,
+        999
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 1,
+      "path": [
+        1123,
+        1083,
+        1060,
+        1078,
+        1058,
+        1076,
+        1054
+      ],
+      "hops": 6,
+      "restored": 1,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 2,
+      "path": [
+        1122,
+        1078,
+        1058,
+        1076,
+        1054,
+        1074,
+        1055
+      ],
+      "hops": 6,
+      "restored": 2,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 3,
+      "path": [
+        1121,
+        1079,
+        1055,
+        1074,
+        1054,
+        1075,
+        1056
+      ],
+      "hops": 6,
+      "restored": 3,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 4,
+      "path": [
+        1120,
+        1076,
+        1054,
+        1074,
+        1055,
+        1081,
+        1057
+      ],
+      "hops": 6,
+      "restored": 4,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 5,
+      "path": [
+        1119,
+        1077,
+        1056,
+        1075,
+        1054,
+        1076,
+        1058
+      ],
+      "hops": 6,
+      "restored": 5,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 6,
+      "path": [
+        1118,
+        1075,
+        1054,
+        1074,
+        1055,
+        1079,
+        1059
+      ],
+      "hops": 6,
+      "restored": 6,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 7,
+      "path": [
+        1117,
+        1074,
+        1054,
+        1075,
+        1056,
+        1082,
+        1060
+      ],
+      "hops": 6,
+      "restored": 7,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    },
+    {
+      "layer": 17,
+      "vertex": 8,
+      "path": [
+        1116,
+        1074,
+        1055,
+        1079,
+        1059,
+        1084,
+        1061
+      ],
+      "hops": 6,
+      "restored": 8,
+      "cut": "unknown",
+      "incomplete": "unknown"
+    }
+  ]
+}

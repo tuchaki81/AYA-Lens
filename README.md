@@ -1,4 +1,10 @@
-# AYA Lens 020 · Residual persistence and informational reconstruction
+# AYA Lens 021 · Complementary resonance and regenerative inquiry
+
+[Visit Lens 021](PARTICIPATE-021.md) · [Study and controls](AYA-LENS-021.md) · [Results](results021.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can recovering an address bring back a lost question? Try the open exercises or run `python lens021.py --input repair021.json`. A seventh channel suggests relations. Only verified observations constrain the hidden cube.
+
+## AYA Lens 020 · Residual persistence and informational reconstruction
 
 [Visit Lens 020](PARTICIPATE-020.md) · [Study](AYA-LENS-020.md) · [Results](results020.json) · [Scale audit](scales020.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
