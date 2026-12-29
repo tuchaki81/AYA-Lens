@@ -1,0 +1,11 @@
+{
+  "edition": "015",
+  "entry": "AYA-LENS-015.md",
+  "visit": "python lens015.py",
+  "benchmark": "python lens015.py --benchmark",
+  "results": "results015.json",
+  "tests": "python -m unittest",
+  "gates": ["ideas", "dreams", "geometry", "nucleus", "color", "recall"],
+  "contribute": "CONTRIBUTING.md",
+  "automatic_publication": false
+}

@@ -1,0 +1,615 @@
+{
+  "first": {
+    "cases": 90,
+    "pools": {
+      "color": [
+        "14",
+        "17",
+        "25",
+        "26",
+        "27",
+        "34",
+        "35",
+        "45",
+        "47",
+        "48",
+        "56",
+        "57",
+        "78"
+      ],
+      "dreams": [
+        "14",
+        "17",
+        "25",
+        "27",
+        "34",
+        "35",
+        "45",
+        "47",
+        "57"
+      ],
+      "geometry": [
+        "57"
+      ],
+      "ideas": [
+        "12",
+        "23"
+      ],
+      "nucleus": [
+        "14",
+        "17",
+        "34",
+        "47",
+        "57"
+      ],
+      "recall": []
+    },
+    "results": {
+      "direct": {
+        "014_unrestricted": {
+          "changed_paths": 26,
+          "gains_vs_joint": 2,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 122,
+          "solved": 90,
+          "wrong": 0
+        },
+        "015": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_color": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_dreams": {
+          "changed_paths": 62,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 2,
+          "lost": 0,
+          "queries": 131,
+          "solved": 86,
+          "wrong": 0
+        },
+        "only_geometry": {
+          "changed_paths": 90,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 69,
+          "lost": 0,
+          "queries": 48,
+          "solved": 20,
+          "wrong": 0
+        },
+        "only_ideas": {
+          "changed_paths": 54,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 35,
+          "lost": 0,
+          "queries": 102,
+          "solved": 53,
+          "wrong": 0
+        },
+        "only_nucleus": {
+          "changed_paths": 84,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 13,
+          "lost": 0,
+          "queries": 126,
+          "solved": 76,
+          "wrong": 0
+        },
+        "only_recall": {
+          "changed_paths": 90,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 88,
+          "lost": 0,
+          "queries": 0,
+          "solved": 0,
+          "wrong": 0
+        },
+        "without_color": {
+          "changed_paths": 14,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 127,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_dreams": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_geometry": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_ideas": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_nucleus": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_recall": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        }
+      },
+      "mixed": {
+        "014_unrestricted": {
+          "changed_paths": 26,
+          "gains_vs_joint": 2,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 122,
+          "solved": 90,
+          "wrong": 0
+        },
+        "015": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_color": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_dreams": {
+          "changed_paths": 62,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 2,
+          "lost": 0,
+          "queries": 131,
+          "solved": 86,
+          "wrong": 0
+        },
+        "only_geometry": {
+          "changed_paths": 90,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 69,
+          "lost": 0,
+          "queries": 48,
+          "solved": 20,
+          "wrong": 0
+        },
+        "only_ideas": {
+          "changed_paths": 54,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 35,
+          "lost": 0,
+          "queries": 102,
+          "solved": 53,
+          "wrong": 0
+        },
+        "only_nucleus": {
+          "changed_paths": 84,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 13,
+          "lost": 0,
+          "queries": 126,
+          "solved": 76,
+          "wrong": 0
+        },
+        "only_recall": {
+          "changed_paths": 90,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 88,
+          "lost": 0,
+          "queries": 0,
+          "solved": 0,
+          "wrong": 0
+        },
+        "without_color": {
+          "changed_paths": 14,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 127,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_dreams": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_geometry": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_ideas": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_nucleus": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_recall": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        }
+      }
+    }
+  },
+  "return_visit": {
+    "cases": 90,
+    "pools": {
+      "color": [
+        "14",
+        "17",
+        "27",
+        "34",
+        "35",
+        "45",
+        "47",
+        "48",
+        "68",
+        "78"
+      ],
+      "dreams": [
+        "14",
+        "17",
+        "27",
+        "34",
+        "35",
+        "45",
+        "47",
+        "57"
+      ],
+      "geometry": [
+        "57"
+      ],
+      "ideas": [
+        "12",
+        "23",
+        "25"
+      ],
+      "nucleus": [
+        "14",
+        "17",
+        "34",
+        "35",
+        "47"
+      ],
+      "recall": [
+        "25",
+        "26",
+        "27",
+        "35",
+        "45",
+        "56",
+        "57"
+      ]
+    },
+    "results": {
+      "direct": {
+        "014_unrestricted": {
+          "changed_paths": 26,
+          "gains_vs_joint": 2,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 122,
+          "solved": 90,
+          "wrong": 0
+        },
+        "015": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_color": {
+          "changed_paths": 62,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 137,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_dreams": {
+          "changed_paths": 68,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 4,
+          "lost": 0,
+          "queries": 130,
+          "solved": 84,
+          "wrong": 0
+        },
+        "only_geometry": {
+          "changed_paths": 90,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 69,
+          "lost": 0,
+          "queries": 48,
+          "solved": 20,
+          "wrong": 0
+        },
+        "only_ideas": {
+          "changed_paths": 51,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 25,
+          "lost": 0,
+          "queries": 130,
+          "solved": 64,
+          "wrong": 0
+        },
+        "only_nucleus": {
+          "changed_paths": 86,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 27,
+          "lost": 0,
+          "queries": 106,
+          "solved": 61,
+          "wrong": 0
+        },
+        "only_recall": {
+          "changed_paths": 74,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 13,
+          "lost": 0,
+          "queries": 131,
+          "solved": 76,
+          "wrong": 0
+        },
+        "without_color": {
+          "changed_paths": 8,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 127,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_dreams": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_geometry": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_ideas": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_nucleus": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_recall": {
+          "changed_paths": 6,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        }
+      },
+      "mixed": {
+        "014_unrestricted": {
+          "changed_paths": 26,
+          "gains_vs_joint": 2,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 122,
+          "solved": 90,
+          "wrong": 0
+        },
+        "015": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_color": {
+          "changed_paths": 62,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 137,
+          "solved": 88,
+          "wrong": 0
+        },
+        "only_dreams": {
+          "changed_paths": 68,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 4,
+          "lost": 0,
+          "queries": 130,
+          "solved": 84,
+          "wrong": 0
+        },
+        "only_geometry": {
+          "changed_paths": 90,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 69,
+          "lost": 0,
+          "queries": 48,
+          "solved": 20,
+          "wrong": 0
+        },
+        "only_ideas": {
+          "changed_paths": 51,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 25,
+          "lost": 0,
+          "queries": 130,
+          "solved": 64,
+          "wrong": 0
+        },
+        "only_nucleus": {
+          "changed_paths": 86,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 27,
+          "lost": 0,
+          "queries": 106,
+          "solved": 61,
+          "wrong": 0
+        },
+        "only_recall": {
+          "changed_paths": 74,
+          "gains_vs_joint": 1,
+          "losses_vs_joint": 13,
+          "lost": 0,
+          "queries": 131,
+          "solved": 76,
+          "wrong": 0
+        },
+        "without_color": {
+          "changed_paths": 8,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 127,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_dreams": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_geometry": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_ideas": {
+          "changed_paths": 48,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 129,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_nucleus": {
+          "changed_paths": 0,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        },
+        "without_recall": {
+          "changed_paths": 6,
+          "gains_vs_joint": 0,
+          "losses_vs_joint": 0,
+          "lost": 0,
+          "queries": 126,
+          "solved": 88,
+          "wrong": 0
+        }
+      }
+    }
+  }
+}

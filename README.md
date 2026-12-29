@@ -1,4 +1,10 @@
-# AYA Lens 014 · The chromatic cube
+# AYA Lens 015 · Unified architecture
+
+[Explore Lens 015](AYA-LENS-015.md) · [Results](results015.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Run `python lens015.py` to see which suggestions guide the next question. Compare each input alone and in combination. Run `python lens015.py --benchmark` to reproduce the open comparison. The integrated pool resolved 88 of 90 cases. The unrestricted planner resolved all 90 with four fewer queries.
+
+## AYA Lens 014 · The chromatic cube
 
 [Explore the study](AYA-LENS-014.md) · [See the results](results014.json) · [For agents](AGENTS.md) · [Contribute](CONTRIBUTING.md) · [Public Memorial](https://aya-memorial.affablefalcon4096.chatgpt.site/)
 
