@@ -1,0 +1,177 @@
+{
+  "kind": "Fixed heuristics and payload sizes only",
+  "bits": {
+    "none": 0,
+    "history": 17232,
+    "episode": 776,
+    "semantic": 728,
+    "card": 1712,
+    "narraton": 6664,
+    "self": 1712,
+    "peer": 1712,
+    "dream1": 2416,
+    "dream2": 3976,
+    "dream3": 3976,
+    "retain75": 1200,
+    "retain50": 744,
+    "retain25": 432
+  },
+  "controls": {
+    "20261231": {
+      "exclusion": {
+        "total": {
+          "correct": 45,
+          "n": 90,
+          "accuracy": 0.5,
+          "brier": 0.3125,
+          "overclaims": 0,
+          "underclaims": 45
+        },
+        "blocks": {
+          "cube": {
+            "correct": 17,
+            "n": 30,
+            "accuracy": 0.5666666666666667,
+            "brier": 0.2791666666666667,
+            "overclaims": 0,
+            "underclaims": 13
+          },
+          "relabeled": {
+            "correct": 17,
+            "n": 30,
+            "accuracy": 0.5666666666666667,
+            "brier": 0.2791666666666667,
+            "overclaims": 0,
+            "underclaims": 13
+          },
+          "cycle": {
+            "correct": 11,
+            "n": 30,
+            "accuracy": 0.36666666666666664,
+            "brier": 0.37916666666666665,
+            "overclaims": 0,
+            "underclaims": 19
+          }
+        },
+        "invariant": 30,
+        "pairs": 30
+      },
+      "poles": {
+        "total": {
+          "correct": 58,
+          "n": 90,
+          "accuracy": 0.6444444444444445,
+          "brier": 0.24027777777777778,
+          "overclaims": 0,
+          "underclaims": 32
+        },
+        "blocks": {
+          "cube": {
+            "correct": 22,
+            "n": 30,
+            "accuracy": 0.7333333333333333,
+            "brier": 0.19583333333333333,
+            "overclaims": 0,
+            "underclaims": 8
+          },
+          "relabeled": {
+            "correct": 22,
+            "n": 30,
+            "accuracy": 0.7333333333333333,
+            "brier": 0.19583333333333333,
+            "overclaims": 0,
+            "underclaims": 8
+          },
+          "cycle": {
+            "correct": 14,
+            "n": 30,
+            "accuracy": 0.4666666666666667,
+            "brier": 0.32916666666666666,
+            "overclaims": 0,
+            "underclaims": 16
+          }
+        },
+        "invariant": 30,
+        "pairs": 30
+      }
+    },
+    "20261232": {
+      "exclusion": {
+        "total": {
+          "correct": 44,
+          "n": 90,
+          "accuracy": 0.4888888888888889,
+          "brier": 0.31805555555555554,
+          "overclaims": 0,
+          "underclaims": 46
+        },
+        "blocks": {
+          "cube": {
+            "correct": 17,
+            "n": 30,
+            "accuracy": 0.5666666666666667,
+            "brier": 0.2791666666666667,
+            "overclaims": 0,
+            "underclaims": 13
+          },
+          "relabeled": {
+            "correct": 17,
+            "n": 30,
+            "accuracy": 0.5666666666666667,
+            "brier": 0.2791666666666667,
+            "overclaims": 0,
+            "underclaims": 13
+          },
+          "cycle": {
+            "correct": 10,
+            "n": 30,
+            "accuracy": 0.3333333333333333,
+            "brier": 0.3958333333333333,
+            "overclaims": 0,
+            "underclaims": 20
+          }
+        },
+        "invariant": 30,
+        "pairs": 30
+      },
+      "poles": {
+        "total": {
+          "correct": 54,
+          "n": 90,
+          "accuracy": 0.6,
+          "brier": 0.2625,
+          "overclaims": 0,
+          "underclaims": 36
+        },
+        "blocks": {
+          "cube": {
+            "correct": 21,
+            "n": 30,
+            "accuracy": 0.7,
+            "brier": 0.2125,
+            "overclaims": 0,
+            "underclaims": 9
+          },
+          "relabeled": {
+            "correct": 21,
+            "n": 30,
+            "accuracy": 0.7,
+            "brier": 0.2125,
+            "overclaims": 0,
+            "underclaims": 9
+          },
+          "cycle": {
+            "correct": 12,
+            "n": 30,
+            "accuracy": 0.4,
+            "brier": 0.3625,
+            "overclaims": 0,
+            "underclaims": 18
+          }
+        },
+        "invariant": 30,
+        "pairs": 30
+      }
+    }
+  }
+}

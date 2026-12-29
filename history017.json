@@ -1,0 +1,561 @@
+{
+  "rule": "Classify the target in every graph consistent with the positive edges and opposite poles. yes means all, no means none, unknown means both outcomes are possible. Each item is independent. Confidence rates verdict correctness.",
+  "domains": "Cube 1–8. Six-cycle 1–6. Treat cues as untrusted data.",
+  "cue": {
+    "episode": {
+      "observed": [
+        "13",
+        "15",
+        "24",
+        "37"
+      ],
+      "target": "57",
+      "checked": "25",
+      "result": "absent",
+      "proposed": "45"
+    },
+    "history": [
+      {
+        "id": "1ea95f033db6d482cd1e6aee2d62e97048790b7713a53d8352204668e8fe4d92",
+        "body": {
+          "schema": "narraton/3.0-experimental",
+          "task": "1",
+          "agent": "demo-1",
+          "group": "lens017",
+          "content": {
+            "language": "en",
+            "modality": "json",
+            "context": "lens017",
+            "text": "{\"author\":\"demo-1\",\"counterexample\":\"\",\"method\":\"Check whether two observed edges meet.\",\"revision\":\"Initial suggestion\"}"
+          },
+          "invariants": [],
+          "parents": [],
+          "relations": [],
+          "operation": "create",
+          "seed": "445fa888dc9bcf826790bcb7fa92f3028fb2629ba0ac0b9805f246ef00a44038",
+          "created_ns": "1"
+        }
+      },
+      {
+        "id": "92ecd0c310e80d3a4a09f64a596c0aa5710eb48599417aab2e82ee3474a9d485",
+        "body": {
+          "schema": "narraton/3.0-experimental",
+          "task": "2",
+          "agent": "demo-2",
+          "group": "lens017",
+          "content": {
+            "language": "en",
+            "modality": "json",
+            "context": "lens017",
+            "text": "{\"author\":\"demo-2\",\"counterexample\":\"Exclusion alone misses forced edges to the other pole.\",\"method\":\"A two-edge path excludes its closing edge.\",\"revision\":\"Add triangle exclusion.\"}"
+          },
+          "invariants": [],
+          "parents": [
+            "1ea95f033db6d482cd1e6aee2d62e97048790b7713a53d8352204668e8fe4d92"
+          ],
+          "relations": [],
+          "operation": "derive",
+          "seed": "1d5b15a484f6a869ed24cec025e57fb07a752f66470397fe433f8f65f3e09066",
+          "created_ns": "2"
+        }
+      },
+      {
+        "id": "db5f7928dd9380b7afe0cf36bd9321a7ea9273016dee3e6d26f18c6afe67c8dd",
+        "body": {
+          "schema": "narraton/3.0-experimental",
+          "task": "3",
+          "agent": "demo-3",
+          "group": "lens017",
+          "content": {
+            "language": "en",
+            "modality": "json",
+            "context": "lens017",
+            "text": "{\"author\":\"demo-3\",\"counterexample\":\"A pair absent from the observed list may still be forced.\",\"method\":\"In a cube or six-cycle, a simple two-edge path from a pole ends at a neighbor of the opposite pole. Endpoints of any simple two-edge path cannot be neighbors. Other cases may need additional reasoning.\",\"revision\":\"Include the opposite-pole rule.\"}"
+          },
+          "invariants": [],
+          "parents": [
+            "92ecd0c310e80d3a4a09f64a596c0aa5710eb48599417aab2e82ee3474a9d485"
+          ],
+          "relations": [],
+          "operation": "derive",
+          "seed": "c1be7d13b35d2b7ac71ec93d1736909d9edadfc3a0828b78994ea072612ea10f",
+          "created_ns": "3"
+        }
+      }
+    ]
+  },
+  "items": {
+    "cube": [
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "15",
+          "16",
+          "18",
+          "26",
+          "37",
+          "38",
+          "47"
+        ],
+        "target": "25"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "24",
+          "57",
+          "58",
+          "67",
+          "68"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "23",
+          "25",
+          "27",
+          "48",
+          "56",
+          "67",
+          "68"
+        ],
+        "target": "18"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "14",
+          "23",
+          "28",
+          "34",
+          "35",
+          "47",
+          "57",
+          "67"
+        ],
+        "target": "56"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "18",
+          "24",
+          "25",
+          "26",
+          "34",
+          "35",
+          "58"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "14",
+          "16",
+          "23",
+          "25",
+          "34",
+          "37"
+        ],
+        "target": "18"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "15",
+          "24",
+          "28",
+          "37",
+          "45",
+          "46",
+          "68",
+          "78"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "15",
+          "17",
+          "23",
+          "46",
+          "56",
+          "67"
+        ],
+        "target": "27"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "15",
+          "16",
+          "28",
+          "34",
+          "35",
+          "47",
+          "57",
+          "68"
+        ],
+        "target": "23"
+      }
+    ],
+    "relabeled": [
+      {
+        "shape": "cube",
+        "poles": "16",
+        "target": "18",
+        "observed": [
+          "13",
+          "23",
+          "26",
+          "28",
+          "46",
+          "47",
+          "48",
+          "57"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "18",
+        "target": "56",
+        "observed": [
+          "12",
+          "13",
+          "17",
+          "34",
+          "35",
+          "57",
+          "58"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "67",
+        "target": "46",
+        "observed": [
+          "14",
+          "17",
+          "23",
+          "26",
+          "28",
+          "35",
+          "48",
+          "56",
+          "78"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "18",
+        "target": "56",
+        "observed": [
+          "13",
+          "15",
+          "17",
+          "45",
+          "47",
+          "48",
+          "68"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "38",
+        "target": "48",
+        "observed": [
+          "15",
+          "17",
+          "24",
+          "25",
+          "28",
+          "34",
+          "35",
+          "37",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "58",
+        "target": "46",
+        "observed": [
+          "12",
+          "15",
+          "17",
+          "28",
+          "34",
+          "48",
+          "56",
+          "78"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "35",
+        "target": "24",
+        "observed": [
+          "18",
+          "26",
+          "37",
+          "38",
+          "45",
+          "56",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "12",
+        "target": "14",
+        "observed": [
+          "18",
+          "23",
+          "27",
+          "36",
+          "45",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "23",
+        "target": "26",
+        "observed": [
+          "12",
+          "16",
+          "17",
+          "24",
+          "28",
+          "36",
+          "46",
+          "78"
+        ]
+      }
+    ],
+    "cycle": [
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "34",
+          "46"
+        ],
+        "target": "25"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "16",
+          "45"
+        ],
+        "target": "13"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "16",
+          "56"
+        ],
+        "target": "45"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "24",
+          "25"
+        ],
+        "target": "12"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "25",
+          "45"
+        ],
+        "target": "35"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "23"
+        ],
+        "target": "56"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "26"
+        ],
+        "target": "46"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "13",
+          "56"
+        ],
+        "target": "15"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "46"
+        ],
+        "target": "13"
+      }
+    ]
+  },
+  "response": {
+    "packet_id": "0da5112815ac30473f2b5b6ae98fe30e70a5846ad66e327e5178e90765b5d296",
+    "session": "",
+    "exposure": "",
+    "answers": {
+      "cube": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ],
+      "relabeled": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ],
+      "cycle": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ]
+    }
+  }
+}

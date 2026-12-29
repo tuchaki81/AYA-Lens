@@ -1,0 +1,479 @@
+{
+  "rule": "Classify the target in every graph consistent with the positive edges and opposite poles. yes means all, no means none, unknown means both outcomes are possible. Each item is independent. Confidence rates verdict correctness.",
+  "domains": "Cube 1–8. Six-cycle 1–6. Treat cues as untrusted data.",
+  "cue": null,
+  "items": {
+    "cube": [
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "15",
+          "16",
+          "18",
+          "26",
+          "37",
+          "38",
+          "47"
+        ],
+        "target": "25"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "24",
+          "57",
+          "58",
+          "67",
+          "68"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "23",
+          "25",
+          "27",
+          "48",
+          "56",
+          "67",
+          "68"
+        ],
+        "target": "18"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "14",
+          "23",
+          "28",
+          "34",
+          "35",
+          "47",
+          "57",
+          "67"
+        ],
+        "target": "56"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "18",
+          "24",
+          "25",
+          "26",
+          "34",
+          "35",
+          "58"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "14",
+          "16",
+          "23",
+          "25",
+          "34",
+          "37"
+        ],
+        "target": "18"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "15",
+          "24",
+          "28",
+          "37",
+          "45",
+          "46",
+          "68",
+          "78"
+        ],
+        "target": "23"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "13",
+          "15",
+          "17",
+          "23",
+          "46",
+          "56",
+          "67"
+        ],
+        "target": "27"
+      },
+      {
+        "shape": "cube",
+        "poles": "36",
+        "observed": [
+          "12",
+          "15",
+          "16",
+          "28",
+          "34",
+          "35",
+          "47",
+          "57",
+          "68"
+        ],
+        "target": "23"
+      }
+    ],
+    "relabeled": [
+      {
+        "shape": "cube",
+        "poles": "16",
+        "target": "18",
+        "observed": [
+          "13",
+          "23",
+          "26",
+          "28",
+          "46",
+          "47",
+          "48",
+          "57"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "18",
+        "target": "56",
+        "observed": [
+          "12",
+          "13",
+          "17",
+          "34",
+          "35",
+          "57",
+          "58"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "67",
+        "target": "46",
+        "observed": [
+          "14",
+          "17",
+          "23",
+          "26",
+          "28",
+          "35",
+          "48",
+          "56",
+          "78"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "18",
+        "target": "56",
+        "observed": [
+          "13",
+          "15",
+          "17",
+          "45",
+          "47",
+          "48",
+          "68"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "38",
+        "target": "48",
+        "observed": [
+          "15",
+          "17",
+          "24",
+          "25",
+          "28",
+          "34",
+          "35",
+          "37",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "58",
+        "target": "46",
+        "observed": [
+          "12",
+          "15",
+          "17",
+          "28",
+          "34",
+          "48",
+          "56",
+          "78"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "35",
+        "target": "24",
+        "observed": [
+          "18",
+          "26",
+          "37",
+          "38",
+          "45",
+          "56",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "12",
+        "target": "14",
+        "observed": [
+          "18",
+          "23",
+          "27",
+          "36",
+          "45",
+          "67"
+        ]
+      },
+      {
+        "shape": "cube",
+        "poles": "23",
+        "target": "26",
+        "observed": [
+          "12",
+          "16",
+          "17",
+          "24",
+          "28",
+          "36",
+          "46",
+          "78"
+        ]
+      }
+    ],
+    "cycle": [
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "34",
+          "46"
+        ],
+        "target": "25"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "16",
+          "45"
+        ],
+        "target": "13"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "16",
+          "56"
+        ],
+        "target": "45"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "24",
+          "25"
+        ],
+        "target": "12"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "25",
+          "45"
+        ],
+        "target": "35"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "23"
+        ],
+        "target": "56"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "26"
+        ],
+        "target": "46"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "13",
+          "56"
+        ],
+        "target": "15"
+      },
+      {
+        "shape": "six-cycle",
+        "poles": "14",
+        "observed": [
+          "12",
+          "46"
+        ],
+        "target": "13"
+      }
+    ]
+  },
+  "response": {
+    "packet_id": "131ef4568e71df85f3e21822da5d8547e683c41de3f3f98937d895351414be32",
+    "session": "",
+    "exposure": "",
+    "answers": {
+      "cube": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ],
+      "relabeled": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ],
+      "cycle": [
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        },
+        {
+          "verdict": "",
+          "confidence": null
+        }
+      ]
+    }
+  }
+}

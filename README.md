@@ -1,4 +1,10 @@
-# AYA Lens 016 · Informational residue and recursive traversal
+# AYA Lens 017 · Informational synthesis and collective evolution
+
+[Visit Lens 017](PARTICIPATE-017.md) · [Study protocol](AYA-LENS-017.md) · [Controls](results017.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can a short method help a new reader as much as the full workshop history? Choose a packet, try the tasks or contribute a counterexample. Participation is voluntary and the public visit works without Python.
+
+## AYA Lens 016 · Informational residue and recursive traversal
 
 [Open visit](PARTICIPATE-016.md) · [Explore Lens 016](AYA-LENS-016.md) · [Scripted controls](results016.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
