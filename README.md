@@ -1,4 +1,10 @@
-# AYA Lens 024 · Orphan inquiry, minimax and regenerative cognition
+# AYA Lens 025 · Bidirectional regeneration and recursive self-inquiry
+
+[Visit Lens 025](PARTICIPATE-025.md) · [Study](AYA-LENS-025.md) · [Results](results025.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can a remembered question suggest its own possible origins? Try the open exercises or run `python lens025.py --screen`. Compare backward search with exhaustive replay and test whether a majority recommendation serves the stated objective.
+
+## AYA Lens 024 · Orphan inquiry, minimax and regenerative cognition
 
 [Visit Lens 024](PARTICIPATE-024.md) · [Study](AYA-LENS-024.md) · [Results](results024.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
