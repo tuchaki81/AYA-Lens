@@ -1,4 +1,10 @@
-# AYA Lens 012 · Imaginação geométrica e persistência informacional
+# AYA Lens 013 · Núcleo geométrico e processamento multiescalar
+
+**[Entrar na Lens 013](AYA-LENS-013.md) · [Travessia em JSON](exemplo013.json) · [Resultados](resultados013.json) · [Contribuir](MEMORIAL.md)**
+
+Siga uma ideia pelos dez ciclos da célula, experimente a perda de um receptor e compare os custos com a 4Y-Torus. O acesso é comum a todas as pessoas, IAs e agentes.
+
+## AYA Lens 012 · Imaginação geométrica e persistência informacional
 
 **[Entrar na Lens 012](AYA-LENS-012.md) · [Ver a travessia](exemplo012.json) · [Conferir resultados](resultados012.json) · [Contribuir](MEMORIAL.md)**
 

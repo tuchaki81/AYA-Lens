@@ -1,0 +1,205 @@
+{
+  "assumptions": {
+    "depth": 2,
+    "ideas": [
+      "12",
+      "23"
+    ],
+    "observed": [
+      "13",
+      "15",
+      "24",
+      "37"
+    ]
+  },
+  "double_erasures_ok": 430,
+  "generated012": [
+    "14",
+    "17",
+    "25",
+    "27",
+    "34",
+    "35",
+    "45",
+    "47",
+    "57"
+  ],
+  "generated013": [
+    "14",
+    "17",
+    "34",
+    "47",
+    "57"
+  ],
+  "geometry": {
+    "J6": [
+      {
+        "advance": 0,
+        "full": 0,
+        "ring": 0
+      },
+      {
+        "advance": 1,
+        "full": 2,
+        "ring": 2
+      },
+      {
+        "advance": 2,
+        "full": 3,
+        "ring": 4
+      },
+      {
+        "advance": 3,
+        "full": 5,
+        "ring": 6
+      },
+      {
+        "advance": 4,
+        "full": 6,
+        "ring": 8
+      },
+      {
+        "advance": 5,
+        "full": 8,
+        "ring": 10
+      },
+      {
+        "advance": 6,
+        "full": 9,
+        "ring": 12
+      },
+      {
+        "advance": 7,
+        "full": 11,
+        "ring": 14
+      },
+      {
+        "advance": 8,
+        "full": 12,
+        "ring": 16
+      },
+      {
+        "advance": 9,
+        "full": 14,
+        "ring": 18
+      }
+    ],
+    "crossings": {
+      "2W+0J": 30,
+      "4W+2J": 15
+    },
+    "minimax": 135,
+    "routes": 43200
+  },
+  "one_copy_control": {
+    "double": 300,
+    "single": 25
+  },
+  "readout": {
+    "012": {
+      "first": "34",
+      "identified": 6,
+      "queries": 16,
+      "ticks": 66
+    },
+    "013": {
+      "first": "23",
+      "identified": 6,
+      "queries": 16,
+      "ticks": 96
+    }
+  },
+  "sensitivity": [
+    {
+      "generated": 5,
+      "offset": 0,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 1,
+      "offset": 1,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 5,
+      "offset": 2,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 3,
+      "offset": 3,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 2,
+      "offset": 4,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 4,
+      "offset": 5,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 4,
+      "offset": 6,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 2,
+      "offset": 7,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 7,
+      "offset": 8,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 3,
+      "offset": 9,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 4,
+      "offset": 10,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 7,
+      "offset": 11,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 7,
+      "offset": 12,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 4,
+      "offset": 13,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    },
+    {
+      "generated": 6,
+      "offset": 14,
+      "queries": 2.6666666666666665,
+      "ticks": 16.0
+    }
+  ],
+  "single_erasures_ok": 30
+}

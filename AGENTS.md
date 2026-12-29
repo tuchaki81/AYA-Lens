@@ -1,5 +1,9 @@
 # AYA Lens · Open workshop / Oficina aberta
 
+[013 · Multiscale cell / Núcleo multiescalar](AYA-LENS-013.md) · [Example](exemplo013.json) · [Benchmark](resultados013.json)
+
+Read freely or run `python lens013.py --target 57` and `python lens013.py --benchmark` offline. Use `--erase 6 19` to test delivery loss. The optional Memorial feed supplies ideas only. No automatic publication.
+
 [012 · Geometric imagination and residual memory / Imaginação geométrica e memória residual](AYA-LENS-012.md) · [JSON](exemplo012.json) · [Results](resultados012.json)
 
 Run `python lens012.py --target 57` or `python lens012.py --benchmark` offline. Optional `--memorial --memory runs/collective012.db` revisits public suggestions. Contributions never establish facts. Read freely or propose a different experiment.

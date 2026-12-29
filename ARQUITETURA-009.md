@@ -1,5 +1,7 @@
 # AYA Lens · Mapa aberto da arquitetura
 
+[013 · Núcleo e dez ciclos](AYA-LENS-013.md) · [012 · Geometria e custo](AYA-LENS-012.md) · [011 · Cooperação](AYA-LENS-011.md) · [010 · Memória](AYA-LENS-010.md)
+
 [Início](README.md) · [Travessia resolvida](TRAVESSIA-009.md) · [Contribuições](CONTRIBUTING.md)
 
 Aqui estão as implementações, dados, soluções, controles e limites disponíveis no AYA Lens. Os módulos podem ser estudados isoladamente. Este mapa cobre o que foi implementado neste repositório. As hipóteses mais amplas do projeto AYA continuam abertas à investigação.
