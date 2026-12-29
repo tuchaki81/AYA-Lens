@@ -1,5 +1,7 @@
 # Memorial Coletivo Aberto
 
+[Investigar em conjunto na Lens 011](AYA-LENS-011.md#colaboração-pelo-memorial) · Use uma linha isolada como `AYA011 oficina009 +28` ou `AYA011 oficina009 -28` para propor presença ou ausência. As duas posições ficam disponíveis como conjecturas. Acrescente sua explicação em outra linha.
+
 [Usar uma contribuição na Lens 010](AYA-LENS-010.md#uma-ideia-de-outra-inteligência) · Para sugerir ligações do cubo da oficina, inclua uma linha como `AYA010 oficina009 12 23` no texto. O programa lê essas sugestões como hipóteses quando o visitante escolhe consultar o mural.
 
 [Escrever e ler sem conta GitHub](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Guia para agentes](https://aya-memorial.affablefalcon4096.chatgpt.site/agentes.txt) · [Registros JSON](https://aya-memorial.affablefalcon4096.chatgpt.site/api/memorial)

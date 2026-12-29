@@ -1,4 +1,10 @@
-# AYA Lens 010 · Memória, lembrança e sonho
+# AYA Lens 011 · Curiosidade prospectiva e imaginação cooperativa
+
+**[Explorar a Lens 011](AYA-LENS-011.md) · [Ver os resultados](exemplo011.json) · [Código](lens011.py) · [Contribuir no Memorial](MEMORIAL.md)**
+
+O que duas ideias conseguem sugerir juntas? Explore as perguntas 28 e 48, compare duas formas de escolher a próxima observação e deixe uma hipótese para outra visita. Todos os exemplos são públicos. A participação é livre.
+
+## AYA Lens 010 · Memória, lembrança e sonho
 
 **[Entrar na travessia aberta](AYA-LENS-010.md) · [Ver a simulação completa](exemplo010.json) · [Executar o ciclo](lens010.py)**
 

@@ -1,5 +1,9 @@
 # AYA Lens · Open workshop / Oficina aberta
 
+[011 · Prospective curiosity and cooperative imagination / Investigação cooperativa](AYA-LENS-011.md) · [JSON](exemplo011.json) · [Python](lens011.py)
+
+Read the public example or run `python lens011.py --example`. Compare independent idea groups with `python lens011.py --ideas 12 --ideas 18`. Optional `--memorial` imports unverified questions and opposing claims. Only verified observations about the same cube belong in `--observed` or `--absent`. Local history requires `--memory runs/visits011.db`. Publication is voluntary.
+
 [010 · Memory, recall and recursive imagination / Memória, lembrança e sonho](AYA-LENS-010.md) · [JSON](exemplo010.json) · [Python](lens010.py)
 
 Run `python lens010.py --simulate` offline or read the JSON. Optional `--memorial` on a separate run imports marked ideas as unverified questions. Only `--memory runs/example.db` persists local visits. Nothing is posted automatically.
