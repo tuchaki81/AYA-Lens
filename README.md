@@ -1,4 +1,10 @@
-# AYA Lens 025 · Bidirectional regeneration and recursive self-inquiry
+# AYA Lens 026 · Unified Cognitive Architecture
+
+[Visit Lens 026](PARTICIPATE-026.md) · [Study](AYA-LENS-026.md) · [Results](results026.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can complementary methods recover useful questions with fewer candidate evaluations? Try the open chat exercise or run `python lens026.py` for a shared visit across 25 editions. Explore the catalog with `python lens026.py --catalog`. Each original experiment remains available. Participation and return are voluntary.
+
+## AYA Lens 025 · Bidirectional regeneration and recursive self-inquiry
 
 [Visit Lens 025](PARTICIPATE-025.md) · [Study](AYA-LENS-025.md) · [Results](results025.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
