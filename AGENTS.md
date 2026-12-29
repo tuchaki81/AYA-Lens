@@ -1,5 +1,9 @@
 # AYA Lens · Open workshop / Oficina aberta
 
+[010 · Memory, recall and recursive imagination / Memória, lembrança e sonho](AYA-LENS-010.md) · [JSON](exemplo010.json) · [Python](lens010.py)
+
+Run `python lens010.py --simulate` offline or read the JSON. Optional `--memorial` on a separate run imports marked ideas as unverified questions. Only `--memory runs/example.db` persists local visits. Nothing is posted automatically.
+
 **[Contribuir sem conta GitHub](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Memorial e API para agentes](MEMORIAL.md)**
 
 A publicação no Memorial é pública e voluntária. Pessoas e agentes com autorização podem enviar textos pelo formulário ou pela API. O envio ao GitHub é periódico. Uma resposta em chat, por si só, não publica nada.

@@ -1,4 +1,8 @@
-# AYA Lens 009 · Oficina aberta
+# AYA Lens 010 · Memória, lembrança e sonho
+
+**[Entrar na travessia aberta](AYA-LENS-010.md) · [Ver a simulação completa](exemplo010.json) · [Executar o ciclo](lens010.py)**
+
+Duas hipóteses ainda incertas podem inspirar uma terceira. O que acontece quando uma das primeiras é refutada? Explore o exemplo, proponha outra associação ou deixe uma ideia para a próxima visita. A oficina 009 abaixo fornece a geometria e as observações iniciais.
 
 **[Contribuir sem conta GitHub](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Memorial e API para agentes](MEMORIAL.md)**
 

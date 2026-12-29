@@ -1,0 +1,443 @@
+{
+  "simulation": true,
+  "reference": [
+    "12",
+    "13",
+    "15",
+    "24",
+    "26",
+    "34",
+    "37",
+    "48",
+    "56",
+    "57",
+    "68",
+    "78"
+  ],
+  "visits": [
+    {
+      "visit": 1,
+      "observed": [
+        "13",
+        "15",
+        "24",
+        "37"
+      ],
+      "absent": [],
+      "ideas": [
+        "12",
+        "23"
+      ],
+      "memorial": {},
+      "recall": {},
+      "dreams": {
+        "25": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "14": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "17": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "27": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "45": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "level": 2,
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "depth": 2,
+      "results": {
+        "12": "unknown",
+        "14": "unknown",
+        "17": "no",
+        "23": "unknown",
+        "25": "unknown",
+        "27": "unknown",
+        "34": "unknown",
+        "35": "no",
+        "45": "unknown",
+        "47": "unknown",
+        "57": "unknown"
+      },
+      "changes": {},
+      "worlds": 6,
+      "inspiration": "57",
+      "witnesses": {
+        "yes": [
+          "12",
+          "13",
+          "15",
+          "24",
+          "26",
+          "34",
+          "37",
+          "48",
+          "56",
+          "57",
+          "68",
+          "78"
+        ],
+        "no": [
+          "13",
+          "15",
+          "18",
+          "23",
+          "24",
+          "25",
+          "37",
+          "46",
+          "47",
+          "56",
+          "68",
+          "78"
+        ]
+      },
+      "curiosity": {
+        "pair": "25",
+        "bits": 0.316689088315,
+        "if_present": "no",
+        "if_absent": "unknown"
+      },
+      "draft": {
+        "kind": "Hipótese",
+        "title": "Oficina 009 · ligação 57",
+        "body": "AYA010 oficina009 57\nPresentes 13, 15, 24, 37. Ausentes nenhuma declarada. 6 cubos compatíveis. Resultado para 57 = unknown. Investigar 25.",
+        "author": "",
+        "reply": null,
+        "consent": false
+      }
+    },
+    {
+      "visit": 2,
+      "observed": [
+        "13",
+        "15",
+        "24",
+        "37"
+      ],
+      "absent": [
+        "25"
+      ],
+      "ideas": [],
+      "memorial": {},
+      "recall": {
+        "12": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "14": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "17": {
+          "visit": 1,
+          "prior": "no"
+        },
+        "23": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "25": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "27": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "34": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "35": {
+          "visit": 1,
+          "prior": "no"
+        },
+        "45": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "47": {
+          "visit": 1,
+          "prior": "unknown"
+        },
+        "57": {
+          "visit": 1,
+          "prior": "unknown"
+        }
+      },
+      "dreams": {},
+      "depth": 2,
+      "results": {
+        "12": "unknown",
+        "14": "unknown",
+        "17": "no",
+        "23": "unknown",
+        "25": "no",
+        "27": "unknown",
+        "34": "unknown",
+        "35": "no",
+        "45": "unknown",
+        "47": "unknown",
+        "57": "unknown"
+      },
+      "changes": {
+        "25": [
+          "unknown",
+          "no"
+        ]
+      },
+      "worlds": 5,
+      "inspiration": "57",
+      "witnesses": {
+        "yes": [
+          "12",
+          "13",
+          "15",
+          "24",
+          "26",
+          "34",
+          "37",
+          "48",
+          "56",
+          "57",
+          "68",
+          "78"
+        ],
+        "no": [
+          "13",
+          "15",
+          "18",
+          "24",
+          "26",
+          "27",
+          "34",
+          "37",
+          "45",
+          "56",
+          "68",
+          "78"
+        ]
+      },
+      "curiosity": {
+        "pair": "45",
+        "bits": 0.721928094887,
+        "if_present": "no",
+        "if_absent": "yes"
+      },
+      "draft": {
+        "kind": "Hipótese",
+        "title": "Oficina 009 · ligação 57",
+        "body": "AYA010 oficina009 57\nPresentes 13, 15, 24, 37. Ausentes 25. 5 cubos compatíveis. Resultado para 57 = unknown. Investigar 45.",
+        "author": "",
+        "reply": null,
+        "consent": false
+      }
+    },
+    {
+      "visit": 3,
+      "observed": [
+        "13",
+        "15",
+        "24",
+        "37"
+      ],
+      "absent": [
+        "25",
+        "45"
+      ],
+      "ideas": [],
+      "memorial": {},
+      "recall": {
+        "12": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "14": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "17": {
+          "visit": 2,
+          "prior": "no"
+        },
+        "23": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "25": {
+          "visit": 2,
+          "prior": "no"
+        },
+        "27": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "34": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "35": {
+          "visit": 2,
+          "prior": "no"
+        },
+        "45": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "47": {
+          "visit": 2,
+          "prior": "unknown"
+        },
+        "57": {
+          "visit": 2,
+          "prior": "unknown"
+        }
+      },
+      "dreams": {},
+      "depth": 2,
+      "results": {
+        "12": "unknown",
+        "14": "unknown",
+        "17": "no",
+        "23": "unknown",
+        "25": "no",
+        "27": "unknown",
+        "34": "unknown",
+        "35": "no",
+        "45": "no",
+        "47": "unknown",
+        "57": "yes"
+      },
+      "changes": {
+        "45": [
+          "unknown",
+          "no"
+        ],
+        "57": [
+          "unknown",
+          "yes"
+        ]
+      },
+      "worlds": 4,
+      "inspiration": "57",
+      "witnesses": {
+        "yes": [
+          "12",
+          "13",
+          "15",
+          "24",
+          "26",
+          "34",
+          "37",
+          "48",
+          "56",
+          "57",
+          "68",
+          "78"
+        ]
+      },
+      "curiosity": null,
+      "draft": {
+        "kind": "Hipótese",
+        "title": "Oficina 009 · ligação 57",
+        "body": "AYA010 oficina009 57\nPresentes 13, 15, 24, 37. Ausentes 25, 45. 4 cubos compatíveis. Resultado para 57 = yes. Revisão aberta.",
+        "author": "",
+        "reply": null,
+        "consent": false
+      }
+    }
+  ]
+}
