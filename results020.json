@@ -1,0 +1,2181 @@
+{
+  "target": "57",
+  "depth": 2,
+  "steps": [
+    {
+      "step": 1,
+      "input": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "ideas": [
+          "12",
+          "23"
+        ]
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 6,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "12": 1,
+          "23": 3
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "worlds": 6,
+      "support": 4,
+      "verdict": "unknown",
+      "matching": {
+        "verdict": "unknown",
+        "compatible": 6,
+        "forced_present": [
+          "13",
+          "15",
+          "24",
+          "37",
+          "56",
+          "68"
+        ],
+        "forced_absent": [
+          "16",
+          "17",
+          "35",
+          "36",
+          "38",
+          "58",
+          "67"
+        ],
+        "forced_antipodes": [
+          "36"
+        ],
+        "open": [
+          "12",
+          "14",
+          "18",
+          "23",
+          "25",
+          "26",
+          "27",
+          "28",
+          "34",
+          "45",
+          "46",
+          "47",
+          "48",
+          "57",
+          "78"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "exclusive": [
+        [
+          "12",
+          "14",
+          "18"
+        ],
+        [
+          "12",
+          "23",
+          "27"
+        ],
+        [
+          "25",
+          "26",
+          "28"
+        ],
+        [
+          "14",
+          "34",
+          "47"
+        ],
+        [
+          "45",
+          "46",
+          "48"
+        ],
+        [
+          "25",
+          "45",
+          "57"
+        ]
+      ],
+      "generated": {
+        "14": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "17": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "25": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "27": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "45": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "14",
+              "17"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [
+            "5137"
+          ],
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "residual_by_verdict": {
+        "yes": [],
+        "no": [],
+        "unknown": [
+          "45",
+          "47",
+          "57"
+        ]
+      },
+      "dream_graph": {
+        "25": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "14": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "17": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "27": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "45": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "level": 2,
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "geometry": {
+        "57": [
+          "5137"
+        ]
+      },
+      "loss": {
+        "original": "unknown",
+        "without_direct_target": "unknown",
+        "counts": {
+          "unknown": 16
+        },
+        "generation_by_verdict": {
+          "unproposed_unknown": 12,
+          "generated_unknown": 4
+        },
+        "minimal_certificates": [],
+        "remove_one": {
+          "+13": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": false
+          },
+          "+15": {
+            "verdict": "unknown",
+            "dreamed": false,
+            "geometric": false
+          },
+          "+24": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          },
+          "+37": {
+            "verdict": "unknown",
+            "dreamed": false,
+            "geometric": false
+          }
+        },
+        "rebuild_without_archive": [
+          {
+            "ideas": [],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12",
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "25",
+                "27"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          }
+        ]
+      },
+      "retained_after_origin_erasure": {
+        "archived_questions": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_all_question_records": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_ideas_and_records": [
+          "17",
+          "35",
+          "57"
+        ]
+      },
+      "reactivated": []
+    },
+    {
+      "step": 2,
+      "input": {
+        "absent": [
+          "25"
+        ]
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "25"
+        ],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 5,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "12": 1,
+          "23": 2
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "unknown",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "worlds": 5,
+      "support": 4,
+      "verdict": "unknown",
+      "matching": {
+        "verdict": "unknown",
+        "compatible": 5,
+        "forced_present": [
+          "13",
+          "15",
+          "24",
+          "37",
+          "56",
+          "68"
+        ],
+        "forced_absent": [
+          "16",
+          "17",
+          "25",
+          "35",
+          "36",
+          "38",
+          "58",
+          "67"
+        ],
+        "forced_antipodes": [
+          "36"
+        ],
+        "open": [
+          "12",
+          "14",
+          "18",
+          "23",
+          "26",
+          "27",
+          "28",
+          "34",
+          "45",
+          "46",
+          "47",
+          "48",
+          "57",
+          "78"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          },
+          "absent": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "48",
+              "57"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "45",
+              "56",
+              "68",
+              "78"
+            ]
+          }
+        }
+      },
+      "exclusive": [
+        [
+          "12",
+          "14",
+          "18"
+        ],
+        [
+          "12",
+          "23",
+          "27"
+        ],
+        [
+          "12",
+          "27",
+          "28"
+        ],
+        [
+          "14",
+          "34",
+          "47"
+        ],
+        [
+          "45",
+          "46",
+          "48"
+        ]
+      ],
+      "generated": {
+        "14": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "17": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "25": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "27": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "45": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "14",
+              "17"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": true,
+          "paths": [
+            "5137"
+          ],
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "residual_by_verdict": {
+        "yes": [],
+        "no": [],
+        "unknown": [
+          "45",
+          "47",
+          "57"
+        ]
+      },
+      "dream_graph": {
+        "25": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "14": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "17": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "27": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "45": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "level": 2,
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "geometry": {
+        "57": [
+          "5137"
+        ]
+      },
+      "loss": {
+        "original": "unknown",
+        "without_direct_target": "unknown",
+        "counts": {
+          "unknown": 32
+        },
+        "generation_by_verdict": {
+          "unproposed_unknown": 24,
+          "generated_unknown": 8
+        },
+        "minimal_certificates": [],
+        "remove_one": {
+          "+13": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": false
+          },
+          "+15": {
+            "verdict": "unknown",
+            "dreamed": false,
+            "geometric": false
+          },
+          "+24": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          },
+          "+37": {
+            "verdict": "unknown",
+            "dreamed": false,
+            "geometric": false
+          },
+          "-25": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          }
+        },
+        "rebuild_without_archive": [
+          {
+            "ideas": [],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12",
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "25",
+                "27"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          }
+        ]
+      },
+      "retained_after_origin_erasure": {
+        "archived_questions": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_all_question_records": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_ideas_and_records": [
+          "17",
+          "35",
+          "57"
+        ]
+      },
+      "reactivated": [
+        "25",
+        "45",
+        "57"
+      ]
+    },
+    {
+      "step": 3,
+      "input": {
+        "absent": [
+          "45"
+        ]
+      },
+      "audit": {
+        "observed": [
+          "13",
+          "15",
+          "24",
+          "37"
+        ],
+        "absent": [
+          "25",
+          "45"
+        ],
+        "ideas": [
+          "12",
+          "23"
+        ],
+        "proposal": "57",
+        "verified_worlds": 4,
+        "joint_hypothetical_worlds": 0,
+        "verified_cycle": [],
+        "prior_cycle": [
+          {
+            "pair": "13",
+            "origin": "observed"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          }
+        ],
+        "new_verified_cycle_if_present": [],
+        "new_joint_cycle_if_present": [
+          {
+            "pair": "15",
+            "origin": "observed"
+          },
+          {
+            "pair": "12",
+            "origin": "idea"
+          },
+          {
+            "pair": "23",
+            "origin": "idea"
+          },
+          {
+            "pair": "37",
+            "origin": "observed"
+          },
+          {
+            "pair": "57",
+            "origin": "proposal"
+          }
+        ],
+        "refuted_ideas": [],
+        "idea_support": {
+          "12": 1,
+          "23": 2
+        },
+        "hypothetical_core": [
+          {
+            "pair": "12",
+            "present": true
+          },
+          {
+            "pair": "13",
+            "present": true
+          },
+          {
+            "pair": "23",
+            "present": true
+          }
+        ],
+        "status": "consistent",
+        "verdict": "yes",
+        "antipodes": [
+          "36"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          }
+        }
+      },
+      "worlds": 4,
+      "support": 4,
+      "verdict": "yes",
+      "matching": {
+        "verdict": "yes",
+        "compatible": 4,
+        "forced_present": [
+          "13",
+          "15",
+          "24",
+          "37",
+          "56",
+          "57",
+          "68"
+        ],
+        "forced_absent": [
+          "16",
+          "17",
+          "25",
+          "35",
+          "36",
+          "38",
+          "45",
+          "58",
+          "67"
+        ],
+        "forced_antipodes": [
+          "36"
+        ],
+        "open": [
+          "12",
+          "14",
+          "18",
+          "23",
+          "26",
+          "27",
+          "28",
+          "34",
+          "46",
+          "47",
+          "48",
+          "78"
+        ],
+        "witnesses": {
+          "present": {
+            "sides": [
+              "3258",
+              "6147"
+            ],
+            "antipodes": [
+              "12",
+              "36",
+              "45",
+              "78"
+            ],
+            "edges": [
+              "13",
+              "15",
+              "18",
+              "24",
+              "26",
+              "27",
+              "34",
+              "37",
+              "48",
+              "56",
+              "57",
+              "68"
+            ]
+          }
+        }
+      },
+      "exclusive": [
+        [
+          "12",
+          "14",
+          "18"
+        ],
+        [
+          "12",
+          "23",
+          "27"
+        ],
+        [
+          "12",
+          "27",
+          "28"
+        ],
+        [
+          "14",
+          "34",
+          "47"
+        ],
+        [
+          "14",
+          "47",
+          "48"
+        ],
+        [
+          "27",
+          "47",
+          "78"
+        ]
+      ],
+      "generated": {
+        "14": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "17": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "25": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "27": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "verdict": "unknown",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "verdict": "no",
+          "refuted_routes": [],
+          "residual": false,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "45": {
+          "verdict": "no",
+          "refuted_routes": [
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "verdict": "unknown",
+          "refuted_routes": [
+            [
+              "14",
+              "17"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": false,
+          "paths": [],
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "verdict": "yes",
+          "refuted_routes": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ],
+          "residual": true,
+          "all_associations_refuted": true,
+          "paths": [
+            "5137"
+          ],
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "residual_by_verdict": {
+        "yes": [
+          "57"
+        ],
+        "no": [
+          "45"
+        ],
+        "unknown": [
+          "47"
+        ]
+      },
+      "dream_graph": {
+        "25": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "15"
+            ]
+          ]
+        },
+        "14": {
+          "level": 1,
+          "parents": [
+            [
+              "12",
+              "24"
+            ]
+          ]
+        },
+        "35": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "15"
+            ]
+          ]
+        },
+        "17": {
+          "level": 1,
+          "parents": [
+            [
+              "13",
+              "37"
+            ]
+          ]
+        },
+        "34": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "24"
+            ]
+          ]
+        },
+        "27": {
+          "level": 1,
+          "parents": [
+            [
+              "23",
+              "37"
+            ]
+          ]
+        },
+        "45": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "15"
+            ],
+            [
+              "24",
+              "25"
+            ],
+            [
+              "34",
+              "35"
+            ]
+          ]
+        },
+        "47": {
+          "level": 2,
+          "parents": [
+            [
+              "14",
+              "17"
+            ],
+            [
+              "24",
+              "27"
+            ],
+            [
+              "34",
+              "37"
+            ]
+          ]
+        },
+        "57": {
+          "level": 2,
+          "parents": [
+            [
+              "15",
+              "17"
+            ],
+            [
+              "25",
+              "27"
+            ],
+            [
+              "35",
+              "37"
+            ]
+          ]
+        }
+      },
+      "geometry": {
+        "57": [
+          "5137"
+        ]
+      },
+      "loss": {
+        "original": "yes",
+        "without_direct_target": "yes",
+        "counts": {
+          "unknown": 62,
+          "yes": 2
+        },
+        "generation_by_verdict": {
+          "unproposed_unknown": 47,
+          "generated_unknown": 15,
+          "unproposed_yes": 1,
+          "generated_yes": 1
+        },
+        "minimal_certificates": [
+          [
+            "+13",
+            "+24",
+            "+37",
+            "-25",
+            "-45"
+          ]
+        ],
+        "remove_one": {
+          "+13": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": false
+          },
+          "+15": {
+            "verdict": "yes",
+            "dreamed": false,
+            "geometric": false
+          },
+          "+24": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          },
+          "+37": {
+            "verdict": "unknown",
+            "dreamed": false,
+            "geometric": false
+          },
+          "-25": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          },
+          "-45": {
+            "verdict": "unknown",
+            "dreamed": true,
+            "geometric": true
+          }
+        },
+        "rebuild_without_archive": [
+          {
+            "ideas": [],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          },
+          {
+            "ideas": [
+              "12",
+              "23"
+            ],
+            "dream_level": 2,
+            "parents": [
+              [
+                "15",
+                "17"
+              ],
+              [
+                "25",
+                "27"
+              ],
+              [
+                "35",
+                "37"
+              ]
+            ],
+            "paths": [
+              "5137"
+            ]
+          }
+        ]
+      },
+      "retained_after_origin_erasure": {
+        "archived_questions": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_all_question_records": [
+          "14",
+          "17",
+          "25",
+          "27",
+          "34",
+          "35",
+          "45",
+          "47",
+          "57"
+        ],
+        "after_deleting_ideas_and_records": [
+          "17",
+          "35",
+          "57"
+        ]
+      },
+      "reactivated": [
+        "45",
+        "57"
+      ]
+    }
+  ],
+  "narratons": [
+    {
+      "id": "08103e830f9e8889d6e674f5e6b057f9a3b2b6805049b11a202cdec4f8c6762e",
+      "body": {
+        "schema": "narraton/3.0-experimental",
+        "task": "1",
+        "agent": "workshop",
+        "group": "lens020",
+        "content": {
+          "language": "en",
+          "modality": "json",
+          "context": "lens020",
+          "text": "{\"depth\":2,\"event\":{\"ideas\":[\"12\",\"23\"],\"observed\":[\"13\",\"15\",\"24\",\"37\"]},\"report\":\"5b7837a6f090edba0ac5d26b48b934a4b31dd9864f976b99dce96d5ec39e237e\",\"status\":\"consistent\",\"step\":1,\"target\":\"57\"}"
+        },
+        "invariants": [],
+        "parents": [],
+        "relations": [],
+        "operation": "create",
+        "seed": "24e53a1e66ae51c3aa4390dc4b2e6d384dd69ff92a0ea4c7109901784300c9d0",
+        "created_ns": "1"
+      }
+    },
+    {
+      "id": "67d7fb4a7d7444dec890ab615b6a97dc473126d94a00a2507068e9720c2f2551",
+      "body": {
+        "schema": "narraton/3.0-experimental",
+        "task": "2",
+        "agent": "workshop",
+        "group": "lens020",
+        "content": {
+          "language": "en",
+          "modality": "json",
+          "context": "lens020",
+          "text": "{\"depth\":2,\"event\":{\"absent\":[\"25\"]},\"report\":\"29d3316fb7dda50041af6e1b3f5294e263b2bddff5b2ea5354f6b7a5ee8c22d6\",\"status\":\"consistent\",\"step\":2,\"target\":\"57\"}"
+        },
+        "invariants": [],
+        "parents": [
+          "08103e830f9e8889d6e674f5e6b057f9a3b2b6805049b11a202cdec4f8c6762e"
+        ],
+        "relations": [],
+        "operation": "derive",
+        "seed": "24e53a1e66ae51c3aa4390dc4b2e6d384dd69ff92a0ea4c7109901784300c9d0",
+        "created_ns": "2"
+      }
+    },
+    {
+      "id": "11af56b36561d430f06d85a9493e050d4df985581e25b7107f388077125d62c8",
+      "body": {
+        "schema": "narraton/3.0-experimental",
+        "task": "3",
+        "agent": "workshop",
+        "group": "lens020",
+        "content": {
+          "language": "en",
+          "modality": "json",
+          "context": "lens020",
+          "text": "{\"depth\":2,\"event\":{\"absent\":[\"45\"]},\"report\":\"93b13ab56c297808e37dacffafb3e6f80c6b9aa12e356bc33a130acce13ee5da\",\"status\":\"consistent\",\"step\":3,\"target\":\"57\"}"
+        },
+        "invariants": [],
+        "parents": [
+          "67d7fb4a7d7444dec890ab615b6a97dc473126d94a00a2507068e9720c2f2551"
+        ],
+        "relations": [],
+        "operation": "derive",
+        "seed": "24e53a1e66ae51c3aa4390dc4b2e6d384dd69ff92a0ea4c7109901784300c9d0",
+        "created_ns": "3"
+      }
+    }
+  ]
+}

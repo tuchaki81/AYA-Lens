@@ -1,4 +1,10 @@
-# AYA Lens 019 · Topological dissonance and functional redistribution
+# AYA Lens 020 · Residual persistence and informational reconstruction
+
+[Visit Lens 020](PARTICIPATE-020.md) · [Study](AYA-LENS-020.md) · [Results](results020.json) · [Scale audit](scales020.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can you still answer a question after losing the path that suggested it? Try the cube and ring exercises in chat, or run `python lens020.py` to inspect the evidence and rebuild the question history.
+
+## AYA Lens 019 · Topological dissonance and functional redistribution
 
 [Visit Lens 019](PARTICIPATE-019.md) · [Study and limits](AYA-LENS-019.md) · [Results](results019.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 

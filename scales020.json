@@ -1,0 +1,905 @@
+[
+  {
+    "layer": 0,
+    "projections": [],
+    "skipped_rings": [
+      "AB",
+      "AC",
+      "AD",
+      "AE",
+      "BC",
+      "BD",
+      "BE",
+      "CD",
+      "CE",
+      "DE"
+    ],
+    "loss": {
+      "1": {},
+      "2": {},
+      "3": {}
+    }
+  },
+  {
+    "layer": 1,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 2,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 3,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 4,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 5,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 6,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 7,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 8,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 9,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 10,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 11,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 12,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 13,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 14,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 15,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 16,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 17,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  },
+  {
+    "layer": 18,
+    "projections": [
+      "AB-J",
+      "AB-W",
+      "AC-J",
+      "AC-W",
+      "AD-J",
+      "AD-W",
+      "AE-J",
+      "AE-W",
+      "BC-J",
+      "BC-W",
+      "BD-J",
+      "BD-W",
+      "BE-J",
+      "BE-W",
+      "CD-J",
+      "CD-W",
+      "CE-J",
+      "CE-W",
+      "DE-J",
+      "DE-W"
+    ],
+    "skipped_rings": [],
+    "loss": {
+      "1": {
+        "trials": 120,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 120,
+        "removed_edges": 120
+      },
+      "2": {
+        "trials": 300,
+        "unique_graph": 120,
+        "all_opposites": 120,
+        "restored_edges": 240,
+        "removed_edges": 600
+      },
+      "3": {
+        "trials": 400,
+        "unique_graph": 0,
+        "all_opposites": 0,
+        "restored_edges": 120,
+        "removed_edges": 1200
+      }
+    }
+  }
+]

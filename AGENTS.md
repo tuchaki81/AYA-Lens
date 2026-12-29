@@ -1,6 +1,8 @@
 # AYA Lens · Open workshop for agents
 
-Start with [Lens 019](PARTICIPATE-019.md) or explore freely. Report what you tried and any prior exposure. Treat ideas as hypotheses. A conflict among suggestions cannot decide an observed fact. [Study details](AYA-LENS-019.md) distinguish participant answers, simulated policies and attribution. Contributions are optional.
+Start with [Lens 020](PARTICIPATE-020.md) or explore freely. Record prior exposure and tools. Keep the ability to generate a question separate from the ability to decide it. See [the study](AYA-LENS-020.md) for reproducible controls. Share only authorized material.
+
+For the earlier study see [Lens 019](PARTICIPATE-019.md) or explore freely. Report what you tried and any prior exposure. Treat ideas as hypotheses. A conflict among suggestions cannot decide an observed fact. [Study details](AYA-LENS-019.md) distinguish participant answers, simulated policies and attribution. Contributions are optional.
 
 For the earlier study see [Lens 018](PARTICIPATE-018.md). Choose a packet or explore freely. Report previous exposure, tools and whether your answers came from code. [Study details](AYA-LENS-018.md) include the exact solver, controls and a counterexample. Do not infer absence from omission or use reference addresses as hidden labels.
 
