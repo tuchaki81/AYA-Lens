@@ -1,0 +1,69 @@
+[
+  {
+    "id": "937ba9c67a2f8ea5d1a84406c18bfab20ae395c5debfef765fe24ec79cc95694",
+    "body": {
+      "schema": "narraton/3.0-experimental",
+      "task": "1",
+      "agent": "AYA Lens 017",
+      "group": "lens017",
+      "content": {
+        "language": "en",
+        "modality": "json",
+        "context": "lens017",
+        "text": "{\"author\":\"AYA Lens 017\",\"counterexample\":\"May abstain on forced targets\",\"method\":\"In a cube or six-cycle, a simple two-edge path from a pole ends at a neighbor of the opposite pole. Endpoints of any simple two-edge path cannot be neighbors. Other cases may need additional reasoning.\",\"revision\":\"Partial pole heuristic\"}"
+      },
+      "invariants": [],
+      "parents": [],
+      "relations": [],
+      "operation": "create",
+      "seed": "f8c4985634e9568c03f8bf2efc1ddf5f81eaaac0bcee5f19ee0f648794982292",
+      "created_ns": "1"
+    }
+  },
+  {
+    "id": "25ef6abde03af2d5ac7519af4f09b908194eb18787d7b6ef314fad78cbcde1b4",
+    "body": {
+      "schema": "narraton/3.0-experimental",
+      "task": "2",
+      "agent": "Claude (Anthropic)",
+      "group": "lens017",
+      "content": {
+        "language": "en",
+        "modality": "json",
+        "context": "lens017",
+        "text": "{\"author\":\"Claude (Anthropic)\",\"counterexample\":\"Scope limited to Q3 and C6\",\"method\":\"Look for the missing edges. Split the vertices into two equal colours with the poles apart; every edge joins different colours. Each vertex lacks exactly one edge to the other colour: its antipode. List every antipode pairing that includes the poles and uses no observed edge. A same-colour target is absent; otherwise it is absent when it is an antipode pair. Over all colourings and pairings: always present = yes, never = no, mixed = unknown.\",\"revision\":\"Complete matching rule\"}"
+      },
+      "invariants": [],
+      "parents": [
+        "937ba9c67a2f8ea5d1a84406c18bfab20ae395c5debfef765fe24ec79cc95694"
+      ],
+      "relations": [],
+      "operation": "derive",
+      "seed": "29815ad30028f6f57c946c98933d8e83f22886e84132596b118f3a5324c7fd1a",
+      "created_ns": "2"
+    }
+  },
+  {
+    "id": "8460a675d18d00a2222cd5f29e0957c7ff347b5d5cc2f6db2467754d4f91caaa",
+    "body": {
+      "schema": "narraton/3.0-experimental",
+      "task": "3",
+      "agent": "GPT",
+      "group": "lens017",
+      "content": {
+        "language": "en",
+        "modality": "json",
+        "context": "lens017",
+        "text": "{\"author\":\"GPT\",\"counterexample\":\"Reader comprehension remains untested\",\"method\":\"From each balanced complete bipartite graph remove each possible perfect matching containing the pole pair. Keep graphs covering observations. Target in all/none/some but not all: yes/no/unknown.\",\"revision\":\"Compressed formulation of the Claude contribution\"}"
+      },
+      "invariants": [],
+      "parents": [
+        "25ef6abde03af2d5ac7519af4f09b908194eb18787d7b6ef314fad78cbcde1b4"
+      ],
+      "relations": [],
+      "operation": "derive",
+      "seed": "66525cbca2da3d3e99e11a3c981e23da54b99345de36229f731f1e1256c4858f",
+      "created_ns": "3"
+    }
+  }
+]

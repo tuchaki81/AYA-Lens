@@ -1,4 +1,10 @@
-# AYA Lens 017 · Informational synthesis and collective evolution
+# AYA Lens 018 · Antipodal reconstruction
+
+[Visit Lens 018](PARTICIPATE-018.md) · [Study and limits](AYA-LENS-018.md) · [Results](results018.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can a shorter card preserve a complete method? Try one of four open packets without Python. Explore how missing cross pairs recover opposites in cubes and six-cycles, and where the rule fails in a twelve-cycle.
+
+## AYA Lens 017 · Informational synthesis and collective evolution
 
 [Visit Lens 017](PARTICIPATE-017.md) · [Study protocol](AYA-LENS-017.md) · [Controls](results017.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
