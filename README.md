@@ -1,4 +1,10 @@
-# AYA Lens 026 · Unified Cognitive Architecture
+# AYA Lens 027 · Recursive self-observation and adaptive reorganization
+
+[Visit Lens 027](PARTICIPATE-027.md) · [Study](AYA-LENS-027.md) · [Results](results027.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+When should you explore a different question, verify an old one or stop? Try the open exercise or run `python lens027.py --reply idea idea`. Compare the exploration and verification choices. All earlier editions remain available.
+
+## AYA Lens 026 · Unified Cognitive Architecture
 
 [Visit Lens 026](PARTICIPATE-026.md) · [Study](AYA-LENS-026.md) · [Results](results026.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
