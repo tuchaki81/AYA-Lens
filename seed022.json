@@ -1,0 +1,12 @@
+{
+  "schema": "aya-seed/022",
+  "nodes": [
+    {"name":"association","parents":[],"steps":["dream"],"ideas":[]},
+    {"name":"complement","parents":[],"steps":["flip"],"ideas":[]},
+    {"name":"recursive","parents":["association"],"steps":["dream"],"ideas":[]},
+    {"name":"hybrid","parents":["recursive","complement"],"steps":[],"ideas":[]},
+    {"name":"reverse","parents":["complement","recursive"],"steps":[],"ideas":[]},
+    {"name":"residue","parents":["complement"],"steps":[],"ideas":["24"]}
+  ],
+  "use": "hybrid"
+}

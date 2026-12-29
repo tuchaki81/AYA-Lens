@@ -1,4 +1,10 @@
-# AYA Lens 021 · Complementary resonance and regenerative inquiry
+# AYA Lens 022 · Generative residue and informational inheritance
+
+[Visit Lens 022](PARTICIPATE-022.md) · [Study and controls](AYA-LENS-022.md) · [Portable seed](portable022.json) · [Results](results022.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+Can a visitor regenerate a question after every observation has been erased? Try the open exercise or run `python lens022.py --seed portable022.json --input empty022.json`. Compare different orders of the same operations on 120 additional bases.
+
+## AYA Lens 021 · Complementary resonance and regenerative inquiry
 
 [Visit Lens 021](PARTICIPATE-021.md) · [Study and controls](AYA-LENS-021.md) · [Results](results021.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
