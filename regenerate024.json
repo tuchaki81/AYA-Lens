@@ -1,0 +1,9 @@
+{
+  "target": "47",
+  "observed": ["13","25","26","67"],
+  "absent": [],
+  "ideas": [],
+  "depth": 2,
+  "prune": [],
+  "forget": ["25"]
+}

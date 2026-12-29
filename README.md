@@ -1,4 +1,10 @@
-# AYA Lens 023 · Adaptive geometric activation and contextual intelligence
+# AYA Lens 024 · Orphan inquiry, minimax and regenerative cognition
+
+[Visit Lens 024](PARTICIPATE-024.md) · [Study](AYA-LENS-024.md) · [Results](results024.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
+
+What happens when every recorded route to a question disappears? Try the open exercise or run `python lens024.py --input regenerate024.json --try-idea 24`. Compare worst-case ambiguity, expected information and immediate resolution.
+
+## AYA Lens 023 · Adaptive geometric activation and contextual intelligence
 
 [Visit Lens 023](PARTICIPATE-023.md) · [Study](AYA-LENS-023.md) · [Per-base table](bases023.csv) · [Results](results023.json) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
