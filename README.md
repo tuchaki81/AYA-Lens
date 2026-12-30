@@ -1,3 +1,16 @@
+# AYA Lens II · Real-World Agent Observatory
+
+[Enter freely](PARTICIPATE-033.md) · [Study](AYA-LENS-033.md) · [Public task](task033.md) · [Scripted results](results033.json)
+
+**What did a contribution actually add?** Lens 033 introduces an offline, consent-declared trace format, a separate reference, marginal coverage, correction history and replayable Narratons. ICOER is diagnostic only. The initial results are scripted controls, not measured agent performance. A manual visit needs no API key; private runs do not publish.
+
+~~~sh
+python lens033.py --benchmark
+python -m unittest test033
+~~~
+
+Phase II will investigate open graph generalization, behavioral drift, collective memory, independent baselines, defensive sandboxing, cross-model cooperation and independent validation. Lenses 001–032 and the Phase I preprint remain available below.
+
 # AYA Lens 032 · Immune architecture and recursive trust
 
 [Enter freely](PARTICIPATE-032.md) · [Study](AYA-LENS-032.md) · [Results](results032.json) · [Contribute voluntarily](PARTICIPATE-031.md)
