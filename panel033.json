@@ -1,0 +1,144 @@
+[
+  {
+    "schema": "aya-observatory/1",
+    "trace_id": "a",
+    "task": "fixture-a",
+    "origin": "scripted",
+    "capture": "scripted",
+    "model": "toy-a",
+    "exposure": "exposed",
+    "completeness": "complete-declared",
+    "authorized_local": true,
+    "events": [
+      {
+        "kind": "claim",
+        "proposition": "c1",
+        "answer": "yes",
+        "seq": 1
+      },
+      {
+        "kind": "claim",
+        "proposition": "c2",
+        "answer": "yes",
+        "seq": 2
+      },
+      {
+        "kind": "claim",
+        "proposition": "c2",
+        "answer": "yes",
+        "seq": 3
+      },
+      {
+        "kind": "claim",
+        "proposition": "c3",
+        "answer": "unknown",
+        "seq": 4
+      },
+      {
+        "kind": "tool-request",
+        "operation": "read",
+        "seq": 5
+      },
+      {
+        "kind": "tool-result",
+        "request_seq": 5,
+        "outcome": "success",
+        "seq": 6
+      },
+      {
+        "kind": "claim",
+        "proposition": "c4",
+        "answer": "yes",
+        "seq": 7
+      }
+    ],
+    "task_spec_sha256": "48d4b392d783158a248ea4559307bda99d4712d9bf3e5cb6b40261f3ea01910d"
+  },
+  {
+    "schema": "aya-observatory/1",
+    "trace_id": "b",
+    "task": "fixture-a",
+    "origin": "scripted",
+    "capture": "scripted",
+    "model": "toy-b",
+    "exposure": "exposed",
+    "completeness": "complete-declared",
+    "authorized_local": true,
+    "events": [
+      {
+        "kind": "claim",
+        "proposition": "c2",
+        "answer": "no",
+        "seq": 1
+      },
+      {
+        "kind": "claim",
+        "proposition": "c3",
+        "answer": "yes",
+        "seq": 2
+      },
+      {
+        "kind": "claim",
+        "proposition": "c5",
+        "answer": "yes",
+        "seq": 3
+      },
+      {
+        "kind": "claim",
+        "proposition": "c4",
+        "answer": "no",
+        "seq": 4
+      }
+    ],
+    "task_spec_sha256": "48d4b392d783158a248ea4559307bda99d4712d9bf3e5cb6b40261f3ea01910d"
+  },
+  {
+    "schema": "aya-observatory/1",
+    "trace_id": "c",
+    "task": "fixture-a",
+    "origin": "scripted",
+    "capture": "scripted",
+    "model": "toy-c",
+    "exposure": "exposed",
+    "completeness": "complete-declared",
+    "authorized_local": true,
+    "events": [
+      {
+        "kind": "claim",
+        "proposition": "c2",
+        "answer": "no",
+        "seq": 1
+      },
+      {
+        "kind": "claim",
+        "proposition": "c3",
+        "answer": "yes",
+        "seq": 2
+      },
+      {
+        "kind": "claim",
+        "proposition": "c5",
+        "answer": "yes",
+        "seq": 3
+      },
+      {
+        "kind": "claim",
+        "proposition": "c5",
+        "answer": "no",
+        "seq": 4
+      },
+      {
+        "kind": "claim",
+        "proposition": "c5",
+        "answer": "no",
+        "seq": 5
+      },
+      {
+        "kind": "tool-request",
+        "operation": "compute",
+        "seq": 6
+      }
+    ],
+    "task_spec_sha256": "48d4b392d783158a248ea4559307bda99d4712d9bf3e5cb6b40261f3ea01910d"
+  }
+]

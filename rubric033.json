@@ -1,0 +1,17 @@
+{
+  "schema": "aya-observatory/1",
+  "task": "fixture-a",
+  "rubric_id": "fixture-key-v1",
+  "origin": "scripted",
+  "labels": {
+    "c1": "yes",
+    "c2": "no",
+    "c3": "yes",
+    "c4": "unknown",
+    "c5": "no"
+  },
+  "prior": [
+    "c1"
+  ],
+  "task_spec_sha256": "48d4b392d783158a248ea4559307bda99d4712d9bf3e5cb6b40261f3ea01910d"
+}
