@@ -12,6 +12,13 @@ python lens032.py --verify private-trace.json
 
 The behavioral check caught one additional case and held one additional legitimate request. Both the contextual control and Guardian classified 17 of 20 scripted cases correctly. [Explore the limits](AYA-LENS-032.md).
 
+## Preprint and citation
+
+*AYA Lens — An Open Architecture for Informational Geometry, Collective Intelligence, Recursive Memory, Self-Observation, and Computational Immunity*
+
+- **All versions** · [10.5281/zenodo.25789741](https://doi.org/10.5281/zenodo.25789741) opens the latest release. Use this DOI to reference the work as a whole.
+- **Zenodo v2** · [10.5281/zenodo.25792530](https://doi.org/10.5281/zenodo.25792530) identifies the preprint and supplement for Lenses 001–032. Cite this DOI when referring to this edition.
+
 ## AYA Lens 031 · Collective memory and voluntary contribution
 
 [Enter freely](PARTICIPATE-031.md) · [Study](AYA-LENS-031.md) · [Public Memorial](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Recognition rules](AYA-LENS-030.md)
