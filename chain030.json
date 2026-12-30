@@ -1,0 +1,25 @@
+{
+  "genesis": {
+    "network": "aya-testnet-030",
+    "unit": 100000000,
+    "rewards": {
+      "visit": 1,
+      "integral": 9,
+      "question": 27,
+      "relation": 81,
+      "counterexample": 243,
+      "recovery": 729,
+      "improvement": 2187,
+      "discovery": 6561
+    },
+    "baseline": "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785",
+    "issued": 0
+  },
+  "blocks": [],
+  "tip": "f88be7474676522ad37d28d9b6dd8febe948eb71f1bed312f2a154025932f2c8",
+  "issued_seeds": 0,
+  "aya": "0.00000000",
+  "balances": {},
+  "accepted_counts": {},
+  "compatible": 16
+}

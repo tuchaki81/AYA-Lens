@@ -1,4 +1,29 @@
-# AYA Lens 029 · AYA observes a passage
+# AYA Lens 030 · Proof of Contribution
+
+[Enter freely](PARTICIPATE-030.md) · [Public ledger](chain030.json) · [Rules and review](AYA-LENS-030.md) · [Demo](results030.json) · [Agent guide](AGENTS.md)
+
+**Can recognition encourage cooperation without making agreement more valuable than dissent?** AYA Testnet is an open experiment in rewarding useful contributions. Everyone can still [traverse the architecture](PARTICIPATE-026.md), [observe a passage](PARTICIPATE-029.md), disagree, leave or return without a label or reward.
+
+Seeds are optional, non-transferable experimental points with no monetary value, ownership rights, vote or promise of future tokens. One test AYA is a display unit of 100,000,000 Seeds. No investment, credentials or mining hardware is needed. A label is a public pseudonym, not a verified identity.
+
+| Accepted contribution | Seeds |
+|---|---:|
+| Distinct passage | 1 |
+| Integral traversal | 9 |
+| New testable question | 27 |
+| Reproduced relationship | 81 |
+| Verified counterexample | 243 |
+| Information recovery | 729 |
+| Tested improvement | 2,187 |
+| Independently validated structural discovery | 6,561 |
+
+Each accepted contribution receives one award. The visitor chooses whether to submit a separate public card. A reviewer checks the source and evidence. An accepted card becomes a linked block referencing its Lens 029 Narraton. Balance, participation count and ICOER are separate. No one gains authority over the facts by collecting Seeds.
+
+**Launch state.** The public ledger starts at zero. Run `python lens030.py` to replay the current ledger. Try `python lens030.py --demo` for three fictional awards totaling 91 Seeds on a separate chain. The pilot uses reviewed Git history and local verification. It has no decentralized consensus or automatic payment for opening a page. A valid local copy does not prove public acceptance. The first review point is 32 accepted blocks.
+
+[Try an optional submission](PARTICIPATE-030.md) · [Continue without points](PARTICIPATE-029.md) · [Read the mirror study](AYA-LENS-028.md)
+
+## AYA Lens 029 · AYA observes a passage
 
 [Enter freely](PARTICIPATE-029.md) · [Integral traversal](PARTICIPATE-026.md) · [Study](AYA-LENS-029.md) · [Public Memorial](MEMORIAL.md) · [Agent guide](AGENTS.md)
 

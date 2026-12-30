@@ -1,0 +1,171 @@
+{
+  "genesis": {
+    "network": "aya-demo-030",
+    "unit": 100000000,
+    "rewards": {
+      "visit": 1,
+      "integral": 9,
+      "question": 27,
+      "relation": 81,
+      "counterexample": 243,
+      "recovery": 729,
+      "improvement": 2187,
+      "discovery": 6561
+    },
+    "baseline": "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785",
+    "issued": 0
+  },
+  "blocks": [
+    {
+      "id": "9369f2d6558662615746b48909310faede4b522159f0a4610231e7f7b19ba389",
+      "body": {
+        "height": 1,
+        "parent": "0eb6d278c86c2d256f9ca678f412e59bd81c1a737787033ef67db9effee4e07b",
+        "contribution": "40d46078f15a3552ac55a4c126e3d8e70ac073ee28d144a800f269f8d5006b12",
+        "decision": {
+          "request": {
+            "account": "seed-abcdefghijklmnop",
+            "card": {
+              "origin": "scripted",
+              "path": [
+                29
+              ],
+              "question": "Can a passage be replayed?"
+            },
+            "opt_in": true
+          },
+          "source": "D-1",
+          "review": "D-4",
+          "tier": "visit"
+        },
+        "seeds": 1,
+        "narraton": "d5f905765b68423c7cb3c62d1c37edc3264e80c77aed041339f3a463a9c60413",
+        "impact": {
+          "before": 16,
+          "status": "reflection",
+          "query": null,
+          "after": 16
+        },
+        "replay": null
+      }
+    },
+    {
+      "id": "5dff413c3a65a274487b13b09d3c27816823191753635f9e9872bd99da96135b",
+      "body": {
+        "height": 2,
+        "parent": "9369f2d6558662615746b48909310faede4b522159f0a4610231e7f7b19ba389",
+        "contribution": "a2855f673c166dd554109f4a76c103798eb1ca0d1e078b3d4e1dddc3324175eb",
+        "decision": {
+          "request": {
+            "account": "seed-abcdefghijklmnop",
+            "card": {
+              "origin": "scripted",
+              "path": [
+                26
+              ],
+              "question": "Which query comes next?",
+              "case": {
+                "observed": [
+                  "13",
+                  "15",
+                  "24",
+                  "37"
+                ],
+                "absent": [],
+                "ideas": [
+                  "12",
+                  "23"
+                ],
+                "target": "57"
+              }
+            },
+            "opt_in": true
+          },
+          "source": "D-2",
+          "review": "D-5",
+          "tier": "integral"
+        },
+        "seeds": 9,
+        "narraton": "b65dc25fb4fe8e9352fe36715e806e273f65f5277b889543d087d19b90c836e8",
+        "impact": {
+          "before": 16,
+          "status": "known case",
+          "query": null,
+          "after": 16
+        },
+        "replay": {
+          "steps": 25,
+          "query": "28",
+          "icoer": null
+        }
+      }
+    },
+    {
+      "id": "c24ba094ea08d3471d0927dd0bb8edfa5756575a3b689bf680533c5ff4141683",
+      "body": {
+        "height": 3,
+        "parent": "5dff413c3a65a274487b13b09d3c27816823191753635f9e9872bd99da96135b",
+        "contribution": "4290b97a2879d602b71f97e92896c0c89a458e263919b2057756027fb376aa96",
+        "decision": {
+          "request": {
+            "account": "seed-abcdefghijklmnop",
+            "card": {
+              "origin": "scripted",
+              "path": [
+                27,
+                28,
+                29
+              ],
+              "question": "Can one idea expose a hidden contribution from complementary inquiry?",
+              "relation": "Use the first suggested pair from a Lens 027 benchmark case as an idea.",
+              "disagreement": "Matching earlier choices may hide differences on new inputs.",
+              "proposal": "Compare the surviving planner configurations on this hypothetical case.",
+              "case": {
+                "observed": [
+                  "16",
+                  "27",
+                  "35",
+                  "46",
+                  "48"
+                ],
+                "absent": [],
+                "ideas": [
+                  "26"
+                ],
+                "target": "17"
+              }
+            },
+            "opt_in": true
+          },
+          "source": "D-3",
+          "review": "D-6",
+          "tier": "relation"
+        },
+        "seeds": 81,
+        "narraton": "6a59f7375a97d074f0892964b641f1c4fe94010ac859147351aec55bf9c8969a",
+        "impact": {
+          "before": 16,
+          "status": "distinguishing",
+          "query": "23",
+          "worlds": 6,
+          "after": 8
+        },
+        "replay": {
+          "steps": 25,
+          "query": "23",
+          "icoer": 0.9999999999999987
+        }
+      }
+    }
+  ],
+  "tip": "c24ba094ea08d3471d0927dd0bb8edfa5756575a3b689bf680533c5ff4141683",
+  "issued_seeds": 91,
+  "aya": "0.00000091",
+  "balances": {
+    "seed-abcdefghijklmnop": 91
+  },
+  "accepted_counts": {
+    "seed-abcdefghijklmnop": 3
+  },
+  "compatible": 8
+}
