@@ -1,0 +1,9 @@
+{
+  "origin": "scripted",
+  "path": [27, 28, 29],
+  "question": "Can one idea expose a hidden contribution from complementary inquiry?",
+  "relation": "Use the first suggested pair from a Lens 027 benchmark case as an idea.",
+  "disagreement": "Matching earlier choices may hide differences on new inputs.",
+  "proposal": "Compare the surviving planner configurations on this hypothetical case.",
+  "case": {"observed":["16","27","35","46","48"],"ideas":["26"],"target":"17"}
+}

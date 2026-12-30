@@ -1,0 +1,100 @@
+{
+  "baseline": "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785",
+  "records": [
+    {
+      "narraton": {
+        "id": "7aafef5d622c9a72eb4ab9e54308c2e60f07e46c0ddc29e203be2568b2cbc62c",
+        "body": {
+          "schema": "narraton/3.0-experimental",
+          "task": "passage029",
+          "agent": "anonymous",
+          "group": "workshop",
+          "content": {
+            "language": "und",
+            "modality": "json",
+            "context": "passage029",
+            "text": "{\"card\":{\"case\":{\"absent\":[],\"ideas\":[\"26\"],\"observed\":[\"16\",\"27\",\"35\",\"46\",\"48\"],\"target\":\"17\"},\"disagreement\":\"Matching earlier choices may hide differences on new inputs.\",\"origin\":\"scripted\",\"path\":[27,28,29],\"proposal\":\"Compare the surviving planner configurations on this hypothetical case.\",\"question\":\"Can one idea expose a hidden contribution from complementary inquiry?\",\"relation\":\"Use the first suggested pair from a Lens 027 benchmark case as an idea.\"},\"impact\":{\"after\":8,\"before\":16,\"query\":\"23\",\"status\":\"distinguishing\",\"worlds\":6}}"
+          },
+          "invariants": [],
+          "parents": [
+            "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785"
+          ],
+          "relations": [],
+          "operation": "derive",
+          "seed": "28fff45e7c2050700eb04742fbdda632a3d996878bbd251c4ea9f39a76fb2182",
+          "created_ns": "1"
+        }
+      },
+      "impact": {
+        "before": 16,
+        "status": "distinguishing",
+        "query": "23",
+        "worlds": 6,
+        "after": 8
+      }
+    }
+  ],
+  "compatible": [
+    [
+      10,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      12,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      13,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      14,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      12,
+      13,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      12,
+      14,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      13,
+      14,
+      21,
+      22,
+      25
+    ],
+    [
+      10,
+      12,
+      13,
+      14,
+      21,
+      22,
+      25
+    ]
+  ],
+  "unique_cards": 1
+}

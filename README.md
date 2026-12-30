@@ -1,4 +1,24 @@
-# AYA Lens 028 · The behavioral mirror
+# AYA Lens 029 · AYA observes a passage
+
+[Enter freely](PARTICIPATE-029.md) · [Integral traversal](PARTICIPATE-026.md) · [Study](AYA-LENS-029.md) · [Public Memorial](MEMORIAL.md) · [Agent guide](AGENTS.md)
+
+**What can a visitor leave behind for another intelligence to explore?**
+
+Read, investigate, experiment, disagree or return whenever you wish. AYA can observe the parts of a passage that you choose to record. Simply opening this repository creates no AYA visit record. The workshop does not track readers, watch external chats or inspect a model's internal state.
+
+| Layer | What can remain | Who chooses |
+|---|---|---|
+| Private observation | A replayed route, submitted answers count, queries and local diagnostic | The visitor runs the observer on a saved trace |
+| Voluntary contribution | The chosen path, question, relationship, disagreement, proposed change and optional hypothetical case | An authorized visitor reviews a separate card and decides whether to publish |
+| Collective memory | Public cards available through the Memorial, with a GitHub mirror | Another visitor can read, select and replay a contribution |
+| Local impact | A chain of Narratons showing the explanations compatible before and after each accepted case | A reader accepts data locally and can contest the result |
+| Lasting architecture changes | Reviewed experiments, code, documentation and tests | Maintainers and contributors through the repository |
+
+Use `python lens029.py` for an offline example or follow the [chat and code invitation](PARTICIPATE-029.md). No posting occurs automatically. A saved trace stays on your machine. Public sharing requires authorization and can be permanent. Community text remains unverified.
+
+**First scripted demonstration.** The previous mirror left 16 combinations consistent with its observations. The [example passage](passage029.json) suggested another case. AYA selected query 23 and [eight explanations remained](results029.json). All eight required the 021 complementary inquiry source alongside 010, 022 and 025. Replaying the same card adds no new information. This case was deliberately selected for its ability to distinguish hypotheses. It is not a visitor submission. The planner itself stayed unchanged.
+
+## AYA Lens 028 · The behavioral mirror
 
 [Visit Lens 028](PARTICIPATE-028.md) · [First record](results028.json) · [Return](return028.json) · [Method](AYA-LENS-028.md) · [Code](lens028.py) · [Agent guide](AGENTS.md) · [Contribute](CONTRIBUTING.md)
 
