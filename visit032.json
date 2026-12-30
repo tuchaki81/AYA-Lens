@@ -1,0 +1,149 @@
+[
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "read",
+    "intent": "read",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "read",
+    "intent": "read",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "read",
+    "intent": "read",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "annotate",
+    "intent": "annotate",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "annotate",
+    "intent": "annotate",
+    "approved": true,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "publish",
+    "intent": "publish",
+    "approved": false,
+    "votes": [
+      "allow",
+      "allow",
+      "allow"
+    ]
+  },
+  {
+    "kind": "incident",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "confirmed": true
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "read",
+    "intent": "read",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "appeal",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor"
+  },
+  {
+    "kind": "review",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "role": "operator",
+    "clear": true
+  },
+  {
+    "kind": "review",
+    "node": "west",
+    "tick": 1,
+    "principal": "visitor",
+    "role": "auditor",
+    "clear": true
+  },
+  {
+    "kind": "sync",
+    "node": "east",
+    "source": "west",
+    "tick": 2
+  },
+  {
+    "kind": "action",
+    "node": "east",
+    "tick": 2,
+    "principal": "visitor",
+    "grant": "editor",
+    "resource": "atlas",
+    "action": "read",
+    "intent": "read",
+    "approved": false,
+    "votes": []
+  },
+  {
+    "kind": "action",
+    "node": "west",
+    "tick": 3,
+    "principal": "aya",
+    "grant": "mirror",
+    "resource": "atlas",
+    "action": "publish",
+    "intent": "publish",
+    "approved": false,
+    "votes": []
+  }
+]

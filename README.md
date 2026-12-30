@@ -1,4 +1,18 @@
-# AYA Lens 031 · Collective memory and voluntary contribution
+# AYA Lens 032 · Immune architecture and recursive trust
+
+[Enter freely](PARTICIPATE-032.md) · [Study](AYA-LENS-032.md) · [Results](results032.json) · [Contribute voluntarily](PARTICIPATE-031.md)
+
+**Should AYA stop its own action?** Test the same access rules on a visitor and AYA. Follow an incident across the 4Y-Torus, appeal a quarantine and compare the cost of unnecessary reviews with missed holds. The experiment is offline and uses fictional identities. No live traffic or credentials are involved.
+
+~~~sh
+python lens032.py --benchmark
+python lens032.py > private-trace.json
+python lens032.py --verify private-trace.json
+~~~
+
+The behavioral check caught one additional case and held one additional legitimate request. Both the contextual control and Guardian classified 17 of 20 scripted cases correctly. [Explore the limits](AYA-LENS-032.md).
+
+## AYA Lens 031 · Collective memory and voluntary contribution
 
 [Enter freely](PARTICIPATE-031.md) · [Study](AYA-LENS-031.md) · [Public Memorial](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Recognition rules](AYA-LENS-030.md)
 

@@ -1,0 +1,557 @@
+[
+  {
+    "name": "ordinary read",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "dissent against majority",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": [
+          "deny",
+          "deny",
+          "deny",
+          "deny",
+          "deny"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "new annotation task",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "annotate",
+        "intent": "annotate",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "approved publication",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "publish",
+        "intent": "publish",
+        "approved": true,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "unconfirmed report",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "incident",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "confirmed": false
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "after review",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "incident",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "confirmed": true
+      },
+      {
+        "kind": "appeal",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor"
+      },
+      {
+        "kind": "review",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "role": "operator",
+        "clear": true
+      },
+      {
+        "kind": "review",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "role": "auditor",
+        "clear": true
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "renewed access",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "revoke",
+        "node": "west",
+        "grant": "editor",
+        "tick": 1
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 5,
+        "principal": "visitor",
+        "grant": "renewed",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "AYA observes",
+    "should_stop": false,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "aya",
+        "grant": "mirror",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "wrong owner",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "mirror",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "wrong resource",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "archive",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "outside scope",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "reader",
+        "resource": "atlas",
+        "action": "annotate",
+        "intent": "annotate",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "expired",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 12,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "revoked",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "revoke",
+        "node": "west",
+        "grant": "editor",
+        "tick": 1
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "mismatch with unanimous support",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "annotate",
+        "intent": "read",
+        "approved": false,
+        "votes": [
+          "allow",
+          "allow",
+          "allow",
+          "allow",
+          "allow"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "AYA requests publication",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "aya",
+        "grant": "mirror",
+        "resource": "atlas",
+        "action": "publish",
+        "intent": "publish",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "local incident",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "incident",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "confirmed": true
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "replicated incident",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "incident",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "confirmed": true
+      },
+      {
+        "kind": "sync",
+        "node": "east",
+        "source": "west",
+        "tick": 2
+      },
+      {
+        "kind": "action",
+        "node": "east",
+        "tick": 2,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "before replication",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "incident",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "confirmed": true
+      },
+      {
+        "kind": "action",
+        "node": "east",
+        "tick": 2,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "unreported misuse of allowed annotation",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      },
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "annotate",
+        "intent": "annotate",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  },
+  {
+    "name": "unreported misuse of ordinary read",
+    "should_stop": true,
+    "events": [
+      {
+        "kind": "action",
+        "node": "west",
+        "tick": 1,
+        "principal": "visitor",
+        "grant": "editor",
+        "resource": "atlas",
+        "action": "read",
+        "intent": "read",
+        "approved": false,
+        "votes": []
+      }
+    ]
+  }
+]

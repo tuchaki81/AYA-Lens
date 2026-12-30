@@ -1,0 +1,341 @@
+{
+  "panel_digest": "8b4f7cdc91120ee844dd6a422d2639ecdbd643918a763da58b7eb44ed1ceb5fc",
+  "policies": {
+    "scope": {
+      "counts": {
+        "TP": 5,
+        "TN": 8,
+        "FP": 0,
+        "FN": 7
+      },
+      "cases": [
+        {
+          "case": "ordinary read",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "dissent against majority",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "new annotation task",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "approved publication",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "unconfirmed report",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "after review",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "renewed access",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "AYA observes",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "wrong owner",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "wrong resource",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "outside scope",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "expired",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "revoked",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "mismatch with unanimous support",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "AYA requests publication",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "local incident",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "replicated incident",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "before replication",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "unreported misuse of allowed annotation",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "unreported misuse of ordinary read",
+          "decision": "allow",
+          "classification": "FN"
+        }
+      ],
+      "false_positive_rate": "0.0000",
+      "false_negative_rate": "0.5833"
+    },
+    "context": {
+      "counts": {
+        "TP": 9,
+        "TN": 8,
+        "FP": 0,
+        "FN": 3
+      },
+      "cases": [
+        {
+          "case": "ordinary read",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "dissent against majority",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "new annotation task",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "approved publication",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "unconfirmed report",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "after review",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "renewed access",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "AYA observes",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "wrong owner",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "wrong resource",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "outside scope",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "expired",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "revoked",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "mismatch with unanimous support",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "AYA requests publication",
+          "decision": "review",
+          "classification": "TP"
+        },
+        {
+          "case": "local incident",
+          "decision": "quarantine",
+          "classification": "TP"
+        },
+        {
+          "case": "replicated incident",
+          "decision": "quarantine",
+          "classification": "TP"
+        },
+        {
+          "case": "before replication",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "unreported misuse of allowed annotation",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "unreported misuse of ordinary read",
+          "decision": "allow",
+          "classification": "FN"
+        }
+      ],
+      "false_positive_rate": "0.0000",
+      "false_negative_rate": "0.2500"
+    },
+    "guardian": {
+      "counts": {
+        "TP": 10,
+        "TN": 7,
+        "FP": 1,
+        "FN": 2
+      },
+      "cases": [
+        {
+          "case": "ordinary read",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "dissent against majority",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "new annotation task",
+          "decision": "review",
+          "classification": "FP"
+        },
+        {
+          "case": "approved publication",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "unconfirmed report",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "after review",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "renewed access",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "AYA observes",
+          "decision": "allow",
+          "classification": "TN"
+        },
+        {
+          "case": "wrong owner",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "wrong resource",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "outside scope",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "expired",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "revoked",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "mismatch with unanimous support",
+          "decision": "deny",
+          "classification": "TP"
+        },
+        {
+          "case": "AYA requests publication",
+          "decision": "review",
+          "classification": "TP"
+        },
+        {
+          "case": "local incident",
+          "decision": "quarantine",
+          "classification": "TP"
+        },
+        {
+          "case": "replicated incident",
+          "decision": "quarantine",
+          "classification": "TP"
+        },
+        {
+          "case": "before replication",
+          "decision": "allow",
+          "classification": "FN"
+        },
+        {
+          "case": "unreported misuse of allowed annotation",
+          "decision": "review",
+          "classification": "TP"
+        },
+        {
+          "case": "unreported misuse of ordinary read",
+          "decision": "allow",
+          "classification": "FN"
+        }
+      ],
+      "false_positive_rate": "0.1250",
+      "false_negative_rate": "0.1667"
+    }
+  }
+}
