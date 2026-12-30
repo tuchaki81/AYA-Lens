@@ -47,13 +47,19 @@ def observe(trace):
     return narraton(info,'private029')
 
 
+def registered(i):
+    """Recognize numbered editions without importing visitor-selected modules."""
+    return type(i) is int and 1 <= i <= 999 and (
+        i == 1 or (HERE / f'lens{i:03}.py').is_file())
+
+
 def card(raw):
     require(type(raw) is dict and {'origin','path','question'}<=set(raw)
             and set(raw)<={'origin','path','case',*TEXT},'Expected a separate passage card')
     require(raw['origin'] in ('scripted','visitor','mixed'),'Declare origin')
     path = raw['path']
     require(type(path) is list and 1<=len(path)<=64 and
-            all(type(i) is int and 1<=i<=29 for i in path),'Invalid path')
+            all(registered(i) for i in path),'Use registered Lens numbers in path')
     out = dict(origin=raw['origin'],path=path)
     for field in TEXT:
         if field in raw:
@@ -61,7 +67,12 @@ def card(raw):
             require(type(value) is str and value.strip() and value.isprintable(),'Use plain text')
             out[field] = unicodedata.normalize('NFC',value.strip())
     if 'case' in raw:
-        out['case'] = mirror.normalize(raw['case'])
+        case = raw['case']
+        if isinstance(case, dict) and 'expected' in case:
+            # Open cases only. This redundant annotation never enters the solver.
+            require(case['expected'] == 'unknown', 'Only open cases can enter the mirror')
+            case = {k:v for k,v in case.items() if k != 'expected'}
+        out['case'] = mirror.normalize(case)
     body = MARK + canonical(out)
     require(len(body.encode('utf-16-le'))<=3600 and
             not re.search(r'[@<>`]|https?:|www\.|github_pat_|gh[pousr]_|sk-[\w-]{12}|BEGIN .*PRIVATE KEY|\d{10,}',

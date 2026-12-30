@@ -1,0 +1,113 @@
+{
+  "hypercubes": [
+    {
+      "dimension": 2,
+      "vertices": 4,
+      "group_sum": 5,
+      "voters": 1,
+      "successful_erasures": 4
+    },
+    {
+      "dimension": 3,
+      "vertices": 8,
+      "group_sum": 18,
+      "voters": 3,
+      "successful_erasures": 8
+    },
+    {
+      "dimension": 4,
+      "vertices": 16,
+      "group_sum": 68,
+      "voters": 7,
+      "successful_erasures": 16
+    },
+    {
+      "dimension": 5,
+      "vertices": 32,
+      "group_sum": 264,
+      "voters": 15,
+      "successful_erasures": 32
+    },
+    {
+      "dimension": 6,
+      "vertices": 64,
+      "group_sum": 1040,
+      "voters": 31,
+      "successful_erasures": 64
+    },
+    {
+      "dimension": 7,
+      "vertices": 128,
+      "group_sum": 4128,
+      "voters": 63,
+      "successful_erasures": 128
+    },
+    {
+      "dimension": 8,
+      "vertices": 256,
+      "group_sum": 16448,
+      "voters": 127,
+      "successful_erasures": 256
+    },
+    {
+      "dimension": 9,
+      "vertices": 512,
+      "group_sum": 65664,
+      "voters": 255,
+      "successful_erasures": 512
+    },
+    {
+      "dimension": 10,
+      "vertices": 1024,
+      "group_sum": 262400,
+      "voters": 511,
+      "successful_erasures": 1024
+    },
+    {
+      "dimension": 11,
+      "vertices": 2048,
+      "group_sum": 1049088,
+      "voters": 1023,
+      "successful_erasures": 2048
+    },
+    {
+      "dimension": 12,
+      "vertices": 4096,
+      "group_sum": 4195328,
+      "voters": 2047,
+      "successful_erasures": 4096
+    }
+  ],
+  "partial_vote": {
+    "dimension": 5,
+    "zero_based": [
+      3,
+      5,
+      6,
+      9,
+      10
+    ],
+    "missing": 0,
+    "vote": 3,
+    "opposite": 31
+  },
+  "torus": {
+    "nodes": 64,
+    "edges": 96,
+    "degrees": [
+      3
+    ],
+    "q6_degree": 6,
+    "complement_recoveries": 64,
+    "hamming_by_node_index": {
+      "1": 32,
+      "2": 48,
+      "3": 16
+    }
+  },
+  "dcd": {
+    "cubes": 5,
+    "layers": 19,
+    "opposite_neighbor_triples": 760
+  }
+}

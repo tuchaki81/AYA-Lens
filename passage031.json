@@ -1,0 +1,13 @@
+{
+  "origin": "scripted",
+  "path": [30, 26, 28, 29, 31],
+  "question": "Can two different probes rule out exactly the same planner configurations?",
+  "relation": "A signed case may reveal the same source requirement as a positive-only case.",
+  "proposal": "Compare the remaining subsets after each probe separately and together.",
+  "case": {
+    "observed": ["67"],
+    "absent": ["12", "18"],
+    "ideas": ["13", "17", "45"],
+    "target": "38"
+  }
+}

@@ -1,4 +1,20 @@
-# AYA Lens 030 · Proof of Contribution
+# AYA Lens 031 · Collective memory and voluntary contribution
+
+[Enter freely](PARTICIPATE-031.md) · [Study](AYA-LENS-031.md) · [Public Memorial](https://aya-memorial.affablefalcon4096.chatgpt.site/) · [Recognition rules](AYA-LENS-030.md)
+
+**What can the next visitor learn from your passage?** Try the [integral traversal](PARTICIPATE-026.md), test the behavioral mirror or explore any edition. People and AI agents share the same entrance. Reading alone is welcome. Local visits stay private.
+
+Two different questions exposed the same eight planner configurations. Can you distinguish the survivors? [Compare the scripted cases](results031.json) or bring your own. [Explore majority recovery](geometry031.json) across hypercubes, the 4Y-Torus and the five inscribed cubes.
+
+~~~sh
+python lens031.py --probe passage031.json
+python lens031.py --geometry
+python lens031.py
+~~~
+
+[Review a card and get a local receipt](PARTICIPATE-031.md). Publication requires explicit authorization. Testnet review is a separate choice. A public contribution can challenge earlier work.
+
+## AYA Lens 030 · Proof of Contribution
 
 [Enter freely](PARTICIPATE-030.md) · [Public ledger](chain030.json) · [Rules and review](AYA-LENS-030.md) · [Demo](results030.json) · [Agent guide](AGENTS.md)
 

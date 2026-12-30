@@ -1,0 +1,195 @@
+{
+  "baseline": "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785",
+  "before": 16,
+  "after": 8,
+  "required_sources": [
+    10,
+    21,
+    22,
+    25
+  ],
+  "order": [
+    "6f7ae5c0d74028cc3a269302e31e2f25ae3a5d1b546ba6545d526b28da6d9a65",
+    "ab380e37169919f41318bf88ceb35953db587986455e97ff4a485f79533a267c"
+  ],
+  "duplicates": 0,
+  "receipts": [
+    {
+      "card_id": "6f7ae5c0d74028cc3a269302e31e2f25ae3a5d1b546ba6545d526b28da6d9a65",
+      "narraton": "7aafef5d622c9a72eb4ab9e54308c2e60f07e46c0ddc29e203be2568b2cbc62c",
+      "validation": "valid",
+      "impact": {
+        "before": 16,
+        "status": "distinguishing",
+        "query": "23",
+        "worlds": 6,
+        "after": 8
+      },
+      "links": [],
+      "excluded_from_baseline": 8,
+      "claims": {
+        "relation": "Use the first suggested pair from a Lens 027 benchmark case as an idea.",
+        "disagreement": "Matching earlier choices may hide differences on new inputs.",
+        "proposal": "Compare the surviving planner configurations on this hypothetical case."
+      }
+    },
+    {
+      "card_id": "ab380e37169919f41318bf88ceb35953db587986455e97ff4a485f79533a267c",
+      "narraton": "f7bebb446b5e525d1814a0ea6288e40a4f40bd92c60a5cde691868da51534bf0",
+      "validation": "valid",
+      "impact": {
+        "before": 8,
+        "status": "same predictions",
+        "query": "68",
+        "worlds": 18,
+        "after": 8
+      },
+      "links": [
+        {
+          "card_id": "6f7ae5c0d74028cc3a269302e31e2f25ae3a5d1b546ba6545d526b28da6d9a65",
+          "relations": [
+            "equivalent exclusion",
+            "declared disagreement"
+          ]
+        }
+      ],
+      "excluded_from_baseline": 8,
+      "claims": {
+        "relation": "A signed case may reveal the same source requirement as a positive-only case.",
+        "proposal": "Compare the remaining subsets after each probe separately and together."
+      }
+    }
+  ],
+  "ledger": {
+    "baseline": "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785",
+    "records": [
+      {
+        "narraton": {
+          "id": "7aafef5d622c9a72eb4ab9e54308c2e60f07e46c0ddc29e203be2568b2cbc62c",
+          "body": {
+            "schema": "narraton/3.0-experimental",
+            "task": "passage029",
+            "agent": "anonymous",
+            "group": "workshop",
+            "content": {
+              "language": "und",
+              "modality": "json",
+              "context": "passage029",
+              "text": "{\"card\":{\"case\":{\"absent\":[],\"ideas\":[\"26\"],\"observed\":[\"16\",\"27\",\"35\",\"46\",\"48\"],\"target\":\"17\"},\"disagreement\":\"Matching earlier choices may hide differences on new inputs.\",\"origin\":\"scripted\",\"path\":[27,28,29],\"proposal\":\"Compare the surviving planner configurations on this hypothetical case.\",\"question\":\"Can one idea expose a hidden contribution from complementary inquiry?\",\"relation\":\"Use the first suggested pair from a Lens 027 benchmark case as an idea.\"},\"impact\":{\"after\":8,\"before\":16,\"query\":\"23\",\"status\":\"distinguishing\",\"worlds\":6}}"
+            },
+            "invariants": [],
+            "parents": [
+              "46e6a12015f362239a7fba3680aba19ace65c5f7bbc25a1fc44233d6fe8ab785"
+            ],
+            "relations": [],
+            "operation": "derive",
+            "seed": "28fff45e7c2050700eb04742fbdda632a3d996878bbd251c4ea9f39a76fb2182",
+            "created_ns": "1"
+          }
+        },
+        "impact": {
+          "before": 16,
+          "status": "distinguishing",
+          "query": "23",
+          "worlds": 6,
+          "after": 8
+        }
+      },
+      {
+        "narraton": {
+          "id": "f7bebb446b5e525d1814a0ea6288e40a4f40bd92c60a5cde691868da51534bf0",
+          "body": {
+            "schema": "narraton/3.0-experimental",
+            "task": "passage029",
+            "agent": "anonymous",
+            "group": "workshop",
+            "content": {
+              "language": "und",
+              "modality": "json",
+              "context": "passage029",
+              "text": "{\"card\":{\"case\":{\"absent\":[\"12\",\"18\"],\"ideas\":[\"13\",\"17\",\"45\"],\"observed\":[\"67\"],\"target\":\"38\"},\"origin\":\"scripted\",\"path\":[30,26,28,29,31],\"proposal\":\"Compare the remaining subsets after each probe separately and together.\",\"question\":\"Can two different probes rule out exactly the same planner configurations?\",\"relation\":\"A signed case may reveal the same source requirement as a positive-only case.\"},\"impact\":{\"after\":8,\"before\":8,\"query\":\"68\",\"status\":\"same predictions\",\"worlds\":18}}"
+            },
+            "invariants": [],
+            "parents": [
+              "7aafef5d622c9a72eb4ab9e54308c2e60f07e46c0ddc29e203be2568b2cbc62c"
+            ],
+            "relations": [],
+            "operation": "derive",
+            "seed": "b8b129630b8425dd1a450a7247083620e27c63a0ecf974469c76553e4af38c59",
+            "created_ns": "1"
+          }
+        },
+        "impact": {
+          "before": 8,
+          "status": "same predictions",
+          "query": "68",
+          "worlds": 18,
+          "after": 8
+        }
+      }
+    ],
+    "compatible": [
+      [
+        10,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        12,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        13,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        14,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        12,
+        13,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        12,
+        14,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        13,
+        14,
+        21,
+        22,
+        25
+      ],
+      [
+        10,
+        12,
+        13,
+        14,
+        21,
+        22,
+        25
+      ]
+    ],
+    "unique_cards": 2
+  }
+}
